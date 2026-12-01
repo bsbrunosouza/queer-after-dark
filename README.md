@@ -20,8 +20,8 @@ As coleções ficam na página inicial e em **Descobrir**. Nos catálogos com os
 
 ## Instalação
 
-1. Abra a página publicada e selecione **Instalar no Stremio**. Confirme no aplicativo.
-2. No Stremio Web, use **Copiar URL do Manifesto** e cole a URL HTTPS na busca de addons. Este procedimento também funciona no aplicativo quando o navegador não abre o link de instalação.
+1. Abra a página publicada e selecione **Instalar no Stremio**. Confirme no aplicativo. [Página de instalação](https://bsbrunosouza.github.io/queer-after-dark/)
+2. No Stremio Web, use **Copiar URL do Manifesto** e cole a URL HTTPS na busca de addons. Este procedimento também funciona no aplicativo quando o navegador não abre o link de instalação. [Manifesto](https://bsbrunosouza.github.io/queer-after-dark/manifest.json)
 3. No Android TV e no Fire TV com o aplicativo oficial para Fire OS, instale primeiro em um computador ou celular e entre na TV com a mesma conta Stremio. [Stremio no Fire OS](https://blog.stremio.com/stremio-is-now-available-on-fire-os-store/)
 
 Os detalhes e episódios são resolvidos pelo Cinemeta, pelo AIOMetadata ou por outro provedor compatível habilitado. O AIOStreams e os outros addons de streaming recebem os identificadores IMDb convencionais. A cobertura e a reprodução dependem dos provedores habilitados e das fontes autorizadas disponíveis para cada obra.
