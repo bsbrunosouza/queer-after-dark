@@ -19,9 +19,11 @@ if (positionals[0] === 'verify') {
 } else {
   if (positionals.length) throw new Error('Comando desconhecido.');
   const day = saoPauloDay();
-  const [curation, previous] = await Promise.all([readJson('data/curation.json'), readJson('data/metadata.json')]);
+  const [curation, previous, excluded] = await Promise.all([
+    readJson('data/curation.json'), readJson('data/metadata.json'), readJson('data/discovery-exclusions.json')
+  ]);
   const validated = validateData(curation, previous, day);
-  const releases = discover(day, validated, { token });
+  const releases = discover(day, validated, { token, excluded });
   const outcomes = await mapLimited(curation.titles, 8, async (entry) => {
     const existing = previous.titles[entry.imdb];
     let raw;
@@ -43,9 +45,9 @@ if (positionals[0] === 'verify') {
       return { item, warning: error.message };
     }
   });
-  const { candidates, warnings } = await releases;
+  const { candidates, leads, warnings } = await releases;
   const proposed = { updatedAt: previous.updatedAt, titles: {} };
-  const report = { day, checked: outcomes.length, tmdbEnabled: Boolean(token), invalid: [], warnings, changed: [], candidates };
+  const report = { day, checked: outcomes.length, tmdbEnabled: Boolean(token), invalid: [], warnings, changed: [], candidates, leads };
   for (const [index, outcome] of outcomes.entries()) {
     const { imdb } = curation.titles[index];
     proposed.titles[imdb] = outcome.item;

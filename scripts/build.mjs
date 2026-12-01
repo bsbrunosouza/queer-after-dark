@@ -1,6 +1,6 @@
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { dist, pageSize, projectCatalogs, readJson, root, saoPauloDay, types, writeJson } from './project.mjs';
+import { dist, editorialStatuses, pageSize, projectCatalogs, readJson, root, saoPauloDay, types, writeJson } from './project.mjs';
 import { loadValidated } from './validate.mjs';
 
 const day = process.env.BUILD_DAY || saoPauloDay();
@@ -17,7 +17,7 @@ const manifest = {
   id: 'org.queerafterdark.catalogs',
   version,
   name: 'Queer After Dark',
-  description: 'Seleção queer para o público adulto. Filmes, séries, reality shows e documentários, com foco em histórias gays masculinas.',
+  description: 'Cinema e televisão queer sobre intimidade e liberdade corporal. As coleções separam obras aprovadas e em revisão.',
   resources: ['catalog'],
   types,
   idPrefixes: ['tt'],
@@ -68,14 +68,16 @@ const escape = (value) => String(value).replace(/[&<>"']/gu, (char) => ({
 })[char]);
 const labels = new Intl.NumberFormat('pt-BR');
 const lastUpdate = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(updatedAt));
-const rows = collections.map(({ name, description, icon, count }) =>
+const rows = collections.map(({ name, description, icon, counts }) =>
   '<li class="catalog-row"><svg aria-hidden="true" class="catalog-icon"><use href="assets/icons.svg#' + icon +
-  '"></use></svg><div><h3>' + escape(name) + '</h3><p>' + escape(description) + '</p></div><span class="count" aria-label="' +
-  labels.format(count) + ' títulos">' + labels.format(count) + '</span></li>').join('\n');
+  '"></use></svg><div><h3>' + escape(name) + '</h3><p>' + escape(description) + '</p></div><dl class="catalog-counts">' +
+  Object.entries(editorialStatuses).map(([status, { label }]) => '<div><dt>' + label + '</dt><dd class="count">' +
+    labels.format(counts[status]) + '</dd></div>').join('') + '</dl></li>').join('\n');
 const template = await readFile(join(root, 'site', 'index.html'), 'utf8');
 const replacements = {
   '@@ROWS@@': rows,
-  '@@COUNT@@': labels.format(titles.length),
+  '@@APPROVED@@': labels.format(titles.filter(({ status }) => status === 'approved').length),
+  '@@REVIEW@@': labels.format(titles.filter(({ status }) => status === 'review').length),
   '@@COLLECTIONS@@': labels.format(collections.length),
   '@@DATE@@': updatedAt,
   '@@DATE_LABEL@@': escape(lastUpdate),

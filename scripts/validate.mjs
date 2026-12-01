@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { pathToFileURL } from 'node:url';
-import { httpsUrl, imdbPattern, isDay, projectCatalogs, readJson, saoPauloDay, sources, tagNames, types } from './project.mjs';
+import { editorialStatuses, httpsUrl, imdbPattern, isDay, readJson, saoPauloDay, sources, tagNames, types } from './project.mjs';
 
 const string = (value) => typeof value === 'string' && value.trim().length > 0;
 const strings = (value) => Array.isArray(value) && value.length > 0 && value.every(string) &&
@@ -42,17 +42,17 @@ export function validateData(curation, metadata, day = saoPauloDay()) {
   const ids = new Set();
   const tmdb = new Set();
   const titles = curation.titles.map((entry) => {
-    const { imdb, type, year, title, tags, editorial = [], overrides = {} } = entry;
+    const { imdb, type, year, title, status, reason, tags, editorial = [], overrides = {} } = entry;
     const label = String(imdb);
     assert.ok(imdbPattern.test(label) && !ids.has(imdb), label + ' IMDb inválido ou duplicado');
     assert.ok(types.includes(type), label + ' tipo inválido');
     assert.ok(Number.isInteger(year) && year >= 1900 && year <= Number(day.slice(0, 4)), label + ' ano inválido');
     assert.ok(string(title), label + ' sem nome para revisão');
+    assert.ok(Object.hasOwn(editorialStatuses, status) && string(reason), label + ' sem decisão editorial válida');
     assert.ok(Array.isArray(tags) && new Set(tags).size === tags.length && tags.every((tag) => tagNames.has(tag)), label + ' etiquetas inválidas');
-    assert.ok(Array.isArray(editorial) && editorial.every(httpsUrl), label + ' fonte editorial inválida');
+    assert.ok(Array.isArray(editorial) && editorial.length && editorial.every(httpsUrl), label + ' sem fonte editorial válida');
     assert.ok(!tags.includes('reality') || type === 'series', label + ' reality requer series');
     assert.ok(!tags.includes('indie') || type === 'movie', label + ' cinema independente requer movie');
-    assert.ok(!(tags.includes('here') || tags.includes('out')) || editorial.length > 0, label + ' original sem fonte editorial');
     assert.ok(overrides && typeof overrides === 'object' && !Array.isArray(overrides), label + ' correções inválidas');
     for (const key of Object.keys(overrides)) {
       assert.ok(['originalTitle','titlePtBr','titleEn','poster','background','descriptionPtBr','description','genres',
@@ -74,7 +74,6 @@ export function validateData(curation, metadata, day = saoPauloDay()) {
     return item;
   });
   assert.deepEqual(Object.keys(metadata.titles).filter((id) => !ids.has(id)), [], 'Registros órfãos nos metadados');
-  for (const { id, count } of projectCatalogs(titles, day)) assert.ok(count > 0 || id === 'lancamentos', 'Catálogo vazio: ' + id);
   return titles;
 }
 

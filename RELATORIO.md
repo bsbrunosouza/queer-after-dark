@@ -1,5 +1,31 @@
 # Relatório de validação
 
+## Revisão editorial · versão 1.1.0
+
+Em 1º de dezembro de 2026, a auditoria dos 314 registros existentes e a pesquisa de 18 obras brasileiras resultaram em **70 títulos aprovados**, **97 em revisão** e **165 descartados** do catálogo ativo. As decisões foram documentais. Os arquivos anteriores foram preservados no histórico Git e na cópia local da auditoria.
+
+| Coleção | Aprovados | Em revisão |
+| --- | ---: | ---: |
+| Filmes | 47 | 72 |
+| Séries | 12 | 17 |
+| Reality Shows | 1 | 1 |
+| Documentários e especiais | 10 | 7 |
+| Cinema independente | 53 | 73 |
+| Suspense adulto | 15 | 4 |
+| Naturismo e liberdade corporal | 15 | 11 |
+| OUTtv Originals | 3 | 2 |
+| Here TV Originals | 5 | 8 |
+| Brasil | 11 | 12 |
+| Lançamentos recentes | 11 | 8 |
+
+Os títulos podem aparecer em mais de uma coleção. Cada obra tem um único estado editorial. As 11 coleções correspondem a 34 seções no manifesto porque alguns catálogos oferecem tanto Filmes quanto Séries. Os IDs anteriores foram mantidos nas seções de aprovados.
+
+Depois da auditoria, duas obras em revisão tiveram suas identidades confirmadas pelo IMDb e pelo Cinemeta. [Vênus de Nyke](https://www.imdb.com/title/tt16024372/) · [Filme para Poeta Cego](https://www.imdb.com/title/tt2574100/)
+
+A validação local passou nos sete testes, incluindo as seções por estado editorial, os filtros da descoberta semanal e as respostas HTTP com CORS. A verificação do GitHub Actions consulta o manifesto e a paginação após a implantação. [Implantações do GitHub Pages](https://github.com/bsbrunosouza/queer-after-dark/actions/workflows/pages.yml) · [Manifesto](https://bsbrunosouza.github.io/queer-after-dark/manifest.json)
+
+## Registro da versão inicial
+
 Validação de 1º de dezembro de 2026 com Node.js 24 no Windows.
 
 Foram verificados **314 títulos únicos**. São 250 registros do tipo `movie` e 64 do tipo `series`. A conferência usou a base pública do IMDb para identidade, tipo e ano, o Cinemeta para resolução pelo IMDb ID e o TMDB ou o cruzamento TMDB–Letterboxd para os identificadores complementares. As dez referências editoriais do pedido estão incluídas.

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { pathToFileURL } from 'node:url';
-import { imdbPattern, pageSize } from './project.mjs';
+import { collections, editorialStatuses, imdbPattern, pageSize, sectionName } from './project.mjs';
 
 export async function smoke(base, { allFiles = false } = {}) {
   const routes = [];
@@ -20,13 +20,19 @@ export async function smoke(base, { allFiles = false } = {}) {
   assert.deepEqual(manifest.resources, ['catalog']);
   assert.deepEqual(manifest.types, ['movie', 'series']);
   assert.deepEqual(manifest.idPrefixes, ['tt']);
-  assert.equal(new Set(manifest.catalogs.map(({ type, id }) => type + '/' + id)).size, manifest.catalogs.length);
-  assert.equal(new Set(manifest.catalogs.map(({ id }) => id)).size, 9);
-  const allIds = new Set();
+  const expectedSections = collections.flatMap((collection) => Object.entries(editorialStatuses)
+    .flatMap(([status, { suffix }]) => collection.types.map((type) => ({
+      key: type + '/' + collection.id + suffix, name: sectionName(collection, type, status), status
+    }))));
+  const expected = new Map(expectedSections.map((section) => [section.key, section]));
+  assert.deepEqual(manifest.catalogs.map(({ type, id }) => type + '/' + id).sort(), [...expected.keys()].sort());
+  const statusById = new Map();
 
-  await Promise.all(manifest.catalogs.map(async ({ type, id, extra }) => {
+  await Promise.all(manifest.catalogs.map(async ({ type, id, name, extra }) => {
     assert.ok(manifest.types.includes(type));
     assert.deepEqual(extra, [{ name: 'skip', isRequired: false }]);
+    const section = expected.get(type + '/' + id);
+    assert.equal(name, section.name);
     const path = 'catalog/' + type + '/' + id;
     let page = await json(path + '.json');
     const first = page;
@@ -37,7 +43,9 @@ export async function smoke(base, { allFiles = false } = {}) {
       for (const item of page.metas) {
         assert.ok(imdbPattern.test(item.id) && item.type === type && item.name && !ids.has(item.id), path + ': ' + item.id);
         ids.add(item.id);
-        allIds.add(item.id);
+        const existing = statusById.get(item.id);
+        assert.ok(!existing || existing === section.status, item.id + ' em dois estados editoriais');
+        statusById.set(item.id, section.status);
       }
       offset += page.metas.length;
       page = await json(path + '/skip=' + offset + '.json');
@@ -52,11 +60,13 @@ export async function smoke(base, { allFiles = false } = {}) {
   const page = await fetch(base, { signal: AbortSignal.timeout(20_000) });
   assert.equal(page.status, 200);
   const html = await page.text();
-  for (const element of ['Queer After Dark', 'Instalar no Stremio', 'Copiar URL do Manifesto', 'Documentários e especiais']) {
+  for (const element of ['Queer After Dark', 'Instalar no Stremio', 'Copiar URL do Manifesto', 'Documentários e especiais', 'Aprovados', 'Em revisão']) {
     assert.ok(html.includes(element), element);
   }
   assert.doesNotMatch(html, /@@[A-Z_]+@@/u);
-  return { routes: routes.length, catalogs: manifest.catalogs.length, titles: allIds.size };
+  return { routes: routes.length, catalogs: manifest.catalogs.length, titles: statusById.size,
+    approved: [...statusById.values()].filter((status) => status === 'approved').length,
+    review: [...statusById.values()].filter((status) => status === 'review').length };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

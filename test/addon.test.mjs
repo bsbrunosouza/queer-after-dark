@@ -14,19 +14,27 @@ import { validateData } from '../scripts/validate.mjs';
 const [curation, metadata] = await Promise.all([readJson('data/curation.json'), readJson('data/metadata.json')]);
 const day = saoPauloDay();
 
-test('valida a curadoria inicial e deduplica por IMDb', () => {
+test('valida a decisão editorial e deduplica por IMDb', () => {
   const items = validateData(curation, metadata, day);
   assert.equal(new Set(items.map(({ imdb }) => imdb)).size, items.length);
   assert.throws(() => validateData({ ...curation, titles: [...curation.titles, curation.titles[0]] }, metadata, day), /duplicado/u);
   assert.throws(() => validateData({ ...curation, titles: [{ ...curation.titles[0], imdb: 'tmdb:1' }, ...curation.titles.slice(1)] }, metadata, day), /inválido/u);
+  assert.throws(() => validateData({ ...curation, titles: [{ ...curation.titles[0], status: 'rejected' }, ...curation.titles.slice(1)] }, metadata, day), /decisão editorial/u);
 });
 
-test('projeta nove seleções sem misturar os tipos dos itens', () => {
+test('projeta as onze coleções sem misturar tipos e decisões editoriais', () => {
   const projected = projectCatalogs(validateData(curation, metadata, day), day);
-  assert.equal(projected.length, 9);
+  assert.equal(projected.length, 11);
   assert.ok(projected.every(({ count, sections }) => count === sections.reduce((sum, { items }) => sum + items.length, 0)));
-  for (const { sections } of projected) {
-    for (const { descriptor, items } of sections) assert.ok(items.every(({ type }) => type === descriptor.type));
+  for (const { id, types, counts, sections } of projected) {
+    assert.equal(sections.length, types.length * 2);
+    assert.ok(counts.approved + counts.review === sections.reduce((sum, { items }) => sum + items.length, 0));
+    for (const type of types) {
+      for (const [status, expectedId] of [['approved', id], ['review', id + '-em-revisao']]) {
+        const section = sections.find(({ descriptor }) => descriptor.type === type && descriptor.id === expectedId);
+        assert.ok(section.items.every((item) => item.type === type && item.status === status));
+      }
+    }
   }
   const recent = projected.find(({ id }) => id === 'lancamentos');
   const firstYear = Number(day.slice(0, 4)) - 2;
@@ -64,7 +72,7 @@ test('só incorpora tradução brasileira e classificação com região e fonte'
     () => Promise.resolve(Response.json({ ...data, external_ids: { imdb_id: 'tt0000001' } }))), /não confirmou/u);
 });
 
-test('envia lançamentos para revisão e ignora links externos e obras já incluídas', async () => {
+test('separa pistas de candidatos e exige tema, contexto adulto e identidade no TMDB', async () => {
   const fixtureDay = '2026-12-01';
   const known = { title: 'Obra presente' };
   const here = '<li><a href="/titles/obra-presente/">Obra presente</a><small>2026 · Series</small></li>' +
@@ -72,11 +80,28 @@ test('envia lançamentos para revisão e ignora links externos e obras já inclu
     '<li><a href="/titles/antiga/">Antiga</a><small>2014</small></li>' +
     '<li><a href="https://test.invalid/titles/terceira/">Terceira</a><small>2026</small></li>';
   assert.equal(parseReleaseLinks(here, feeds[0], fixtureDay).length, 2);
-  const result = await discover(fixtureDay, [known], { fetcher: (url) => Promise.resolve(new Response(
-    url.includes('here.tv') ? here : url.includes('outtvglobal.com')
-      ? '<a href="/press-releases/series-announce/">Anúncio oficial</a><a href="/press-releases/series-announce/">Read Article</a>'
-      : '<a href="/films/estreia/">Estreia da distribuidora</a>')) });
-  assert.deepEqual(result.candidates.map(({ title }) => title), ['Obra nova', 'Anúncio oficial', 'Estreia da distribuidora']);
+  const release_date = '2026-11-17';
+  const result = await discover(fixtureDay, [known], { token: 'ficticio', excluded: [{ imdb: 'tt0000012', type: 'movie' }],
+    fetcher: async (url) => {
+      const { hostname, pathname } = new URL(url);
+      if (hostname === 'watch.here.tv') return new Response(here);
+      if (hostname === 'outtvglobal.com') {
+        return new Response('<a href="/press-releases/series-announce/">Anúncio oficial</a><a href="/press-releases/series-announce/">Read Article</a>');
+      }
+      if (hostname === 'strandreleasing.com') return new Response('<a href="/films/estreia/">Estreia da distribuidora</a>');
+      if (pathname.endsWith('/search/keyword')) return Response.json({ results: [{ name: 'gay', id: 7 }] });
+      if (pathname.endsWith('/discover/tv')) return Response.json({ results: [] });
+      if (pathname.endsWith('/discover/movie')) return Response.json({ total_pages: 1, results: [
+        { id: 11, title: 'Obra qualificada', release_date, overview: 'Two adult men run a nudist community.' },
+        { id: 12, title: 'Obra já descartada', release_date, overview: 'Adult lovers explore sexual freedom.' },
+        { id: 13, title: 'Trama genérica', release_date, overview: 'Two boyfriends go on a trip.' },
+        { id: 14, title: 'Adolescência', release_date, overview: 'Two teenagers and their boyfriends explore sexual desire.' }
+      ] });
+      return Response.json({ imdb_id: 'tt00000' + pathname.split('/').at(-2) });
+    }
+  });
+  assert.deepEqual(result.leads.map(({ title }) => title), ['Obra nova', 'Anúncio oficial', 'Estreia da distribuidora']);
+  assert.deepEqual(result.candidates.map(({ title, imdb }) => [title, imdb]), [['Obra qualificada', 'tt0000011']]);
   assert.deepEqual(result.warnings, []);
   assert.equal(known.title, 'Obra presente');
 });
@@ -108,8 +133,10 @@ test('serve manifesto, catálogos, paginação, página e ativos com CORS', asyn
   const base = 'http://127.0.0.1:' + server.address().port + '/';
   const result = await smoke(base, { allFiles: true });
   assert.equal(result.titles, curation.titles.length);
+  assert.equal(result.approved, curation.titles.filter(({ status }) => status === 'approved').length);
+  assert.equal(result.review, curation.titles.filter(({ status }) => status === 'review').length);
   assert.ok(result.routes >= 27);
-  const count = projectCatalogs(validateData(curation, metadata, day), day)[0].count;
+  const count = projectCatalogs(validateData(curation, metadata, day), day)[0].counts.approved;
   const pageOffset = count > pageSize ? pageSize : count;
   const encoded = await fetch(base + 'catalog/movie/filmes/skip%3D' + pageOffset + '.json');
   assert.equal(encoded.status, 200);

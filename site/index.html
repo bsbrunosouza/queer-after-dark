@@ -37,7 +37,8 @@
 
     <div class="stats">
       <dl class="wrap stat-grid">
-        <div><dt>Títulos únicos</dt><dd>@@COUNT@@</dd></div>
+        <div><dt>Aprovados</dt><dd>@@APPROVED@@</dd></div>
+        <div><dt>Em revisão</dt><dd>@@REVIEW@@</dd></div>
         <div><dt>Catálogos</dt><dd>@@COLLECTIONS@@</dd></div>
         <div><dt>Última atualização</dt><dd><time datetime="@@DATE@@">@@DATE_LABEL@@</time></dd></div>
       </dl>
@@ -46,7 +47,7 @@
     <section class="wrap collection-section" id="catalogos" aria-labelledby="catalog-title">
       <div class="collection-header">
         <h2 id="catalog-title">Catálogos</h2>
-        <p>Explore por formato, tema ou emissora. Algumas obras fazem parte de mais de uma seleção.</p>
+        <p>Cada coleção tem uma seção de aprovados e outra de obras em revisão editorial. Uma obra pode aparecer em mais de uma coleção.</p>
       </div>
       <ul class="catalog-list">
         @@ROWS@@
@@ -67,6 +68,7 @@
           </ol>
           <label class="manifest-label" for="manifest-url">URL do manifesto</label>
           <input id="manifest-url" readonly value="@@MANIFEST@@" spellcheck="false" aria-describedby="manifest-note">
+          <p class="manifest-note">Se já instalou o addon, cole a mesma URL na busca para atualizar a lista de coleções.</p>
           <p id="manifest-note">A reprodução depende dos seus addons de streaming e das fontes autorizadas disponíveis para cada obra.</p>
         </div>
       </div>

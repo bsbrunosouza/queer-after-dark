@@ -1,4 +1,5 @@
-import { cineBase, decoded, enrichTmdb, mergeCine, normalize, request, tmdbRequest, tmdbType, tmdbUrl } from './providers.mjs';
+import { imdbPattern } from './project.mjs';
+import { cineMetadata, decoded, enrichTmdb, mapLimited, mergeCine, normalize, request, tmdbRequest, tmdbType, tmdbUrl } from './providers.mjs';
 
 export const feeds = [
   { kind: 'here', name: 'Here TV Originals', url: 'https://watch.here.tv/originals/', route: /^\/titles\/[\w-]+\/?$/u },
@@ -30,6 +31,10 @@ export function parseReleaseLinks(html, { kind, name, url, route }, day) {
   return [...found.values()].slice(0, kind === 'here' ? 60 : 18);
 }
 
+const bodySignals = /\b(?:naturis(?:m|ts?)|nudis(?:m|ts?)|nudity|nude (?:beach|resort|retreat|community)|body (?:autonomy|acceptance|freedom)|sexual (?:intimacy|freedom|exploration|desire|relationships?)|sex (?:work(?:ers?)?|club|life|lives|addiction)|(?:gay )?cruising (?:spot|area|culture)|bathhouses?|fetish(?:es|ism)?|BDSM|chemsex|go[- ]go dancers?|erotic (?:desire|encounters|obsession))\b/iu;
+const adultSignals = /\b(?:adults?|adult men|partners|boyfriends|lovers|sex workers?|husbands?|boyfriend|grown men|gay men)\b/iu;
+const youthSignals = /\b(?:teenagers?|teen(?:age)?|underage|high school|(?:1[0-7])[- ]year[- ]old)\b/iu;
+
 async function fromTmdb(day, token, fetcher) {
   const keywords = await tmdbRequest('search/keyword', { query: 'gay' }, token, fetcher);
   const chosen = (keywords?.results ?? []).filter(({ name }) => ['gay', 'gay theme', 'gay relationship', 'gay romance'].includes(name));
@@ -40,15 +45,19 @@ async function fromTmdb(day, token, fetcher) {
   const results = await Promise.all(['movie', 'series'].map(async (type) => {
     const tv = type === 'movie' ? 'primary_release_date' : 'first_air_date';
     const params = { with_keywords: chosen.map(({ id }) => id).join('|'), include_adult: 'false',
-      [tv + '.gte']: start, [tv + '.lte']: day, sort_by: tv + '.desc', language: 'pt-BR' };
+      [tv + '.gte']: start, [tv + '.lte']: day, sort_by: tv + '.desc', language: 'en-US' };
     const entries = [];
     for (let page = 1; page <= 3; page++) {
       const data = await tmdbRequest('discover/' + tmdbType(type), { ...params, page }, token, fetcher);
       for (const result of data?.results ?? []) {
         const releaseDate = result.release_date ?? result.first_air_date;
         const title = result.title ?? result.name;
-        if (title && releaseDate) entries.push({ title, type, tmdb: result.id, releaseDate,
-          source: 'TMDB', url: tmdbUrl(type, result.id) });
+        const overview = result.overview ?? '';
+        const signal = bodySignals.exec(overview)?.[0];
+        if (title && releaseDate && signal && adultSignals.test(overview) && !youthSignals.test(overview)) {
+          entries.push({ title, type, tmdb: result.id, releaseDate, source: 'TMDB', url: tmdbUrl(type, result.id),
+            signal, review: 'Confirmar a idade adulta e a função recorrente do tema em uma fonte editorial da obra.' });
+        }
       }
       if (page >= (data?.total_pages ?? 0)) break;
     }
@@ -57,7 +66,7 @@ async function fromTmdb(day, token, fetcher) {
   return results.flat();
 }
 
-export async function discover(day, titles, { token, fetcher } = {}) {
+export async function discover(day, titles, { token, fetcher, excluded = [] } = {}) {
   const knownSources = new Set(titles.flatMap((item) => item.editorial ?? []).map((value) => {
     const url = new URL(value);
     url.search = '';
@@ -65,7 +74,8 @@ export async function discover(day, titles, { token, fetcher } = {}) {
     return url.href;
   }));
   const knownTitles = new Set(titles.map((item) => normalize(item.title)));
-  const knownTmdb = new Set(titles.filter((item) => item.tmdb).map((item) => item.type + ':' + item.tmdb));
+  const knownImdb = new Set([...titles, ...excluded].map(({ imdb }) => imdb));
+  const knownTmdb = new Set([...titles, ...excluded].filter((item) => item.tmdb).map((item) => item.type + ':' + item.tmdb));
   const reports = await Promise.allSettled([
     ...feeds.map(async (feed) => {
       const html = await request(feed.url, { as: 'text', fetcher });
@@ -76,7 +86,8 @@ export async function discover(day, titles, { token, fetcher } = {}) {
     }),
     ...(token ? [fromTmdb(day, token, fetcher)] : [])
   ]);
-  const candidates = new Map();
+  const leads = new Map();
+  const qualified = new Map();
   const warnings = [];
   for (const [index, result] of reports.entries()) {
     if (result.status === 'rejected') {
@@ -85,19 +96,32 @@ export async function discover(day, titles, { token, fetcher } = {}) {
     }
     for (const item of result.value) {
       if (knownSources.has(item.url) || (item.tmdb ? knownTmdb.has(item.type + ':' + item.tmdb) : knownTitles.has(normalize(item.title)))) continue;
-      candidates.set(item.url, item);
+      (item.signal ? qualified : leads).set(item.url, item);
     }
   }
-  return { candidates: [...candidates.values()], warnings };
+  const checked = await mapLimited([...qualified.values()], 4, async (item) => {
+    const path = tmdbType(item.type) + '/' + item.tmdb + '/external_ids';
+    try {
+      const { imdb_id: imdb } = (await tmdbRequest(path, {}, token, fetcher)) ?? {};
+      return imdbPattern.test(imdb ?? '') && !knownImdb.has(imdb) ? { ...item, imdb } : null;
+    } catch (error) {
+      return { error: error.message };
+    }
+  });
+  const candidates = new Map();
+  for (const item of checked.filter(Boolean)) {
+    if (item.error) warnings.push({ source: 'TMDB', error: item.error });
+    else if (!candidates.has(item.imdb)) candidates.set(item.imdb, item);
+  }
+  return { candidates: [...candidates.values()], leads: [...leads.values()], warnings };
 }
 
 export async function verifyCandidate(imdb, type, { token, fetcher } = {}) {
-  const url = new URL('meta/' + type + '/' + imdb + '.json', cineBase);
-  const raw = (await request(url, { fetcher }))?.meta;
-  if (raw?.id !== imdb || raw.type !== type || !raw.name) throw new Error('IMDb e tipo não confirmados no Cinemeta.');
+  const raw = await cineMetadata({ imdb, type }, fetcher);
+  if (!raw?.name) throw new Error('IMDb e tipo não confirmados no Cinemeta.');
   const year = Number(String(raw.releaseInfo ?? raw.year ?? '').slice(0, 4));
   if (!Number.isInteger(year) || year < 1900) throw new Error('Cinemeta não retornou um ano válido.');
-  const curation = { imdb, type, year, title: decoded(raw.name), tags: [] };
+  const curation = { imdb, type, year, title: decoded(raw.name), status: 'review', reason: '', tags: [], editorial: [] };
   const metadata = mergeCine(curation, {}, raw);
   return { curation, metadata: { [imdb]: token ? await enrichTmdb(curation, metadata, token, fetcher) : metadata } };
 }

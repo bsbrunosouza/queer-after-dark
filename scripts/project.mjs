@@ -8,6 +8,10 @@ export const pageSize = 100;
 export const types = ['movie', 'series'];
 export const imdbPattern = /^tt[0-9]{7,10}$/u;
 export const isoDay = /^\d{4}-\d{2}-\d{2}$/u;
+export const editorialStatuses = {
+  approved: { label: 'Aprovados', suffix: '' },
+  review: { label: 'Em revisão', suffix: '-em-revisao' }
+};
 export const sources = {
   imdb: 'IMDb',
   tmdb: 'TMDB',
@@ -19,16 +23,18 @@ export const sources = {
 };
 
 export const collections = [
-  { id: 'filmes', name: 'Filmes', types: ['movie'], icon: 'film', description: 'Longas de ficção sobre desejo, intimidade e relações queer.',
+  { id: 'filmes', name: 'Filmes', types: ['movie'], icon: 'film', description: 'Ficção sobre desejo, intimidade e relações queer.',
     includes: (tags) => !tags.includes('doc') && !tags.includes('reality') },
   { id: 'series', name: 'Séries', types: ['series'], icon: 'series', description: 'Do romance contemporâneo às novelas sobrenaturais.',
     includes: (tags) => !tags.includes('doc') && !tags.includes('reality') },
   { id: 'reality-shows', name: 'Reality Shows', types: ['series'], icon: 'reality', description: 'Encontros, competição e performance diante das câmeras.', tag: 'reality' },
   { id: 'documentarios', name: 'Documentários e especiais', types, icon: 'doc', description: 'Memória, vida noturna, ativismo e histórias reais.', tag: 'doc' },
   { id: 'cinema-independente', name: 'Cinema independente', types: ['movie'], icon: 'indie', description: 'Vozes autorais, festivais e produções fora dos grandes estúdios.', tag: 'indie' },
-  { id: 'suspense-erotico', name: 'Suspense erótico', types, icon: 'thriller', description: 'Mistério, horror e histórias em que a atração traz perigo.', tag: 'thriller' },
+  { id: 'suspense-erotico', name: 'Suspense adulto', types, icon: 'thriller', description: 'Mistério, horror e histórias em que a atração traz perigo.', tag: 'thriller' },
+  { id: 'naturismo-liberdade-corporal', name: 'Naturismo e liberdade corporal', types, icon: 'film', description: 'Nudez social, autonomia e expressão corporal.', tag: 'body' },
   { id: 'outtv-originals', name: 'OUTtv Originals', types: ['series'], icon: 'network', description: 'Séries e formatos originais da rede OUTtv.', tag: 'out' },
   { id: 'here-tv-originals', name: 'Here TV Originals', types, icon: 'network', description: 'Produções que a Here TV reúne em seu catálogo de originais.', tag: 'here' },
+  { id: 'brasil', name: 'Brasil', types, icon: 'film', description: 'Produções e coproduções brasileiras.', tag: 'brazil' },
   { id: 'lancamentos', name: 'Lançamentos recentes', types, icon: 'recent', description: 'Estreias do ano corrente e dos dois anos anteriores.', recent: true }
 ];
 
@@ -64,8 +70,8 @@ export function compareRecent(a, b) {
   return release(b).localeCompare(release(a));
 }
 
-export const sectionName = (collection, type) => 'Queer After Dark — ' + collection.name +
-  (collection.types.length === 1 ? '' : type === 'movie' ? ' (Filmes)' : ' (Séries)');
+export const sectionName = (collection, type, status) => 'Queer After Dark — ' + collection.name +
+  ' · ' + editorialStatuses[status].label + (collection.types.length === 1 ? '' : type === 'movie' ? ' (Filmes)' : ' (Séries)');
 
 export function projectCatalogs(titles, day) {
   return collections.map((collection) => {
@@ -78,10 +84,18 @@ export function projectCatalogs(titles, day) {
       return collection.includes?.(item.tags) ?? item.tags.includes(collection.tag);
     });
     const ordered = collection.recent ? eligible.sort(compareRecent) : eligible;
-    const sections = collection.types.map((type) => ({
-      descriptor: { type, id: collection.id, name: sectionName(collection, type), extra: [{ name: 'skip', isRequired: false }] },
-      items: ordered.filter((item) => item.type === type)
-    }));
-    return { ...collection, count: ordered.length, sections };
+    const counts = {};
+    const sections = Object.entries(editorialStatuses).flatMap(([status, { suffix }]) => {
+      const entries = ordered.filter((item) => item.status === status);
+      counts[status] = entries.length;
+      return collection.types.map((type) => ({
+        descriptor: {
+          type, id: collection.id + suffix,
+          name: sectionName(collection, type, status), extra: [{ name: 'skip', isRequired: false }]
+        },
+        items: entries.filter((item) => item.type === type)
+      }));
+    });
+    return { ...collection, count: ordered.length, counts, sections };
   });
 }

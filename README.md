@@ -6,17 +6,19 @@ Addon de descoberta para o Stremio, com curadoria de cinema e televisão queer v
 
 | Coleção | O que reúne |
 | --- | --- |
-| Filmes | Longas e especiais de ficção |
+| Filmes | Longas, médias e curtas de ficção |
 | Séries | Ficção seriada, minisséries e web séries |
 | Reality Shows | Encontros, competição e performance |
 | Documentários e especiais | Histórias reais, memória queer e bastidores |
 | Cinema independente | Cinema autoral, de festivais e distribuidoras independentes |
-| Suspense erótico | Atração, perigo, mistério e horror |
+| Suspense adulto | Atração, perigo, mistério e horror |
+| Naturismo e liberdade corporal | Nudez social, autonomia e expressão corporal |
 | OUTtv Originals | Originais identificados pela emissora |
 | Here TV Originals | Obras que a Here TV reúne em seu catálogo oficial de originais |
+| Brasil | Produções e coproduções brasileiras |
 | Lançamentos recentes | Estreias do ano corrente e dos dois anos anteriores |
 
-As coleções ficam na página inicial e em **Descobrir**. Nos catálogos com os dois formatos, o manifesto oferece uma seção em Filmes e outra em Séries. Cada obra mantém seu tipo e IMDb ID. Uma obra pode aparecer em mais de uma coleção e entra uma única vez na contagem geral.
+Cada coleção tem as seções **Aprovados** e **Em revisão** na página inicial e em **Descobrir**. A seção de revisão reúne obras já avaliadas individualmente que ainda precisam de confirmação editorial. Nos catálogos com os dois formatos, o manifesto oferece cada seção em Filmes e em Séries. O cliente pode ocultar seções vazias. Cada obra mantém seu tipo e IMDb ID. Uma obra pode aparecer em mais de uma coleção e entra uma única vez nas contagens gerais.
 
 ## Instalação
 
@@ -24,9 +26,11 @@ As coleções ficam na página inicial e em **Descobrir**. Nos catálogos com os
 2. No Stremio Web, use **Copiar URL do Manifesto** e cole a URL HTTPS na busca de addons. Este procedimento também funciona no aplicativo quando o navegador não abre o link de instalação. [Manifesto](https://bsbrunosouza.github.io/queer-after-dark/manifest.json)
 3. No Android TV e no Fire TV com o aplicativo oficial para Fire OS, instale primeiro em um computador ou celular e entre na TV com a mesma conta Stremio. [Stremio no Fire OS](https://blog.stremio.com/stremio-is-now-available-on-fire-os-store/)
 
+Se já instalou a versão anterior, cole novamente a URL do manifesto na busca de addons para recarregar as seções. [Guia do Stremio](https://stremio.github.io/stremio-addon-guide/step2)
+
 Os detalhes e episódios são resolvidos pelo Cinemeta, pelo AIOMetadata ou por outro provedor compatível habilitado. O AIOStreams e os outros addons de streaming recebem os identificadores IMDb convencionais. A cobertura e a reprodução dependem dos provedores habilitados e das fontes autorizadas disponíveis para cada obra.
 
-Consulte o [relatório de validação](RELATORIO.md) para ver as quantidades e os testes da versão inicial.
+Consulte o [relatório de validação](RELATORIO.md) para ver as quantidades e os testes.
 
 ## Rodar localmente
 
@@ -63,17 +67,17 @@ Mantenha a URL do manifesto, o identificador do addon e as combinações de tipo
 
 ## Manutenção
 
-A rotina roda toda segunda-feira às 08h23 UTC, 05h23 em Brasília. Ela confere os IDs no Cinemeta, consulta anúncios da OUTtv, obras recentes da Here TV e a seleção da Strand Releasing, e gera candidatos para avaliação. O resumo do workflow lista os candidatos e o artefato **revisao-editorial** guarda o relatório detalhado por 60 dias. O workflow grava apenas atualizações factuais em `data/metadata.json`. As entradas aprovadas, as etiquetas e as correções manuais ficam em `data/curation.json`. Uma falha de rede preserva os dados já obtidos e aparece no relatório.
+A rotina roda toda segunda-feira às 08h23 UTC, 05h23 em Brasília. Ela confere os IDs no Cinemeta e registra anúncios da OUTtv, da Here TV e da Strand Releasing como pistas de pesquisa. Com TMDB habilitado, a fila de candidatos exige identificação IMDb, contexto queer adulto e indício específico ligado ao corpo ou à intimidade. O artefato **revisao-editorial** guarda o relatório por 60 dias. O workflow atualiza os dados factuais em `data/metadata.json`. As decisões, etiquetas e correções manuais ficam em `data/curation.json`. Uma falha de rede preserva os dados já obtidos e aparece no relatório.
 
 A chave é opcional. Para atualizar títulos, sinopses, artes e classificações pelo TMDB e ampliar a descoberta semanal, adicione seu **API Read Access Token** ao Secret `TMDB_READ_TOKEN`. Na máquina local, passe a mesma variável de ambiente ao processo. `npm run maintain` gera uma proposta em `work/`. Use `npm run maintain -- --write` para aplicá-la ao arquivo de metadados. Se a branch `main` bloquear commits do GitHub Actions, baixe `proposed-metadata.json` do artefato e incorpore a proposta por pull request. Para executar semanalmente, mantenha os workflows agendados habilitados no repositório.
 
 Para incluir uma obra:
 
-1. Confirme o recorte adulto e a identidade em uma fonte confiável. Rode `npm run maintain -- verify ttXXXXXXX movie` ou troque `movie` por `series`. O comando gera uma entrada de curadoria e um registro de metadados para revisão.
-2. Revise o ano, acrescente as etiquetas e as URLs editoriais e copie os dois objetos para os respectivos arquivos. Para originais da OUTtv ou Here TV, registre uma fonte oficial. Use `overrides` na curadoria para preservar traduções, correções e classificações verificadas.
+1. Aplique as [diretrizes editoriais](EDITORIAL_GUIDELINES.md) e confirme a identidade em uma fonte confiável. Rode `npm run maintain -- verify ttXXXXXXX movie` ou troque `movie` por `series`. O comando gera um rascunho de curadoria e um registro de metadados.
+2. Registre `status` como `approved` ou `review`, preencha a justificativa em `reason` e informe as URLs em `editorial`. Revise o ano e as etiquetas antes de copiar os dois objetos para os respectivos arquivos. Para originais da OUTtv ou Here TV, registre uma fonte oficial. Use `overrides` na curadoria para preservar correções verificadas.
 3. Atualize `updatedAt` da curadoria para a data da revisão em formato `AAAA-MM-DD`. Rode `npm run validate` e `npm test` antes de enviar à `main`.
 
-Para retirar uma obra, remova o registro dos dois arquivos e atualize a data da curadoria. As etiquetas disponíveis são `reality`, `doc`, `indie`, `thriller`, `out` e `here`. O código calcula Lançamentos recentes pelo ano de estreia, com a data completa para os títulos que a têm. Classificações incluem o país de emissão e o URL da fonte. Uma classificação estrangeira conserva seu valor original.
+Para retirar uma obra, remova o registro dos dois arquivos e atualize a data da curadoria. Para uma reprovação, guarde os identificadores em `data/discovery-exclusions.json` para evitar sugestão repetida pelo TMDB. As etiquetas disponíveis são `reality`, `doc`, `indie`, `thriller`, `body`, `out`, `here` e `brazil`. O código calcula Lançamentos recentes pelo ano de estreia, com a data completa para os títulos que a têm. Classificações incluem o país de emissão e o URL da fonte. Uma classificação estrangeira conserva seu valor original.
 
 ## Curadoria e créditos
 
