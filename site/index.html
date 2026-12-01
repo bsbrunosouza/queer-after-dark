@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d13">
+  <meta name="description" content="Uma curadoria de cinema e televisão queer para o público adulto, com foco em histórias gays masculinas. Instale no Stremio.">
+  <title>Queer After Dark — Curadoria para Stremio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/install.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-content">
+      <a class="wordmark" href="./"><img src="assets/mark.svg" alt="" width="34" height="34">Queer After Dark</a>
+      <nav aria-label="Navegação principal">
+        <a href="#catalogos">Catálogos</a>
+        <a href="#instalacao">Como instalar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-content">
+        <p class="kicker"><span></span> Curadoria para Stremio</p>
+        <h1 id="hero-title">Queer<br><em>After Dark</em></h1>
+        <p class="lead">Cinema e televisão queer para o público adulto. Histórias de desejo, intimidade e liberdade, com foco em produções gays masculinas.</p>
+        <div class="actions">
+          <a class="button primary" id="install-link" href="@@INSTALL@@"><svg aria-hidden="true"><use href="assets/icons.svg#play"></use></svg>Instalar no Stremio</a>
+          <button class="button secondary" id="copy-button" type="button" hidden><svg aria-hidden="true"><use href="assets/icons.svg#copy"></use></svg>Copiar URL do Manifesto</button>
+        </div>
+        <p class="copy-status" id="copy-status" role="status"></p>
+      </div>
+    </section>
+
+    <div class="stats">
+      <dl class="wrap stat-grid">
+        <div><dt>Títulos únicos</dt><dd>@@COUNT@@</dd></div>
+        <div><dt>Catálogos</dt><dd>@@COLLECTIONS@@</dd></div>
+        <div><dt>Última atualização</dt><dd><time datetime="@@DATE@@">@@DATE_LABEL@@</time></dd></div>
+      </dl>
+    </div>
+
+    <section class="wrap collection-section" id="catalogos" aria-labelledby="catalog-title">
+      <div class="collection-header">
+        <h2 id="catalog-title">Catálogos</h2>
+        <p>Explore por formato, tema ou emissora. Algumas obras fazem parte de mais de uma seleção.</p>
+      </div>
+      <ul class="catalog-list">
+        @@ROWS@@
+      </ul>
+    </section>
+
+    <section class="installation" id="instalacao" aria-labelledby="install-title">
+      <div class="wrap install-grid">
+        <div>
+          <h2 id="install-title">Como instalar</h2>
+          <p class="install-note">No Android TV e Fire TV, instale primeiro pelo computador ou celular e use a mesma conta Stremio na TV.</p>
+        </div>
+        <div>
+          <ol>
+            <li>Selecione <strong>Instalar no Stremio</strong> e confirme a instalação no aplicativo.</li>
+            <li>Se o aplicativo não abrir, copie o endereço abaixo e cole-o na busca de addons do Stremio.</li>
+            <li>Encontre as coleções na tela inicial ou em <strong>Descobrir</strong>, nos tipos Filmes e Séries.</li>
+          </ol>
+          <label class="manifest-label" for="manifest-url">URL do manifesto</label>
+          <input id="manifest-url" readonly value="@@MANIFEST@@" spellcheck="false" aria-describedby="manifest-note">
+          <p id="manifest-note">A reprodução depende dos seus addons de streaming e das fontes autorizadas disponíveis para cada obra.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span><img src="assets/mark.svg" alt="" width="24" height="24">Queer After Dark</span>
+    <a href="manifest.json">manifest.json</a>
+    <div class="credits">
+      <a href="https://www.themoviedb.org/"><img src="assets/tmdb.svg" alt="The Movie Database" width="84" height="12"></a>
+      <p lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+    </div>
+  </footer>
+</body>
+</html>

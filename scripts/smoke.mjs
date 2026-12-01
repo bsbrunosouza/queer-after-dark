@@ -1,0 +1,67 @@
+import assert from 'node:assert/strict';
+import { pathToFileURL } from 'node:url';
+import { imdbPattern, pageSize } from './project.mjs';
+
+export async function smoke(base, { allFiles = false } = {}) {
+  const routes = [];
+  async function json(path) {
+    const response = await fetch(new URL(path, base), {
+      headers: { Origin: 'https://web.stremio.com' },
+      signal: AbortSignal.timeout(20_000)
+    });
+    assert.equal(response.status, 200, path);
+    assert.match(response.headers.get('content-type') || '', /application\/json/u, path);
+    assert.equal(response.headers.get('access-control-allow-origin'), '*', path);
+    routes.push(path);
+    return response.json();
+  }
+
+  const manifest = await json('manifest.json');
+  assert.deepEqual(manifest.resources, ['catalog']);
+  assert.deepEqual(manifest.types, ['movie', 'series']);
+  assert.deepEqual(manifest.idPrefixes, ['tt']);
+  assert.equal(new Set(manifest.catalogs.map(({ type, id }) => type + '/' + id)).size, manifest.catalogs.length);
+  assert.equal(new Set(manifest.catalogs.map(({ id }) => id)).size, 9);
+  const allIds = new Set();
+
+  await Promise.all(manifest.catalogs.map(async ({ type, id, extra }) => {
+    assert.ok(manifest.types.includes(type));
+    assert.deepEqual(extra, [{ name: 'skip', isRequired: false }]);
+    const path = 'catalog/' + type + '/' + id;
+    let page = await json(path + '.json');
+    const first = page;
+    const ids = new Set();
+    let offset = 0;
+    while (page.metas.length) {
+      assert.ok(page.metas.length <= pageSize);
+      for (const item of page.metas) {
+        assert.ok(imdbPattern.test(item.id) && item.type === type && item.name && !ids.has(item.id), path + ': ' + item.id);
+        ids.add(item.id);
+        allIds.add(item.id);
+      }
+      offset += page.metas.length;
+      page = await json(path + '/skip=' + offset + '.json');
+    }
+    if (allFiles) {
+      assert.deepEqual(await json(path + '/skip=0.json'), first);
+      if (offset % pageSize !== 0) {
+        assert.deepEqual(await json(path + '/skip=' + (Math.ceil(offset / pageSize) * pageSize) + '.json'), { metas: [] });
+      }
+    }
+  }));
+  const page = await fetch(base, { signal: AbortSignal.timeout(20_000) });
+  assert.equal(page.status, 200);
+  const html = await page.text();
+  for (const element of ['Queer After Dark', 'Instalar no Stremio', 'Copiar URL do Manifesto', 'Documentários e especiais']) {
+    assert.ok(html.includes(element), element);
+  }
+  assert.doesNotMatch(html, /@@[A-Z_]+@@/u);
+  return { routes: routes.length, catalogs: manifest.catalogs.length, titles: allIds.size };
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const base = new URL(process.argv[2] || 'http://127.0.0.1:4173/');
+  if (!base.pathname.endsWith('/')) base.pathname += '/';
+  const output = await smoke(base, { allFiles: true });
+  console.log(output);
+}

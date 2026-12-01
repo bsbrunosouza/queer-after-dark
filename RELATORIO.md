@@ -1,0 +1,67 @@
+# Relatório de validação
+
+Validação de 1º de dezembro de 2026 com Node.js 24 no Windows.
+
+Foram verificados **314 títulos únicos**. São 250 registros do tipo `movie` e 64 do tipo `series`. A conferência usou a base pública do IMDb para identidade, tipo e ano, o Cinemeta para resolução pelo IMDb ID e o TMDB ou o cruzamento TMDB–Letterboxd para os identificadores complementares. As dez referências editoriais do pedido estão incluídas.
+
+| Catálogo | Títulos | Filmes | Séries |
+| --- | ---: | ---: | ---: |
+| Filmes | 207 | 207 | — |
+| Séries | 46 | — | 46 |
+| Reality Shows | 13 | — | 13 |
+| Documentários e especiais | 48 | 43 | 5 |
+| Cinema independente | 212 | 212 | — |
+| Suspense erótico | 22 | 16 | 6 |
+| OUTtv Originals | 9 | — | 9 |
+| Here TV Originals | 21 | 9 | 12 |
+| Lançamentos recentes | 30 | 19 | 11 |
+
+São nove coleções editoriais e 13 seções no manifesto. A mesma obra pode aparecer em coleções diferentes e é deduplicada dentro de cada seção.
+
+## Metadados
+
+| Campo | Registros preenchidos |
+| --- | ---: |
+| Título original | 314 |
+| Título em português brasileiro distinto do título de fallback | 155 |
+| Sinopse em português brasileiro | 199 |
+| ID TMDB | 314 |
+| URL de pôster | 314 |
+| URL de background | 314 |
+| Gêneros | 314 |
+| Classificação com país e fonte | 139 |
+| País de origem | 314 |
+| Emissora ou distribuidora | 40 |
+| Sinopse em pelo menos um idioma | 314 |
+| Classificação brasileira | 53 |
+
+A página de instalação usa somente a arte editorial original. Os catálogos usam URLs de arte dos provedores. A verificação de arte abrangeu o formato das URLs e amostras das fichas de origem.
+
+## Testes e verificação ao vivo
+
+- `node scripts/validate.mjs` e `node --test` passaram. Os sete testes cobrem deduplicação, formatos, filtros, preservação de dados, traduções e classificações, fila editorial, instalação e cópia simuladas e integração HTTP.
+- `node scripts/smoke.mjs http://127.0.0.1:4173/` confirmou 57 rotas JSON com HTTP 200, tipo de conteúdo JSON e CORS aberto para o Stremio Web. O teste percorreu o manifesto, as 13 seções, as páginas adicionais e as respostas vazias ao fim da paginação. A integração testou os arquivos da página e confirmou HTTP 404 em rotas de streaming e de detalhes.
+- O YAML do workflow, o encadeamento dos jobs e a URL de publicação passada para a verificação pós-deploy foram analisados localmente. O exemplo oficial do Stremio no GitHub Pages retornou HTTP 200 com `Access-Control-Allow-Origin: *` por HTTPS. [Exemplo oficial](https://stremio.github.io/stremio-static-addon-example/manifest.json) · [Configuração do Cloudflare Pages](https://developers.cloudflare.com/pages/configuration/headers/)
+- A execução ao vivo de manutenção sem token consultou o Cinemeta, a Here TV, a OUTtv e a Strand Releasing. Conferiu 314 identidades, registrou 20 candidatos para revisão, encontrou 0 IDs inválidos e preservou os anos curados nas 5 divergências abaixo. O comando de revisão por ID foi exercitado com `Laid Bare`.
+
+| Título | Observação na rotina de manutenção |
+| --- | --- |
+| A Place of Our Own | Cinemeta informa 2024. A estreia curada é 2022. |
+| The Happy Prince | Cinemeta informa 2014. A estreia curada é 2018. |
+| I Am Michael | Cinemeta informa 2017. A estreia curada é 2015. |
+| I Love You Phillip Morris | Cinemeta informa 2011. A estreia curada é 2009. |
+| Yes I Am: The Ric Weiland Story | Cinemeta informa 2023. A estreia curada é 2021. |
+
+## Alcance da validação
+
+A compatibilidade com Desktop, Web, Android, Android TV e Fire TV foi verificada pelo protocolo de catálogos. Os IMDb IDs e tipos permitem que Cinemeta, AIOMetadata e AIOStreams recebam as referências esperadas. A instalação nos clientes, a resolução em instâncias reais dos addons, a verificação gráfica assistida e o teste do domínio público seguem pendentes. A suíte verificou a página e simulou os controles de instalação localmente. [Protocolo Stremio](https://github.com/Stremio/stremio-addon-sdk/blob/master/docs/protocol.md) · [Cinemeta](https://github.com/Stremio/stremio-addon-sdk/blob/master/docs/advanced.md) · [AIOMetadata](https://github.com/cedya77/aiometadata) · [AIOStreams](https://github.com/Viren070/AIOStreams) · [Fire OS](https://blog.stremio.com/stremio-is-now-available-on-fire-os-store/)
+
+A verificação pública por HTTPS fica no último job do GitHub Actions e será executada após a ativação do Pages. Consulte o [README](README.md) para publicar e obter os endereços definitivos.
+
+## Arte da página
+
+A arte em [site/assets/hero.webp](site/assets/hero.webp) foi criada no ImageGen integrado. O arquivo otimizado reproduz a fotografia gerada.
+
+### Prompt de geração
+
+> Create just a photograph, no lettering or page design, wide landscape website hero for a sophisticated Brazilian queer film curation project. Moody analog 35mm photography from an imagined independent queer film: two adult men, one Black with close-cropped hair and one Latino with wavy dark hair, fully clothed in black coats, sit face to face in a late-night cinema, looking at each other across empty space, in profile silhouettes. A large magenta/purple light blooms in atmospheric haze behind them. The men and bloom occupy the right two-thirds, left edge fades smoothly to almost black #100c14 for overlay. Dark burgundy shadows, accurate natural adult faces, subtle film grain, intimate, serious, elegant. No nudity or kissing, no writing, no objects that resemble text. Photograph only, 3:2 or wide landscape.

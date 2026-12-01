@@ -1,0 +1,3090 @@
+{
+  "updatedAt": "2026-12-01",
+  "titles": [
+    {
+      "imdb": "tt2852458",
+      "type": "movie",
+      "year": 2013,
+      "title": "Stranger by the Lake",
+      "tags": [
+        "indie",
+        "thriller"
+      ],
+      "editorial": [
+        "https://www.festival-cannes.com/en/f/l-inconnu-du-lac/"
+      ]
+    },
+    {
+      "imdb": "tt8307082",
+      "type": "movie",
+      "year": 2018,
+      "title": "Sauvage / Wild",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.semainedelacritique.com/en/edition/2018/movie/sauvage"
+      ]
+    },
+    {
+      "imdb": "tt16252698",
+      "type": "movie",
+      "year": 2023,
+      "title": "Passages",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://mubi.com/en/films/passages-2022"
+      ]
+    },
+    {
+      "imdb": "tt24176060",
+      "type": "movie",
+      "year": 2024,
+      "title": "Queer",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://a24films.com/films/queer"
+      ]
+    },
+    {
+      "imdb": "tt24146896",
+      "type": "movie",
+      "year": 2023,
+      "title": "Rotting in the Sun",
+      "tags": [
+        "indie",
+        "thriller"
+      ],
+      "editorial": [
+        "https://mubi.com/en/films/rotting-in-the-sun"
+      ]
+    },
+    {
+      "imdb": "tt32321317",
+      "type": "movie",
+      "year": 2025,
+      "title": "Pillion",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.frameline.org/films/frameline49/pillion"
+      ]
+    },
+    {
+      "imdb": "tt27550504",
+      "type": "movie",
+      "year": 2025,
+      "title": "Plainclothes",
+      "tags": [
+        "indie",
+        "thriller"
+      ]
+    },
+    {
+      "imdb": "tt31322753",
+      "type": "movie",
+      "year": 2025,
+      "title": "Twinless",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt15799524",
+      "type": "movie",
+      "year": 2025,
+      "title": "The History of Sound",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt34250044",
+      "type": "movie",
+      "year": 2025,
+      "title": "Peter Hujar's Day",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt30317033",
+      "type": "movie",
+      "year": 2024,
+      "title": "Sebastian",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.frameline.org/films/frameline48/sebastian"
+      ]
+    },
+    {
+      "imdb": "tt15042300",
+      "type": "movie",
+      "year": 2024,
+      "title": "On Swift Horses",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt32214413",
+      "type": "movie",
+      "year": 2025,
+      "title": "The Wedding Banquet",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0107156",
+      "type": "movie",
+      "year": 1993,
+      "title": "The Wedding Banquet",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt31883677",
+      "type": "movie",
+      "year": 2025,
+      "title": "A Night Like This",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt23888758",
+      "type": "movie",
+      "year": 2024,
+      "title": "Layla",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt22803220",
+      "type": "movie",
+      "year": 2023,
+      "title": "National Anthem",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt20114686",
+      "type": "movie",
+      "year": 2023,
+      "title": "Femme",
+      "tags": [
+        "indie",
+        "thriller"
+      ]
+    },
+    {
+      "imdb": "tt21192142",
+      "type": "movie",
+      "year": 2023,
+      "title": "All of Us Strangers",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt15837314",
+      "type": "movie",
+      "year": 2023,
+      "title": "The Mattachine Family",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt18626656",
+      "type": "movie",
+      "year": 2022,
+      "title": "Lie with Me",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt13139228",
+      "type": "movie",
+      "year": 2022,
+      "title": "My Policeman",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt15218000",
+      "type": "movie",
+      "year": 2022,
+      "title": "Fire Island",
+      "tags": []
+    },
+    {
+      "imdb": "tt9731598",
+      "type": "movie",
+      "year": 2022,
+      "title": "Bros",
+      "tags": []
+    },
+    {
+      "imdb": "tt13495458",
+      "type": "movie",
+      "year": 2022,
+      "title": "The Inspection",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt14967472",
+      "type": "movie",
+      "year": 2022,
+      "title": "Of an Age",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt7947604",
+      "type": "movie",
+      "year": 2022,
+      "title": "In from the Side",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt20600384",
+      "type": "movie",
+      "year": 2022,
+      "title": "Benediction",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt6852178",
+      "type": "movie",
+      "year": 2021,
+      "title": "Benediction",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt12850216",
+      "type": "movie",
+      "year": 2022,
+      "title": "Unidentified Objects",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt22170828",
+      "type": "movie",
+      "year": 2022,
+      "title": "A Place of Our Own",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://2022.tiff-jp.net/en/lineup/film/3502ASF08"
+      ]
+    },
+    {
+      "imdb": "tt15041866",
+      "type": "movie",
+      "year": 2021,
+      "title": "The Swimmer",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt14775784",
+      "type": "movie",
+      "year": 2021,
+      "title": "Great Freedom",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt4061620",
+      "type": "movie",
+      "year": 2021,
+      "title": "Firebird",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt12683198",
+      "type": "movie",
+      "year": 2020,
+      "title": "Beyto",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt12685274",
+      "type": "movie",
+      "year": 2021,
+      "title": "The Sixth Reel",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt10199914",
+      "type": "movie",
+      "year": 2020,
+      "title": "The Boys in the Band",
+      "tags": []
+    },
+    {
+      "imdb": "tt0065488",
+      "type": "movie",
+      "year": 1970,
+      "title": "The Boys in the Band",
+      "tags": []
+    },
+    {
+      "imdb": "tt10375470",
+      "type": "movie",
+      "year": 2020,
+      "title": "Supernova",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt9845398",
+      "type": "movie",
+      "year": 2019,
+      "title": "End of the Century",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt11719648",
+      "type": "movie",
+      "year": 2020,
+      "title": "Dry Wind",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt9187214",
+      "type": "movie",
+      "year": 2019,
+      "title": "The Strong Ones",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt8090564",
+      "type": "movie",
+      "year": 2019,
+      "title": "Monsoon",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt9733388",
+      "type": "movie",
+      "year": 2020,
+      "title": "Sublet",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt10268550",
+      "type": "movie",
+      "year": 2020,
+      "title": "Minyan",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt9112712",
+      "type": "movie",
+      "year": 2020,
+      "title": "Breaking Fast",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt8963708",
+      "type": "movie",
+      "year": 2019,
+      "title": "And Then We Danced",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt8291806",
+      "type": "movie",
+      "year": 2019,
+      "title": "Pain and Glory",
+      "tags": []
+    },
+    {
+      "imdb": "tt8767908",
+      "type": "movie",
+      "year": 2019,
+      "title": "Matthias & Maxime",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt9789686",
+      "type": "movie",
+      "year": 2019,
+      "title": "The Blonde One",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt7455076",
+      "type": "movie",
+      "year": 2018,
+      "title": "Benjamin",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt6918220",
+      "type": "movie",
+      "year": 2019,
+      "title": "The Shiny Shrimps",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt17049112",
+      "type": "movie",
+      "year": 2022,
+      "title": "The Revenge of the Shiny Shrimps",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt8800266",
+      "type": "movie",
+      "year": 2019,
+      "title": "Ema",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt7534054",
+      "type": "movie",
+      "year": 2018,
+      "title": "Sorry Angel",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt6999052",
+      "type": "movie",
+      "year": 2018,
+      "title": "Mario",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt6280608",
+      "type": "movie",
+      "year": 2018,
+      "title": "Postcards from London",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://strandreleasing.com/films/postcards-from-london/"
+      ]
+    },
+    {
+      "imdb": "tt5460880",
+      "type": "movie",
+      "year": 2018,
+      "title": "Ideal Home",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2404639",
+      "type": "movie",
+      "year": 2018,
+      "title": "The Happy Prince",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.berlinale.de/en/2018/programme/201816067.html",
+        "https://www.sonyclassics.com/thehappyprince/"
+      ],
+      "overrides": {
+        "descriptionPtBr": "Nos últimos anos de vida, Oscar Wilde relembra seus amores e sua queda enquanto vive no exílio europeu, longe dos salões que o celebraram.",
+        "genres": [
+          "Biografia",
+          "Drama"
+        ],
+        "countries": [
+          "Reino Unido",
+          "Bélgica",
+          "Itália",
+          "Alemanha",
+          "França"
+        ],
+        "distributor": "Sony Pictures Classics",
+        "certifications": [
+          {
+            "region": "US",
+            "rating": "R",
+            "source": "https://www.imdb.com/title/tt2404639/"
+          }
+        ]
+      }
+    },
+    {
+      "imdb": "tt6773126",
+      "type": "movie",
+      "year": 2018,
+      "title": "Tucked",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt8795582",
+      "type": "movie",
+      "year": 2018,
+      "title": "Consequences",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt5635086",
+      "type": "movie",
+      "year": 2017,
+      "title": "God's Own Country",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt6099416",
+      "type": "movie",
+      "year": 2017,
+      "title": "Discreet",
+      "tags": [
+        "indie",
+        "thriller"
+      ]
+    },
+    {
+      "imdb": "tt5226984",
+      "type": "movie",
+      "year": 2017,
+      "title": "Tom of Finland",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt5954892",
+      "type": "movie",
+      "year": 2017,
+      "title": "Paths",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt6333070",
+      "type": "movie",
+      "year": 2017,
+      "title": "The Wound",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt3278224",
+      "type": "movie",
+      "year": 2017,
+      "title": "I Dream in Another Language",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt6256872",
+      "type": "movie",
+      "year": 2017,
+      "title": "A Moment in the Reeds",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt4830786",
+      "type": "movie",
+      "year": 2017,
+      "title": "The Cakemaker",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt3713030",
+      "type": "movie",
+      "year": 2015,
+      "title": "I Am Michael",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.sundance.org/blogs/sundance-institute-announces-films-in-premieres-and-documentary-premieres-for-2015-sundance-film-festival-3/"
+      ]
+    },
+    {
+      "imdb": "tt6665464",
+      "type": "movie",
+      "year": 2017,
+      "title": "The Marriage",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt4975722",
+      "type": "movie",
+      "year": 2016,
+      "title": "Moonlight",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt5096628",
+      "type": "movie",
+      "year": 2016,
+      "title": "Paris 05:59: Théo & Hugo",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt4929038",
+      "type": "movie",
+      "year": 2016,
+      "title": "The Ornithologist",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt5254640",
+      "type": "movie",
+      "year": 2016,
+      "title": "Spa Night",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt5883632",
+      "type": "movie",
+      "year": 2016,
+      "title": "Esteros",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt4327510",
+      "type": "movie",
+      "year": 2016,
+      "title": "Retake",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt4027504",
+      "type": "movie",
+      "year": 2016,
+      "title": "Lazy Eye",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt5106400",
+      "type": "movie",
+      "year": 2016,
+      "title": "Shared Rooms",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt3978720",
+      "type": "movie",
+      "year": 2015,
+      "title": "4th Man Out",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1702429",
+      "type": "movie",
+      "year": 2015,
+      "title": "Eisenstein in Guanajuato",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://strandreleasing.com/films/eisenstein-guanajuato/"
+      ],
+      "overrides": {
+        "descriptionPtBr": "Em 1931, Sergei Eisenstein viaja ao México para filmar. Em Guanajuato, a convivência com seu guia o leva a questionar suas certezas sobre sexo, arte e morte."
+      }
+    },
+    {
+      "imdb": "tt3185602",
+      "type": "movie",
+      "year": 2015,
+      "title": "Front Cover",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://strandreleasing.com/films/front-cover/"
+      ],
+      "overrides": {
+        "descriptionPtBr": "Um estilista gay de Nova York se envolve com um ator chinês que contrata seus serviços e evita falar publicamente sobre sua sexualidade."
+      }
+    },
+    {
+      "imdb": "tt5160154",
+      "type": "movie",
+      "year": 2016,
+      "title": "The Pass",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2199543",
+      "type": "movie",
+      "year": 2014,
+      "title": "Futuro Beach",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt3148952",
+      "type": "movie",
+      "year": 2014,
+      "title": "The Circle",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt3607322",
+      "type": "movie",
+      "year": 2014,
+      "title": "The Third One",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2991092",
+      "type": "movie",
+      "year": 2013,
+      "title": "Eastern Boys",
+      "tags": [
+        "indie",
+        "thriller"
+      ]
+    },
+    {
+      "imdb": "tt1815717",
+      "type": "movie",
+      "year": 2013,
+      "title": "Gerontophilia",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1684226",
+      "type": "movie",
+      "year": 2014,
+      "title": "The Normal Heart",
+      "tags": []
+    },
+    {
+      "imdb": "tt2639344",
+      "type": "movie",
+      "year": 2014,
+      "title": "Love Is Strange",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2624412",
+      "type": "movie",
+      "year": 2014,
+      "title": "Boulevard",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2560102",
+      "type": "movie",
+      "year": 2014,
+      "title": "Lilting",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2407380",
+      "type": "movie",
+      "year": 2013,
+      "title": "Test",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2486880",
+      "type": "movie",
+      "year": 2014,
+      "title": "Such Good People",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt3239442",
+      "type": "movie",
+      "year": 2014,
+      "title": "The 10 Year Plan",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2397531",
+      "type": "movie",
+      "year": 2013,
+      "title": "Pit Stop",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2617828",
+      "type": "movie",
+      "year": 2013,
+      "title": "Free Fall",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2776106",
+      "type": "movie",
+      "year": 2013,
+      "title": "Floating Skyscrapers",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2318625",
+      "type": "movie",
+      "year": 2012,
+      "title": "Out in the Dark",
+      "tags": [
+        "indie",
+        "thriller"
+      ]
+    },
+    {
+      "imdb": "tt2801746",
+      "type": "movie",
+      "year": 2013,
+      "title": "Hawaii",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2357788",
+      "type": "movie",
+      "year": 2013,
+      "title": "Bridegroom",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt2573206",
+      "type": "movie",
+      "year": 2013,
+      "title": "Big Gay Love",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2011953",
+      "type": "movie",
+      "year": 2012,
+      "title": "Keep the Lights On",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1705113",
+      "type": "movie",
+      "year": 2012,
+      "title": "Joshua Tree, 1951: A Portrait of James Dean",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2066176",
+      "type": "movie",
+      "year": 2012,
+      "title": "Any Day Now",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1934269",
+      "type": "movie",
+      "year": 2012,
+      "title": "Yossi",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1368491",
+      "type": "movie",
+      "year": 2009,
+      "title": "Undertow",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1789074",
+      "type": "movie",
+      "year": 2011,
+      "title": "The Night Watch",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1045772",
+      "type": "movie",
+      "year": 2009,
+      "title": "I Love You Phillip Morris",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.sundance.org/blogs/watch-collaborators-team-up-for-15-meet-the-artist-fest-alum-videos/"
+      ]
+    },
+    {
+      "imdb": "tt1426320",
+      "type": "movie",
+      "year": 2010,
+      "title": "BearCity",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2005156",
+      "type": "movie",
+      "year": 2012,
+      "title": "BearCity 2: The Proposal",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt4945528",
+      "type": "movie",
+      "year": 2016,
+      "title": "BearCity 3",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1408972",
+      "type": "movie",
+      "year": 2009,
+      "title": "Plan B",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1315981",
+      "type": "movie",
+      "year": 2009,
+      "title": "A Single Man",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1332100",
+      "type": "movie",
+      "year": 2009,
+      "title": "The Big Gay Musical",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0870089",
+      "type": "movie",
+      "year": 2008,
+      "title": "Ciao",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0942384",
+      "type": "movie",
+      "year": 2007,
+      "title": "Shelter",
+      "tags": [
+        "indie",
+        "here"
+      ],
+      "editorial": [
+        "https://watch.here.tv/originals/"
+      ]
+    },
+    {
+      "imdb": "tt0443431",
+      "type": "movie",
+      "year": 2006,
+      "title": "Another Gay Movie",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1051981",
+      "type": "movie",
+      "year": 2008,
+      "title": "Another Gay Sequel: Gays Gone Wild!",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0795376",
+      "type": "movie",
+      "year": 2006,
+      "title": "Eating Out 2: Sloppy Seconds",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0372884",
+      "type": "movie",
+      "year": 2004,
+      "title": "Eating Out",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1472059",
+      "type": "movie",
+      "year": 2009,
+      "title": "Eating Out: All You Can Eat",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1833845",
+      "type": "movie",
+      "year": 2011,
+      "title": "Eating Out: Drama Camp",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1833846",
+      "type": "movie",
+      "year": 2011,
+      "title": "Eating Out: The Open Weekend",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0835034",
+      "type": "movie",
+      "year": 2007,
+      "title": "A Four Letter Word",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0367027",
+      "type": "movie",
+      "year": 2006,
+      "title": "Shortbus",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0433350",
+      "type": "movie",
+      "year": 2006,
+      "title": "Boy Culture",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0476643",
+      "type": "movie",
+      "year": 2006,
+      "title": "The Bubble",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0437171",
+      "type": "movie",
+      "year": 2006,
+      "title": "East Side Story",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0388795",
+      "type": "movie",
+      "year": 2005,
+      "title": "Brokeback Mountain",
+      "tags": []
+    },
+    {
+      "imdb": "tt0396587",
+      "type": "movie",
+      "year": 2005,
+      "title": "FAQs",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0275491",
+      "type": "movie",
+      "year": 2004,
+      "title": "Bad Education",
+      "tags": [
+        "thriller",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0242795",
+      "type": "movie",
+      "year": 2000,
+      "title": "Come Undone",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0374277",
+      "type": "movie",
+      "year": 2004,
+      "title": "Touch of Pink",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0306597",
+      "type": "movie",
+      "year": 2004,
+      "title": "Brother to Brother",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0334754",
+      "type": "movie",
+      "year": 2002,
+      "title": "Yossi & Jagger",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0345551",
+      "type": "movie",
+      "year": 2003,
+      "title": "Latter Days",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0250067",
+      "type": "movie",
+      "year": 2002,
+      "title": "The Trip",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0314039",
+      "type": "movie",
+      "year": 2003,
+      "title": "The Event",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0245115",
+      "type": "movie",
+      "year": 2001,
+      "title": "The Fluffer",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0248845",
+      "type": "movie",
+      "year": 2001,
+      "title": "Hedwig and the Angry Inch",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0206762",
+      "type": "movie",
+      "year": 2001,
+      "title": "Friends and Family",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0222850",
+      "type": "movie",
+      "year": 2000,
+      "title": "The Broken Hearts Club: A Romantic Comedy",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0231844",
+      "type": "movie",
+      "year": 2000,
+      "title": "Just a Question of Love",
+      "tags": []
+    },
+    {
+      "imdb": "tt0239381",
+      "type": "movie",
+      "year": 2000,
+      "title": "O Fantasma",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0162710",
+      "type": "movie",
+      "year": 1999,
+      "title": "Trick",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0120684",
+      "type": "movie",
+      "year": 1998,
+      "title": "Gods and Monsters",
+      "tags": [
+        "indie",
+        "here"
+      ],
+      "editorial": [
+        "https://watch.here.tv/originals/"
+      ]
+    },
+    {
+      "imdb": "tt0159696",
+      "type": "movie",
+      "year": 1998,
+      "title": "Relax... It's Just Sex",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0138487",
+      "type": "movie",
+      "year": 1998,
+      "title": "Head On",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0119578",
+      "type": "movie",
+      "year": 1997,
+      "title": "Love! Valour! Compassion!",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0119508",
+      "type": "movie",
+      "year": 1997,
+      "title": "Leather Jacket Love Story",
+      "tags": [
+        "indie",
+        "here"
+      ],
+      "editorial": [
+        "https://watch.here.tv/originals/"
+      ]
+    },
+    {
+      "imdb": "tt0115685",
+      "type": "movie",
+      "year": 1996,
+      "title": "The Birdcage",
+      "tags": []
+    },
+    {
+      "imdb": "tt0115964",
+      "type": "movie",
+      "year": 1996,
+      "title": "Crash",
+      "tags": [
+        "thriller",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0113464",
+      "type": "movie",
+      "year": 1995,
+      "title": "Jeffrey",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0109045",
+      "type": "movie",
+      "year": 1994,
+      "title": "The Adventures of Priscilla, Queen of the Desert",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0114682",
+      "type": "movie",
+      "year": 1995,
+      "title": "To Wong Foo, Thanks for Everything! Julie Newmar",
+      "tags": []
+    },
+    {
+      "imdb": "tt0114550",
+      "type": "movie",
+      "year": 1995,
+      "title": "Stonewall",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0114937",
+      "type": "movie",
+      "year": 1995,
+      "title": "Wigstock: The Movie",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0111309",
+      "type": "movie",
+      "year": 1994,
+      "title": "The Sum of Us",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0107818",
+      "type": "movie",
+      "year": 1993,
+      "title": "Philadelphia",
+      "tags": []
+    },
+    {
+      "imdb": "tt0104745",
+      "type": "movie",
+      "year": 1992,
+      "title": "The Living End",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0105508",
+      "type": "movie",
+      "year": 1992,
+      "title": "Swoon",
+      "tags": [
+        "indie",
+        "thriller"
+      ]
+    },
+    {
+      "imdb": "tt0104036",
+      "type": "movie",
+      "year": 1992,
+      "title": "The Crying Game",
+      "tags": [
+        "thriller",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0101798",
+      "type": "movie",
+      "year": 1991,
+      "title": "Edward II",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0102494",
+      "type": "movie",
+      "year": 1991,
+      "title": "My Own Private Idaho",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0103312",
+      "type": "movie",
+      "year": 1991,
+      "title": "Young Soul Rebels",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0100049",
+      "type": "movie",
+      "year": 1989,
+      "title": "Longtime Companion",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0095545",
+      "type": "movie",
+      "year": 1989,
+      "title": "Looking for Langston",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0103099",
+      "type": "movie",
+      "year": 1989,
+      "title": "Tongues Untied",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0096289",
+      "type": "movie",
+      "year": 1988,
+      "title": "Torch Song Trilogy",
+      "tags": []
+    },
+    {
+      "imdb": "tt0093512",
+      "type": "movie",
+      "year": 1987,
+      "title": "Maurice",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.bfi.org.uk/lists/10-great-british-gay-films"
+      ]
+    },
+    {
+      "imdb": "tt0093412",
+      "type": "movie",
+      "year": 1987,
+      "title": "Law of Desire",
+      "tags": [
+        "thriller",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0091725",
+      "type": "movie",
+      "year": 1986,
+      "title": "Parting Glances",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.bfi.org.uk/lists/40-hidden-gems-lgbtqia-cinema"
+      ]
+    },
+    {
+      "imdb": "tt0091578",
+      "type": "movie",
+      "year": 1985,
+      "title": "My Beautiful Laundrette",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.bfi.org.uk/lists/10-great-british-gay-films"
+      ]
+    },
+    {
+      "imdb": "tt0089424",
+      "type": "movie",
+      "year": 1985,
+      "title": "Kiss of the Spider Woman",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0084293",
+      "type": "movie",
+      "year": 1982,
+      "title": "Making Love",
+      "tags": []
+    },
+    {
+      "imdb": "tt0084565",
+      "type": "movie",
+      "year": 1982,
+      "title": "Querelle",
+      "tags": [
+        "indie",
+        "thriller"
+      ]
+    },
+    {
+      "imdb": "tt0084865",
+      "type": "movie",
+      "year": 1982,
+      "title": "Victor/Victoria",
+      "tags": []
+    },
+    {
+      "imdb": "tt0080569",
+      "type": "movie",
+      "year": 1980,
+      "title": "Cruising",
+      "tags": [
+        "thriller"
+      ]
+    },
+    {
+      "imdb": "tt0077288",
+      "type": "movie",
+      "year": 1978,
+      "title": "La Cage aux Folles",
+      "tags": []
+    },
+    {
+      "imdb": "tt0076280",
+      "type": "movie",
+      "year": 1977,
+      "title": "The Consequence",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0075177",
+      "type": "movie",
+      "year": 1976,
+      "title": "Sebastiane",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.bfi.org.uk/lists/10-great-british-gay-films"
+      ]
+    },
+    {
+      "imdb": "tt0072976",
+      "type": "movie",
+      "year": 1975,
+      "title": "Fox and His Friends",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0072362",
+      "type": "movie",
+      "year": 1974,
+      "title": "A Very Natural Thing",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0067805",
+      "type": "movie",
+      "year": 1971,
+      "title": "Sunday Bloody Sunday",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.bfi.org.uk/lists/10-great-british-gay-films"
+      ]
+    },
+    {
+      "imdb": "tt0062185",
+      "type": "movie",
+      "year": 1967,
+      "title": "Reflections in a Golden Eye",
+      "tags": []
+    },
+    {
+      "imdb": "tt0055597",
+      "type": "movie",
+      "year": 1961,
+      "title": "Victim",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.bfi.org.uk/lists/10-great-british-gay-films"
+      ]
+    },
+    {
+      "imdb": "tt34966548",
+      "type": "movie",
+      "year": 2025,
+      "title": "Heightened Scrutiny",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt24079774",
+      "type": "movie",
+      "year": 2023,
+      "title": "The Stroll",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt13885492",
+      "type": "movie",
+      "year": 2023,
+      "title": "Little Richard: I Am Everything",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt21374850",
+      "type": "movie",
+      "year": 2022,
+      "title": "All the Beauty and the Bloodshed",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt11888084",
+      "type": "movie",
+      "year": 2020,
+      "title": "Socks on Fire",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt8492826",
+      "type": "movie",
+      "year": 2021,
+      "title": "Rebel Dykes",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt7315826",
+      "type": "movie",
+      "year": 2021,
+      "title": "Yes I Am: The Ric Weiland Story",
+      "tags": [
+        "doc",
+        "indie"
+      ],
+      "editorial": [
+        "https://tiglff.com/wp-content/uploads/2021/09/TIGLFF_ProgramBook2021_Rev2.pdf#page=28"
+      ]
+    },
+    {
+      "imdb": "tt13016030",
+      "type": "movie",
+      "year": 2020,
+      "title": "Truman & Tennessee: An Intimate Conversation",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt11394200",
+      "type": "movie",
+      "year": 2020,
+      "title": "Welcome to Chechnya",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt10826972",
+      "type": "movie",
+      "year": 2019,
+      "title": "The Capote Tapes",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt8727582",
+      "type": "movie",
+      "year": 2019,
+      "title": "Circus of Books",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt8840232",
+      "type": "movie",
+      "year": 2019,
+      "title": "Gay Chorus Deep South",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt7977310",
+      "type": "movie",
+      "year": 2018,
+      "title": "The Gospel of Eureka",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt7884942",
+      "type": "movie",
+      "year": 2018,
+      "title": "The Advocate Celebrates 50 Years: A Long Road to Freedom",
+      "tags": [
+        "doc",
+        "here"
+      ],
+      "editorial": [
+        "https://watch.here.tv/originals/"
+      ]
+    },
+    {
+      "imdb": "tt5243490",
+      "type": "movie",
+      "year": 2017,
+      "title": "Forbidden: Undocumented and Queer in Rural America",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt5233558",
+      "type": "movie",
+      "year": 2017,
+      "title": "The Death and Life of Marsha P. Johnson",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt5073738",
+      "type": "movie",
+      "year": 2015,
+      "title": "Chemsex",
+      "tags": [
+        "doc",
+        "indie"
+      ],
+      "editorial": [
+        "https://www2.bfi.org.uk/sites/bfi.org.uk/files/downloads/bfi-flare-2020-programme-guide-v1.pdf"
+      ]
+    },
+    {
+      "imdb": "tt3997238",
+      "type": "movie",
+      "year": 2014,
+      "title": "Do I Sound Gay?",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1737724",
+      "type": "movie",
+      "year": 2015,
+      "title": "Seed Money: The Chuck Holmes Story",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2817294",
+      "type": "movie",
+      "year": 2015,
+      "title": "The Glamour & the Squalor",
+      "tags": [
+        "doc",
+        "indie"
+      ],
+      "editorial": [
+        "https://www.siff.net/media/news/festival-lineup-2015"
+      ],
+      "overrides": {
+        "descriptionPtBr": "O documentário acompanha a ascensão, a queda e a recuperação do radialista Marco Collins, que ajudou a popularizar o grunge e o rock alternativo em Seattle."
+      }
+    },
+    {
+      "imdb": "tt3588982",
+      "type": "movie",
+      "year": 2014,
+      "title": "Limited Partnership",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1356790",
+      "type": "movie",
+      "year": 2013,
+      "title": "I Am Divine",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2124803",
+      "type": "movie",
+      "year": 2012,
+      "title": "How to Survive a Plague",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1444284",
+      "type": "movie",
+      "year": 2011,
+      "title": "Vito",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt1787837",
+      "type": "movie",
+      "year": 2011,
+      "title": "We Were Here",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt2129856",
+      "type": "movie",
+      "year": 2011,
+      "title": "30 Years from Here",
+      "tags": [
+        "doc",
+        "here"
+      ],
+      "editorial": [
+        "https://watch.here.tv/originals/"
+      ]
+    },
+    {
+      "imdb": "tt1562450",
+      "type": "movie",
+      "year": 2010,
+      "title": "Stonewall Uprising",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt1049400",
+      "type": "movie",
+      "year": 2009,
+      "title": "Outrage",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt0492487",
+      "type": "movie",
+      "year": 2006,
+      "title": "Small Town Gay Bar",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0303321",
+      "type": "movie",
+      "year": 2002,
+      "title": "The Cockettes",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0112651",
+      "type": "movie",
+      "year": 1995,
+      "title": "The Celluloid Closet",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0107693",
+      "type": "movie",
+      "year": 1992,
+      "title": "Nitrate Kisses",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0100332",
+      "type": "movie",
+      "year": 1990,
+      "title": "Paris Is Burning",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0088275",
+      "type": "movie",
+      "year": 1984,
+      "title": "The Times of Harvey Milk",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0199143",
+      "type": "movie",
+      "year": 1977,
+      "title": "Word Is Out",
+      "tags": [
+        "doc",
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt31850380",
+      "type": "movie",
+      "year": 2024,
+      "title": "Big Rage",
+      "tags": [
+        "here"
+      ],
+      "editorial": [
+        "https://watch.here.tv/originals/"
+      ]
+    },
+    {
+      "imdb": "tt21351618",
+      "type": "movie",
+      "year": 2022,
+      "title": "Jacked",
+      "tags": [
+        "here"
+      ],
+      "editorial": [
+        "https://watch.here.tv/originals/"
+      ]
+    },
+    {
+      "imdb": "tt0958611",
+      "type": "series",
+      "year": 2007,
+      "title": "The Lair",
+      "tags": [
+        "here",
+        "thriller"
+      ],
+      "editorial": [
+        "https://watch.here.tv/titles/the-lair/"
+      ]
+    },
+    {
+      "imdb": "tt28330528",
+      "type": "series",
+      "year": 2024,
+      "title": "The Lair: OnlyFangs",
+      "tags": [
+        "here",
+        "thriller"
+      ],
+      "editorial": [
+        "https://watch.here.tv/titles/the-lair-onlyfangs/"
+      ],
+      "overrides": {
+        "descriptionPtBr": "Em Los Angeles, vampiros e lobisomens gays disputam território. Sedução e traição alimentam a guerra entre os dois grupos."
+      }
+    },
+    {
+      "imdb": "tt35131360",
+      "type": "series",
+      "year": 2026,
+      "title": "Laid Bare",
+      "tags": [
+        "out",
+        "thriller"
+      ],
+      "editorial": [
+        "https://www.youtube.com/watch?v=AOp9ddBZOCs"
+      ],
+      "overrides": {
+        "distributor": "OUTtv",
+        "premiereDate": "2026-01-07",
+        "descriptionPtBr": "Dez homens chegam a um resort gay onde roupas são opcionais. Quando os hóspedes começam a morrer, os sobreviventes passam a desconfiar uns dos outros.",
+        "certifications": [
+          {
+            "region": "US",
+            "rating": "TV-MA",
+            "source": "https://www.imdb.com/title/tt35131360/"
+          }
+        ]
+      }
+    },
+    {
+      "imdb": "tt2581458",
+      "type": "series",
+      "year": 2014,
+      "title": "Looking",
+      "tags": [],
+      "editorial": [
+        "https://www.hbo.com/looking"
+      ]
+    },
+    {
+      "imdb": "tt19868934",
+      "type": "series",
+      "year": 2022,
+      "title": "Gogo for the Gold",
+      "tags": [
+        "out",
+        "reality"
+      ],
+      "editorial": [
+        "https://outtvglobal.com/press-releases/outtv-renews-gogo-for-the-gold-for-a-second-season/"
+      ],
+      "overrides": {
+        "distributor": "OUTtv",
+        "premiereDate": "2022-05-13",
+        "descriptionPtBr": "Dançarinos go-go de várias partes dos Estados Unidos competem em Hollywood em provas de performance pelo prêmio principal."
+      }
+    },
+    {
+      "imdb": "tt19883272",
+      "type": "series",
+      "year": 2025,
+      "title": "Settle Down",
+      "tags": [
+        "out"
+      ],
+      "editorial": [
+        "https://outtvglobal.com/documents/OUTtv-Accessibility-Progress-Report-05-12-26-v1.pdf"
+      ]
+    },
+    {
+      "imdb": "tt15397704",
+      "type": "series",
+      "year": 2022,
+      "title": "Sugar Highs",
+      "tags": [
+        "out"
+      ],
+      "editorial": [
+        "https://outtvglobal.com/documents/OUTtv-Accessibility-Progress-Report-05-12-26-v1.pdf"
+      ]
+    },
+    {
+      "imdb": "tt7950264",
+      "type": "series",
+      "year": 2022,
+      "title": "Dating Unlocked",
+      "tags": [
+        "out",
+        "reality"
+      ],
+      "editorial": [
+        "https://outtvglobal.com/documents/OUTtv-Accessibility-Progress-Report-05-26-25.pdf"
+      ]
+    },
+    {
+      "imdb": "tt26674570",
+      "type": "series",
+      "year": 2023,
+      "title": "For the Love of DILFs",
+      "tags": [
+        "out",
+        "reality"
+      ],
+      "editorial": [
+        "https://outtvglobal.com/documents/OUTtv-Accessibility-Progress-Report-05-12-26-v1.pdf"
+      ]
+    },
+    {
+      "imdb": "tt12825254",
+      "type": "series",
+      "year": 2021,
+      "title": "Cam Boy",
+      "tags": [
+        "out"
+      ],
+      "editorial": [
+        "https://outtvglobal.com/press-releases/outtv-commissions-laid-bare-eyes-in-the-woods-and-diy-dungeon-renews-hit-series-drag-house-rules-and-cam-boy/"
+      ]
+    },
+    {
+      "imdb": "tt22771154",
+      "type": "series",
+      "year": 2023,
+      "title": "Go Go",
+      "tags": [
+        "here",
+        "thriller"
+      ],
+      "editorial": [
+        "https://watch.here.tv/originals/"
+      ]
+    },
+    {
+      "imdb": "tt7694282",
+      "type": "series",
+      "year": 2017,
+      "title": "Falling for Angels",
+      "tags": [
+        "here"
+      ],
+      "editorial": [
+        "https://watch.here.tv/originals/"
+      ]
+    },
+    {
+      "imdb": "tt3089724",
+      "type": "series",
+      "year": 2014,
+      "title": "From Here on Out",
+      "tags": [
+        "here"
+      ],
+      "editorial": [
+        "https://watch.here.tv/originals/"
+      ]
+    },
+    {
+      "imdb": "tt22853638",
+      "type": "series",
+      "year": 2022,
+      "title": "Not So Straight in Silver Lake",
+      "tags": [
+        "here"
+      ],
+      "editorial": [
+        "https://watch.here.tv/originals/"
+      ]
+    },
+    {
+      "imdb": "tt15845416",
+      "type": "series",
+      "year": 2021,
+      "title": "Collar Confessions",
+      "tags": [
+        "here",
+        "thriller"
+      ],
+      "editorial": [
+        "https://watch.here.tv/originals/",
+        "https://watch.here.tv/titles/collar-confessions/"
+      ],
+      "overrides": {
+        "descriptionPtBr": "Um pastor mantém relações secretas com homens e mulheres. Quando sua vida privada vem à tona, a revelação abala a confiança de quem vive ao seu redor.",
+        "genres": [
+          "Suspense"
+        ],
+        "certifications": [
+          {
+            "region": "US",
+            "rating": "TV-MA",
+            "source": "https://watch.here.tv/titles/collar-confessions/"
+          }
+        ]
+      }
+    },
+    {
+      "imdb": "tt14643476",
+      "type": "series",
+      "year": 2021,
+      "title": "Guys Like You",
+      "tags": [
+        "here"
+      ],
+      "editorial": [
+        "https://watch.here.tv/originals/",
+        "https://watch.here.tv/titles/guys-like-you/"
+      ],
+      "overrides": {
+        "descriptionPtBr": "Ao chegar à universidade, Derek ainda esconde sua sexualidade. Três relacionamentos mudam a forma como ele entende o amor e o próprio valor.",
+        "genres": [
+          "Drama",
+          "Romance"
+        ],
+        "certifications": [
+          {
+            "region": "US",
+            "rating": "TV-14",
+            "source": "https://watch.here.tv/titles/guys-like-you/"
+          }
+        ]
+      }
+    },
+    {
+      "imdb": "tt33130754",
+      "type": "series",
+      "year": 2025,
+      "title": "Guap",
+      "tags": [
+        "here"
+      ],
+      "editorial": [
+        "https://watch.here.tv/originals/"
+      ]
+    },
+    {
+      "imdb": "tt39113547",
+      "type": "series",
+      "year": 2026,
+      "title": "Jamaal: Love Coded",
+      "tags": [
+        "here"
+      ],
+      "editorial": [
+        "https://watch.here.tv/titles/jamaal-love-coded/"
+      ],
+      "overrides": {
+        "descriptionPtBr": "Nesta antologia de ficção científica, homens gays se relacionam num futuro em que aplicativos, inteligência artificial e robôs humanoides podem interferir na escolha de um parceiro.",
+        "genres": [
+          "Drama",
+          "Ficção científica"
+        ],
+        "certifications": [
+          {
+            "region": "US",
+            "rating": "TV-14",
+            "source": "https://watch.here.tv/titles/jamaal-love-coded/"
+          }
+        ]
+      }
+    },
+    {
+      "imdb": "tt35495073",
+      "type": "series",
+      "year": 2025,
+      "title": "Heated Rivalry",
+      "tags": []
+    },
+    {
+      "imdb": "tt32641461",
+      "type": "series",
+      "year": 2025,
+      "title": "Mid-Century Modern",
+      "tags": []
+    },
+    {
+      "imdb": "tt27987047",
+      "type": "series",
+      "year": 2025,
+      "title": "Boots",
+      "tags": []
+    },
+    {
+      "imdb": "tt32551794",
+      "type": "series",
+      "year": 2024,
+      "title": "The Boyfriend",
+      "tags": [
+        "reality"
+      ]
+    },
+    {
+      "imdb": "tt25816266",
+      "type": "series",
+      "year": 2022,
+      "title": "His Man",
+      "tags": [
+        "reality"
+      ]
+    },
+    {
+      "imdb": "tt25399894",
+      "type": "series",
+      "year": 2023,
+      "title": "I Kissed a Boy",
+      "tags": [
+        "reality"
+      ]
+    },
+    {
+      "imdb": "tt0368474",
+      "type": "series",
+      "year": 2003,
+      "title": "Boy Meets Boy",
+      "tags": [
+        "reality"
+      ]
+    },
+    {
+      "imdb": "tt5943890",
+      "type": "series",
+      "year": 2016,
+      "title": "Finding Prince Charming",
+      "tags": [
+        "reality"
+      ]
+    },
+    {
+      "imdb": "tt22326484",
+      "type": "series",
+      "year": 2023,
+      "title": "The Ultimatum: Queer Love",
+      "tags": [
+        "reality"
+      ]
+    },
+    {
+      "imdb": "tt32282585",
+      "type": "series",
+      "year": 2024,
+      "title": "I Kissed a Girl",
+      "tags": [
+        "reality"
+      ]
+    },
+    {
+      "imdb": "tt14805390",
+      "type": "series",
+      "year": 2021,
+      "title": "Call Me Mother",
+      "tags": [
+        "out",
+        "reality"
+      ],
+      "editorial": [
+        "https://outtvglobal.com/documents/OUTtv-Accessibility-Progress-Report-05-12-26-v1.pdf"
+      ]
+    },
+    {
+      "imdb": "tt35623665",
+      "type": "series",
+      "year": 2025,
+      "title": "Drag House Rules",
+      "tags": [
+        "out",
+        "reality"
+      ],
+      "editorial": [
+        "https://outtvglobal.com/documents/OUTtv-Accessibility-Progress-Report-05-12-26-v1.pdf"
+      ]
+    },
+    {
+      "imdb": "tt4063096",
+      "type": "series",
+      "year": 2015,
+      "title": "The Prancing Elites Project",
+      "tags": [
+        "reality"
+      ]
+    },
+    {
+      "imdb": "tt15384586",
+      "type": "series",
+      "year": 2023,
+      "title": "Fellow Travelers",
+      "tags": []
+    },
+    {
+      "imdb": "tt15466144",
+      "type": "series",
+      "year": 2022,
+      "title": "Uncoupled",
+      "tags": []
+    },
+    {
+      "imdb": "tt9569528",
+      "type": "series",
+      "year": 2022,
+      "title": "Queer as Folk",
+      "tags": []
+    },
+    {
+      "imdb": "tt0262985",
+      "type": "series",
+      "year": 2000,
+      "title": "Queer as Folk",
+      "tags": []
+    },
+    {
+      "imdb": "tt0185102",
+      "type": "series",
+      "year": 1999,
+      "title": "Queer as Folk",
+      "tags": []
+    },
+    {
+      "imdb": "tt9140342",
+      "type": "series",
+      "year": 2021,
+      "title": "It's a Sin",
+      "tags": []
+    },
+    {
+      "imdb": "tt10383046",
+      "type": "series",
+      "year": 2020,
+      "title": "Veneno",
+      "tags": []
+    },
+    {
+      "imdb": "tt7562112",
+      "type": "series",
+      "year": 2018,
+      "title": "Pose",
+      "tags": []
+    },
+    {
+      "imdb": "tt7087260",
+      "type": "series",
+      "year": 2019,
+      "title": "Tales of the City",
+      "tags": []
+    },
+    {
+      "imdb": "tt0106148",
+      "type": "series",
+      "year": 1993,
+      "title": "Tales of the City",
+      "tags": []
+    },
+    {
+      "imdb": "tt0120574",
+      "type": "series",
+      "year": 1998,
+      "title": "More Tales of the City",
+      "tags": []
+    },
+    {
+      "imdb": "tt0245625",
+      "type": "series",
+      "year": 2001,
+      "title": "Further Tales of the City",
+      "tags": []
+    },
+    {
+      "imdb": "tt6938856",
+      "type": "series",
+      "year": 2018,
+      "title": "A Very English Scandal",
+      "tags": []
+    },
+    {
+      "imdb": "tt5292622",
+      "type": "series",
+      "year": 2017,
+      "title": "When We Rise",
+      "tags": []
+    },
+    {
+      "imdb": "tt2558816",
+      "type": "series",
+      "year": 2012,
+      "title": "EastSiders",
+      "tags": []
+    },
+    {
+      "imdb": "tt2587452",
+      "type": "series",
+      "year": 2012,
+      "title": "The Outs",
+      "tags": []
+    },
+    {
+      "imdb": "tt2056091",
+      "type": "series",
+      "year": 2011,
+      "title": "Husbands",
+      "tags": []
+    },
+    {
+      "imdb": "tt3735680",
+      "type": "series",
+      "year": 2009,
+      "title": "The Horizon",
+      "tags": []
+    },
+    {
+      "imdb": "tt3848112",
+      "type": "series",
+      "year": 2015,
+      "title": "Cucumber",
+      "tags": []
+    },
+    {
+      "imdb": "tt3848126",
+      "type": "series",
+      "year": 2015,
+      "title": "Banana",
+      "tags": []
+    },
+    {
+      "imdb": "tt3848136",
+      "type": "series",
+      "year": 2015,
+      "title": "Tofu",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt2482774",
+      "type": "series",
+      "year": 2012,
+      "title": "DTLA",
+      "tags": []
+    },
+    {
+      "imdb": "tt0478079",
+      "type": "series",
+      "year": 2005,
+      "title": "Noah's Arc",
+      "tags": []
+    },
+    {
+      "imdb": "tt1078273",
+      "type": "series",
+      "year": 2008,
+      "title": "Sordid Lives: The Series",
+      "tags": []
+    },
+    {
+      "imdb": "tt8115582",
+      "type": "series",
+      "year": 2020,
+      "title": "Twenties",
+      "tags": []
+    },
+    {
+      "imdb": "tt9381622",
+      "type": "series",
+      "year": 2019,
+      "title": "Special",
+      "tags": []
+    },
+    {
+      "imdb": "tt5430288",
+      "type": "series",
+      "year": 2016,
+      "title": "Gaycation",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt11610268",
+      "type": "series",
+      "year": 2020,
+      "title": "Visible: Out on Television",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt8682114",
+      "type": "series",
+      "year": 2021,
+      "title": "Pride",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt19853592",
+      "type": "series",
+      "year": 2022,
+      "title": "The Book of Queer",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt0077993",
+      "type": "movie",
+      "year": 1978,
+      "title": "Nighthawks",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.bfi.org.uk/lists/10-great-films-about-queer-history"
+      ]
+    },
+    {
+      "imdb": "tt0081606",
+      "type": "movie",
+      "year": 1980,
+      "title": "Taxi to the Toilet",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0118845",
+      "type": "movie",
+      "year": 1997,
+      "title": "Happy Together",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0274497",
+      "type": "movie",
+      "year": 2001,
+      "title": "His Secret Life",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt0384929",
+      "type": "movie",
+      "year": 2005,
+      "title": "The Dying Gaul",
+      "tags": [
+        "indie",
+        "thriller"
+      ]
+    },
+    {
+      "imdb": "tt0414731",
+      "type": "series",
+      "year": 2004,
+      "title": "Dante's Cove",
+      "tags": [
+        "here",
+        "thriller"
+      ],
+      "editorial": [
+        "https://watch.here.tv/titles/dantes-cove/"
+      ],
+      "overrides": {
+        "descriptionPtBr": "Kevin e Toby se mudam para uma cidade litorânea em busca de um recomeço. A volta de um feiticeiro que deseja Kevin coloca o casal no centro de uma disputa sobrenatural."
+      }
+    },
+    {
+      "imdb": "tt1013753",
+      "type": "movie",
+      "year": 2008,
+      "title": "Milk",
+      "tags": []
+    },
+    {
+      "imdb": "tt13022732",
+      "type": "series",
+      "year": 2022,
+      "title": "Single, Out",
+      "tags": [
+        "here"
+      ],
+      "editorial": [
+        "https://watch.here.tv/about/"
+      ]
+    },
+    {
+      "imdb": "tt1311082",
+      "type": "movie",
+      "year": 2009,
+      "title": "Edgar Allan Poe's The Pit and the Pendulum",
+      "tags": [
+        "here",
+        "thriller"
+      ],
+      "editorial": [
+        "https://watch.here.tv/titles/edgar-allan-poes-the-pit-and-the-pendulum/"
+      ]
+    },
+    {
+      "imdb": "tt13207508",
+      "type": "movie",
+      "year": 2021,
+      "title": "Swan Song",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1424327",
+      "type": "movie",
+      "year": 2009,
+      "title": "Eyes Wide Open",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt1714210",
+      "type": "movie",
+      "year": 2011,
+      "title": "Weekend",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.bfi.org.uk/lists/10-great-british-gay-films"
+      ]
+    },
+    {
+      "imdb": "tt18072556",
+      "type": "series",
+      "year": 2022,
+      "title": "Smiley",
+      "tags": [],
+      "editorial": [
+        "https://www.netflix.com/title/81445999"
+      ]
+    },
+    {
+      "imdb": "tt18548384",
+      "type": "movie",
+      "year": 2022,
+      "title": "100 Years of Men in Love: The Accidental Collection",
+      "tags": [
+        "doc",
+        "here"
+      ],
+      "editorial": [
+        "https://watch.here.tv/originals/"
+      ]
+    },
+    {
+      "imdb": "tt1974212",
+      "type": "movie",
+      "year": 2011,
+      "title": "Facing Mirrors",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt22299436",
+      "type": "movie",
+      "year": 2024,
+      "title": "The Astronaut Lovers",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.frameline.org/films/frameline48/the-astronaut-lovers"
+      ]
+    },
+    {
+      "imdb": "tt29310002",
+      "type": "movie",
+      "year": 2025,
+      "title": "Cactus Pears",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://strandreleasing.com/films/cactus-pears/"
+      ]
+    },
+    {
+      "imdb": "tt31851883",
+      "type": "movie",
+      "year": 2025,
+      "title": "We'll Find Happiness",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.frameline.org/films/frameline50/well-find-happiness"
+      ]
+    },
+    {
+      "imdb": "tt32056738",
+      "type": "movie",
+      "year": 2026,
+      "title": "Downtown",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.frameline.org/films/frameline50/downtown"
+      ]
+    },
+    {
+      "imdb": "tt38773516",
+      "type": "movie",
+      "year": 2026,
+      "title": "The Passion According to G.H.B.",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.frameline.org/films/frameline50/the-passion-according-to-g-h-b"
+      ]
+    },
+    {
+      "imdb": "tt39401770",
+      "type": "movie",
+      "year": 2026,
+      "title": "Before I Do",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.frameline.org/films/frameline50/before-i-do",
+        "https://www.imdb.com/title/tt39401770/releaseinfo/"
+      ],
+      "overrides": {
+        "premiereDate": "2026-06-26"
+      }
+    },
+    {
+      "imdb": "tt4552118",
+      "type": "movie",
+      "year": 2016,
+      "title": "Looking: The Movie",
+      "tags": [],
+      "editorial": [
+        "https://www.hbo.com/looking"
+      ]
+    },
+    {
+      "imdb": "tt5275838",
+      "type": "movie",
+      "year": 2016,
+      "title": "Mapplethorpe: Look at the Pictures",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt6127326",
+      "type": "movie",
+      "year": 2017,
+      "title": "McKellen: Playing the Part",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt6135348",
+      "type": "movie",
+      "year": 2017,
+      "title": "120 BPM (Beats per Minute)",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.festival-cannes.com/en/f/120-battements-par-minute/"
+      ]
+    },
+    {
+      "imdb": "tt6151222",
+      "type": "movie",
+      "year": 2017,
+      "title": "The Untold Tales of Armistead Maupin",
+      "tags": [
+        "doc"
+      ]
+    },
+    {
+      "imdb": "tt7144186",
+      "type": "movie",
+      "year": 2019,
+      "title": "Tu me manques",
+      "tags": [
+        "indie"
+      ]
+    },
+    {
+      "imdb": "tt7775720",
+      "type": "movie",
+      "year": 2022,
+      "title": "Spoiler Alert",
+      "tags": []
+    },
+    {
+      "imdb": "tt8168186",
+      "type": "movie",
+      "year": 2018,
+      "title": "I Am Jonas",
+      "tags": [
+        "indie"
+      ]
+    }
+  ]
+}

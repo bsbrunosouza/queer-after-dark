@@ -1,0 +1,132 @@
+name: Validar e publicar
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: Consultar as fontes e atualizar metadados antes de publicar
+        type: boolean
+        default: false
+  schedule:
+    - cron: '23 8 * * 1'
+
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('qa-{0}', github.event.number) || 'queer-after-dark-pages' }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: npm run validate
+      - run: npm test
+
+  refresh:
+    needs: validate
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh))
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    outputs:
+      revision: ${{ steps.commit.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Verificar estreias e atualizar metadados
+        run: npm run maintain -- --write
+        env:
+          TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
+      - name: Guardar candidatos para revisão
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: revisao-editorial
+          path: work/*.json
+          if-no-files-found: ignore
+          retention-days: 60
+      - name: Resumir a manutenção
+        if: always()
+        shell: bash
+        run: |
+          if test -f work/maintenance.json; then
+            node scripts/workflow-summary.mjs >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Registrar os metadados verificados
+        id: commit
+        shell: bash
+        run: |
+          if ! git diff --quiet -- data/metadata.json; then
+            git add -- data/metadata.json
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Atualiza metadados verificados'
+            git push origin HEAD:refs/heads/main
+          fi
+          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  package:
+    needs: [validate, refresh]
+    if: always() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.validate.result == 'success' && (needs.refresh.result == 'success' || needs.refresh.result == 'skipped')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.refresh.outputs.revision || github.sha }}
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/configure-pages@v5
+        id: pages
+      - run: npm run build
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy:
+    needs: package
+    runs-on: ubuntu-latest
+    outputs:
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
+
+  smoke:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Validar os endpoints públicos
+        env:
+          SITE_URL: ${{ needs.deploy.outputs.url }}
+        run: |
+          for attempt in 1 2 3 4; do
+            if npm run smoke -- "$SITE_URL"; then exit 0; fi
+            if [ "$attempt" -lt 4 ]; then sleep 10; fi
+          done
+          exit 1
