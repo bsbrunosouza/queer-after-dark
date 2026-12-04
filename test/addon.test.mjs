@@ -20,6 +20,7 @@ test('valida a decisão editorial e deduplica por IMDb', () => {
   assert.throws(() => validateData({ ...curation, titles: [...curation.titles, curation.titles[0]] }, metadata, day), /duplicado/u);
   assert.throws(() => validateData({ ...curation, titles: [{ ...curation.titles[0], imdb: 'tmdb:1' }, ...curation.titles.slice(1)] }, metadata, day), /inválido/u);
   assert.throws(() => validateData({ ...curation, titles: [{ ...curation.titles[0], status: 'rejected' }, ...curation.titles.slice(1)] }, metadata, day), /decisão editorial/u);
+  assert.throws(() => validateData({ ...curation, titles: [{ ...curation.titles[0], frontalNuditySource: undefined }, ...curation.titles.slice(1)] }, metadata, day), /fonte específica/u);
 });
 
 test('projeta as onze coleções sem misturar tipos e decisões editoriais', () => {
@@ -72,7 +73,7 @@ test('só incorpora tradução brasileira e classificação com região e fonte'
     () => Promise.resolve(Response.json({ ...data, external_ids: { imdb_id: 'tt0000001' } }))), /não confirmou/u);
 });
 
-test('separa pistas de candidatos e exige tema, contexto adulto e identidade no TMDB', async () => {
+test('separa pistas de candidatos e exige indício de nudez e contexto adulto no TMDB', async () => {
   const fixtureDay = '2026-12-01';
   const known = { title: 'Obra presente' };
   const here = '<li><a href="/titles/obra-presente/">Obra presente</a><small>2026 · Series</small></li>' +
@@ -93,9 +94,10 @@ test('separa pistas de candidatos e exige tema, contexto adulto e identidade no 
       if (pathname.endsWith('/discover/tv')) return Response.json({ results: [] });
       if (pathname.endsWith('/discover/movie')) return Response.json({ total_pages: 1, results: [
         { id: 11, title: 'Obra qualificada', release_date, overview: 'Two adult men run a nudist community.' },
-        { id: 12, title: 'Obra já descartada', release_date, overview: 'Adult lovers explore sexual freedom.' },
+        { id: 12, title: 'Obra já descartada', release_date, overview: 'Adult lovers visit a nude beach.' },
         { id: 13, title: 'Trama genérica', release_date, overview: 'Two boyfriends go on a trip.' },
-        { id: 14, title: 'Adolescência', release_date, overview: 'Two teenagers and their boyfriends explore sexual desire.' }
+        { id: 14, title: 'Adolescência', release_date, overview: 'Two teenagers and their boyfriends visit a nude beach.' },
+        { id: 15, title: 'Intimidade sem evidência visual', release_date, overview: 'Adult lovers explore sexual freedom.' }
       ] });
       return Response.json({ imdb_id: 'tt00000' + pathname.split('/').at(-2) });
     }

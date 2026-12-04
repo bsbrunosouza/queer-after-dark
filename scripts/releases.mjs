@@ -31,7 +31,7 @@ export function parseReleaseLinks(html, { kind, name, url, route }, day) {
   return [...found.values()].slice(0, kind === 'here' ? 60 : 18);
 }
 
-const bodySignals = /\b(?:naturis(?:m|ts?)|nudis(?:m|ts?)|nudity|nude (?:beach|resort|retreat|community)|body (?:autonomy|acceptance|freedom)|sexual (?:intimacy|freedom|exploration|desire|relationships?)|sex (?:work(?:ers?)?|club|life|lives|addiction)|(?:gay )?cruising (?:spot|area|culture)|bathhouses?|fetish(?:es|ism)?|BDSM|chemsex|go[- ]go dancers?|erotic (?:desire|encounters|obsession))\b/iu;
+const nuditySignals = /\b(?:full[- ]frontal(?: male)? nudity|(?:male|men['’]s) (?:full[- ]frontal|frontal|genital) nudity|naturis(?:m|ts?)|nudis(?:m|ts?)|nude (?:beach|resort|retreat|community)|naked (?:men|male (?:dancers|models)))\b/iu;
 const adultSignals = /\b(?:adults?|adult men|partners|boyfriends|lovers|sex workers?|husbands?|boyfriend|grown men|gay men)\b/iu;
 const youthSignals = /\b(?:teenagers?|teen(?:age)?|underage|high school|(?:1[0-7])[- ]year[- ]old)\b/iu;
 
@@ -53,10 +53,10 @@ async function fromTmdb(day, token, fetcher) {
         const releaseDate = result.release_date ?? result.first_air_date;
         const title = result.title ?? result.name;
         const overview = result.overview ?? '';
-        const signal = bodySignals.exec(overview)?.[0];
+        const signal = nuditySignals.exec(overview)?.[0];
         if (title && releaseDate && signal && adultSignals.test(overview) && !youthSignals.test(overview)) {
           entries.push({ title, type, tmdb: result.id, releaseDate, source: 'TMDB', url: tmdbUrl(type, result.id),
-            signal, review: 'Confirmar a idade adulta e a função recorrente do tema em uma fonte editorial da obra.' });
+            signal, review: 'Confirmar nudez frontal masculina recorrente entre adultos em uma fonte específica da obra e verificar a versão.' });
         }
       }
       if (page >= (data?.total_pages ?? 0)) break;

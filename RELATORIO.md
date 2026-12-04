@@ -1,5 +1,29 @@
 # Relatório de validação
 
+## Nudez frontal masculina recorrente · versão 1.2.0
+
+Em 4 de dezembro de 2026, os 167 registros ativos passaram por um novo filtro documental. A edição reúne **23 aprovados e 4 em revisão**, dos quais **11 são novos no addon**. Foram retirados 151 títulos do conjunto anterior. A triagem considerou fontes específicas e deixou de fora obras cuja documentação só indicava intimidade, nudez genérica ou ocorrência isolada.
+
+| Coleção | Aprovados | Em revisão |
+| --- | ---: | ---: |
+| Filmes | 16 | 3 |
+| Séries | 2 | 1 |
+| Reality Shows | 1 | 0 |
+| Documentários e especiais | 4 | 0 |
+| Cinema independente | 19 | 3 |
+| Suspense adulto | 4 | 0 |
+| Naturismo e liberdade corporal | 12 | 0 |
+| OUTtv Originals | 1 | 1 |
+| Here TV Originals | 1 | 0 |
+| Brasil | 2 | 1 |
+| Lançamentos recentes | 2 | 1 |
+
+As 11 coleções continuam distribuídas em 34 seções no manifesto. Uma obra pode pertencer a mais de uma coleção. O Stremio pode ocultar seções vazias.
+
+- **Novos aprovados.** *Bodyshop*, *Bare*, *Naked Attraction*, *Lonesome*, *Homme au bain*, *City Without Baseball*, *Todo a la vez. La mirada de Paco y Manolo*, *Thirty Years of Adonis*, *Naked Boys Singing!* e *A Noite*.
+- **Em revisão.** *Sauvage / Wild*, *Eating Out: The Open Weekend*, *Cam Boy* e a nova inclusão brasileira *Apenas Coisas Boas*. A verificação pendente de cada obra está registrada na sua justificativa.
+- **Alcance da evidência.** Em *Dante’s Cove*, a confirmação refere-se à segunda temporada. Em *Mapplethorpe: Look at the Pictures*, refere-se às fotografias exibidas no documentário. Em *Vento Seco*, a fonte é o corte de festival. A revisão foi feita a partir de documentação editorial, com consulta ao Cinemeta para a identidade das inclusões. [Fontes e decisões por obra](data/curation.json)
+
 ## Revisão editorial · versão 1.1.0
 
 Em 1º de dezembro de 2026, a auditoria dos 314 registros existentes e a pesquisa de 18 obras brasileiras resultaram em **70 títulos aprovados**, **97 em revisão** e **165 descartados** do catálogo ativo. As decisões foram documentais. Os arquivos anteriores foram preservados no histórico Git e na cópia local da auditoria.

@@ -42,7 +42,7 @@ export function validateData(curation, metadata, day = saoPauloDay()) {
   const ids = new Set();
   const tmdb = new Set();
   const titles = curation.titles.map((entry) => {
-    const { imdb, type, year, title, status, reason, tags, editorial = [], overrides = {} } = entry;
+    const { imdb, type, year, title, status, reason, tags, editorial = [], frontalNuditySource, overrides = {} } = entry;
     const label = String(imdb);
     assert.ok(imdbPattern.test(label) && !ids.has(imdb), label + ' IMDb inválido ou duplicado');
     assert.ok(types.includes(type), label + ' tipo inválido');
@@ -51,6 +51,7 @@ export function validateData(curation, metadata, day = saoPauloDay()) {
     assert.ok(Object.hasOwn(editorialStatuses, status) && string(reason), label + ' sem decisão editorial válida');
     assert.ok(Array.isArray(tags) && new Set(tags).size === tags.length && tags.every((tag) => tagNames.has(tag)), label + ' etiquetas inválidas');
     assert.ok(Array.isArray(editorial) && editorial.length && editorial.every(httpsUrl), label + ' sem fonte editorial válida');
+    assert.ok(editorial.includes(frontalNuditySource), label + ' sem fonte específica sobre nudez frontal masculina');
     assert.ok(!tags.includes('reality') || type === 'series', label + ' reality requer series');
     assert.ok(!tags.includes('indie') || type === 'movie', label + ' cinema independente requer movie');
     assert.ok(overrides && typeof overrides === 'object' && !Array.isArray(overrides), label + ' correções inválidas');
@@ -62,7 +63,8 @@ export function validateData(curation, metadata, day = saoPauloDay()) {
     assert.ok(facts, label + ' sem metadados');
     assert.ok(facts.sources?.some(({ kind, url }) => kind === 'imdb' && url === 'https://www.imdb.com/title/' + imdb + '/') &&
       facts.sources?.some(({ kind, url }) => kind === 'cinemeta' &&
-        url === 'https://v3-cinemeta.strem.io/meta/' + type + '/' + imdb + '.json'), label + ' sem fontes de identidade');
+        ['v3-cinemeta.strem.io', 'cinemeta-live.strem.io'].some((host) =>
+          url === 'https://' + host + '/meta/' + type + '/' + imdb + '.json')), label + ' sem fontes de identidade');
     const item = { ...facts, ...overrides, ...entry };
     validateMetadata(item, label);
     if (item.tmdb) {

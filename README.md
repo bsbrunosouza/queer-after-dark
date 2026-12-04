@@ -1,6 +1,6 @@
 # Queer After Dark
 
-Addon de descoberta para o Stremio, com curadoria de cinema e televisão queer voltada ao público adulto. A seleção privilegia histórias gays masculinas sobre desejo, intimidade, relacionamentos e liberdade corporal, com espaço para outras experiências queer que dialogam com o recorte.
+Addon de descoberta para o Stremio com filmes e programas queer para adultos e foco em nudez frontal masculina recorrente. A seleção inclui ficção, documentários, entretenimento e obras adultas explícitas com evidência editorial.
 
 ## Catálogos
 
@@ -18,7 +18,7 @@ Addon de descoberta para o Stremio, com curadoria de cinema e televisão queer v
 | Brasil | Produções e coproduções brasileiras |
 | Lançamentos recentes | Estreias do ano corrente e dos dois anos anteriores |
 
-Cada coleção tem as seções **Aprovados** e **Em revisão** na página inicial e em **Descobrir**. A seção de revisão reúne obras já avaliadas individualmente que ainda precisam de confirmação editorial. Nos catálogos com os dois formatos, o manifesto oferece cada seção em Filmes e em Séries. O cliente pode ocultar seções vazias. Cada obra mantém seu tipo e IMDb ID. Uma obra pode aparecer em mais de uma coleção e entra uma única vez nas contagens gerais.
+Cada coleção tem as seções **Aprovados** e **Em revisão** na página inicial e em **Descobrir**. A primeira exige confirmação de nudez frontal masculina recorrente. A segunda reúne obras com indício específico de recorrência e uma pendência sobre frequência, versão ou cobertura. Nos catálogos com os dois formatos, o manifesto oferece cada seção em Filmes e em Séries. O cliente pode ocultar seções vazias. Uma obra pode aparecer em mais de uma coleção e entra uma única vez nas contagens gerais.
 
 ## Instalação
 
@@ -67,21 +67,21 @@ Mantenha a URL do manifesto, o identificador do addon e as combinações de tipo
 
 ## Manutenção
 
-A rotina roda toda segunda-feira às 08h23 UTC, 05h23 em Brasília. Ela confere os IDs no Cinemeta e registra anúncios da OUTtv, da Here TV e da Strand Releasing como pistas de pesquisa. Com TMDB habilitado, a fila de candidatos exige identificação IMDb, contexto queer adulto e indício específico ligado ao corpo ou à intimidade. O artefato **revisao-editorial** guarda o relatório por 60 dias. O workflow atualiza os dados factuais em `data/metadata.json`. As decisões, etiquetas e correções manuais ficam em `data/curation.json`. Uma falha de rede preserva os dados já obtidos e aparece no relatório.
+A rotina roda toda segunda-feira às 08h23 UTC, 05h23 em Brasília. Ela confere os IDs no Cinemeta e registra anúncios da OUTtv, da Here TV e da Strand Releasing como pistas de pesquisa. Com TMDB habilitado, a fila de candidatos exige identificação IMDb, contexto queer adulto e um sinal específico de nudez frontal ou de exposição corporal recorrente. O artefato **revisao-editorial** guarda o relatório por 60 dias. O workflow atualiza os dados factuais em `data/metadata.json`. As decisões, etiquetas e correções manuais ficam em `data/curation.json`. Uma falha de rede preserva os dados já obtidos e aparece no relatório.
 
 A chave é opcional. Para atualizar títulos, sinopses, artes e classificações pelo TMDB e ampliar a descoberta semanal, adicione seu **API Read Access Token** ao Secret `TMDB_READ_TOKEN`. Na máquina local, passe a mesma variável de ambiente ao processo. `npm run maintain` gera uma proposta em `work/`. Use `npm run maintain -- --write` para aplicá-la ao arquivo de metadados. Se a branch `main` bloquear commits do GitHub Actions, baixe `proposed-metadata.json` do artefato e incorpore a proposta por pull request. Para executar semanalmente, mantenha os workflows agendados habilitados no repositório.
 
 Para incluir uma obra:
 
 1. Aplique as [diretrizes editoriais](EDITORIAL_GUIDELINES.md) e confirme a identidade em uma fonte confiável. Rode `npm run maintain -- verify ttXXXXXXX movie` ou troque `movie` por `series`. O comando gera um rascunho de curadoria e um registro de metadados.
-2. Registre `status` como `approved` ou `review`, preencha a justificativa em `reason` e informe as URLs em `editorial`. Revise o ano e as etiquetas antes de copiar os dois objetos para os respectivos arquivos. Para originais da OUTtv ou Here TV, registre uma fonte oficial. Use `overrides` na curadoria para preservar correções verificadas.
+2. Registre `status` como `approved` ou `review`, preencha `reason` e informe as fontes em `editorial`. Registre em `frontalNuditySource` a URL que fundamenta o recorte. Revise o ano e as etiquetas antes de copiar os dois objetos para os respectivos arquivos. Para originais da OUTtv ou Here TV, registre uma fonte oficial. Use `overrides` para preservar correções verificadas.
 3. Atualize `updatedAt` da curadoria para a data da revisão em formato `AAAA-MM-DD`. Rode `npm run validate` e `npm test` antes de enviar à `main`.
 
 Para retirar uma obra, remova o registro dos dois arquivos e atualize a data da curadoria. Para uma reprovação, guarde os identificadores em `data/discovery-exclusions.json` para evitar sugestão repetida pelo TMDB. As etiquetas disponíveis são `reality`, `doc`, `indie`, `thriller`, `body`, `out`, `here` e `brazil`. O código calcula Lançamentos recentes pelo ano de estreia, com a data completa para os títulos que a têm. Classificações incluem o país de emissão e o URL da fonte. Uma classificação estrangeira conserva seu valor original.
 
 ## Curadoria e créditos
 
-A inclusão é editorial. Têm prioridade obras sobre experiências adultas com personagens ou participantes adultos. Ficção, documentário, performance e experimentação entram pela proposta narrativa ou artística. A seleção exclui pornografia, registros de identidade incerta e obras onde a temática queer é incidental. Cada registro preserva as fontes de identidade e as fontes editoriais específicas disponíveis.
+A inclusão é editorial e prioriza obras com personagens ou participantes adultos. Cada registro reúne fontes de identidade e informações sobre a presença de nudez frontal masculina. Quando a evidência vale para um corte, temporada ou tipo de material, a justificativa registra esse alcance.
 
 - Identidade, localização e referências de cruzamento. [IMDb](https://www.imdb.com/) · [The Movie Database](https://www.themoviedb.org/) · [Cinemeta](https://github.com/Stremio/stremio-addon-sdk/blob/master/docs/advanced.md) · [Letterboxd](https://letterboxd.com/film/stranger-by-the-lake/) · [Trakt](https://trakt.tv/movies/stranger-by-the-lake-2013)
 - Originais e lançamentos das emissoras. [OUTtv](https://outtvglobal.com/press-releases/) · [Here TV Originals](https://watch.here.tv/originals/)

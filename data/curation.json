@@ -1,1574 +1,207 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-04",
   "titles": [
     {
       "imdb": "tt2852458",
       "type": "movie",
       "year": 2013,
       "title": "Stranger by the Lake",
+      "editorial": [
+        "https://www.open-access.bcu.ac.uk/12375/1/C%20Winterton%20PhD%20Thesis.pdf#page=228",
+        "https://www.bbfc.co.uk/release/stranger-by-the-lake-q29sbgvjdglvbjpwwc0zodu0mzq",
+        "https://www.festival-cannes.com/en/f/l-inconnu-du-lac/"
+      ],
+      "status": "approved",
+      "reason": "Nudez frontal de homens adultos aparece repetidamente nos encontros e na convivência à beira do lago. O estudo de recepção do BFI documenta a explicitude e a análise acadêmica descreve a exposição em mais de um momento.",
       "tags": [
         "indie",
         "thriller",
         "body"
       ],
-      "editorial": [
-        "https://www.festival-cannes.com/en/f/l-inconnu-du-lac/"
-      ],
-      "status": "approved",
-      "reason": "Os encontros entre homens à beira do lago, com nudez social e busca sexual recorrentes, sustentam a relação entre desejo e perigo."
+      "frontalNuditySource": "https://www.open-access.bcu.ac.uk/12375/1/C%20Winterton%20PhD%20Thesis.pdf#page=228"
     },
     {
       "imdb": "tt8307082",
       "type": "movie",
       "year": 2018,
       "title": "Sauvage / Wild",
+      "editorial": [
+        "https://www.bbfc.co.uk/release/sauvage-q29sbgvjdglvbjpwwc00mdi2mju",
+        "https://www.semainedelacritique.com/en/edition/2018/movie/sauvage",
+        "https://ocmoviereviews.com/interviews/interview-with-camillevidal-naquet-felix-maritaud/"
+      ],
+      "status": "review",
+      "reason": "O BBFC documenta exposição genital masculina e descreve outros encontros explícitos do protagonista adulto. Falta confirmar em quantos momentos o frontal fica visível.",
       "tags": [
         "indie"
       ],
-      "editorial": [
-        "https://www.semainedelacritique.com/en/edition/2018/movie/sauvage"
-      ],
-      "status": "approved",
-      "reason": "A rotina de um trabalhador sexual adulto e seus sucessivos encontros estruturam a procura do protagonista por afeto e sobrevivência."
-    },
-    {
-      "imdb": "tt16252698",
-      "type": "movie",
-      "year": 2023,
-      "title": "Passages",
-      "tags": [
-        "indie"
-      ],
-      "editorial": [
-        "https://mubi.com/en/films/passages-2022",
-        "https://www.bfi.org.uk/sight-and-sound/reviews/passages-second-look-review-ira-sachs-pushes-limits-pleasure-this-sensual-three-hander",
-        "https://www.bbfc.co.uk/release/passages-q29sbgvjdglvbjpwwc0xmdezmze2"
-      ],
-      "status": "approved",
-      "reason": "Os encontros íntimos dos três adultos fazem avançar a ruptura do casal e expõem as assimetrias do triângulo."
-    },
-    {
-      "imdb": "tt24176060",
-      "type": "movie",
-      "year": 2024,
-      "title": "Queer",
-      "tags": [
-        "indie"
-      ],
-      "editorial": [
-        "https://a24films.com/films/queer",
-        "https://www.bbfc.co.uk/release/queer-q29sbgvjdglvbjpwwc0xmdi1nda0"
-      ],
-      "status": "approved",
-      "reason": "A busca erótica do expatriado e sua intimidade irregular com Allerton estruturam a relação entre solidão, desejo e fantasia corporal."
+      "frontalNuditySource": "https://www.bbfc.co.uk/release/sauvage-q29sbgvjdglvbjpwwc00mdi2mju"
     },
     {
       "imdb": "tt24146896",
       "type": "movie",
       "year": 2023,
       "title": "Rotting in the Sun",
-      "tags": [
-        "indie",
-        "thriller"
-      ],
       "editorial": [
-        "https://mubi.com/en/films/rotting-in-the-sun",
+        "https://www.classification.gov.au/titles/rotting-sun",
         "https://www.sundance.org/blogs/dick-filled-death-wish-sebastian-silva-is-rotting-in-the-sun/",
+        "https://mubi.com/en/films/rotting-in-the-sun",
         "https://www.bbfc.co.uk/release/rotting-in-the-sun-q29sbgvjdglvbjpwwc0xmde1njk3"
       ],
       "status": "approved",
-      "reason": "A sociabilidade sexual adulta e o humor sobre exposição do corpo integram a sátira, que parte de uma praia nudista gay e se converte em investigação."
+      "reason": "A classificação australiana confirma nudez frontal masculina em contextos distintos. A cobertura de Sundance documenta a presença repetida de nudez no corte exibido, que inclui uma praia nudista.",
+      "tags": [
+        "indie",
+        "thriller",
+        "body"
+      ],
+      "frontalNuditySource": "https://www.classification.gov.au/titles/rotting-sun"
     },
     {
       "imdb": "tt32321317",
       "type": "movie",
       "year": 2025,
       "title": "Pillion",
-      "tags": [
-        "indie"
-      ],
       "editorial": [
+        "https://www.alberta.ca/search-movie-ratings.aspx?fid=32289",
+        "https://www.bbfc.co.uk/release/pillion-q29sbgvjdglvbjpwwc0xmdmxntey",
         "https://www.frameline.org/films/frameline49/pillion",
         "https://filmsandfestivals.britishcouncil.org/projects/pillion",
         "https://www.festival-cannes.com/en/f/pillion/"
       ],
       "status": "approved",
-      "reason": "A relação BDSM entre homens adultos e a integração do protagonista a uma comunidade de motociclistas organizam a narrativa."
-    },
-    {
-      "imdb": "tt27550504",
-      "type": "movie",
-      "year": 2025,
-      "title": "Plainclothes",
-      "tags": [
-        "indie",
-        "thriller"
-      ],
-      "status": "approved",
-      "reason": "A vigilância reiterada de locais de encontros sexuais entre homens e a atração do policial por um frequentador movem o suspense.",
-      "editorial": [
-        "https://www.sundance.org/blogs/carmen-emmis-plainclothes-evokes-the-rawness-and-sensuality-of-new-queer-cinema/"
-      ]
-    },
-    {
-      "imdb": "tt30317033",
-      "type": "movie",
-      "year": 2024,
-      "title": "Sebastian",
+      "reason": "A classificação de Alberta registra nudez frontal e genital masculina frequente no corte avaliado. A documentação britânica também confirma nudez genital no filme.",
       "tags": [
         "indie"
       ],
-      "editorial": [
-        "https://www.frameline.org/films/frameline48/sebastian",
-        "https://www.bfi.org.uk/interviews/sex-work-city-mikko-makela-his-intimate-meta-narrative-sebastian"
-      ],
-      "status": "approved",
-      "reason": "A atividade recorrente de um escritor adulto como acompanhante, seus limites e a transformação da pesquisa em experiência própria são o núcleo do filme."
-    },
-    {
-      "imdb": "tt15042300",
-      "type": "movie",
-      "year": 2024,
-      "title": "On Swift Horses",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A dupla vida dos protagonistas inclui desejo queer. Confirmar quanto os encontros íntimos organizam cada arco em relação às apostas e à vida familiar.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt15042300.json"
-      ]
-    },
-    {
-      "imdb": "tt31883677",
-      "type": "movie",
-      "year": 2025,
-      "title": "A Night Like This",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A ficha descreve um encontro noturno e vulnerabilidade emocional em Londres. Falta detalhamento da representação recorrente da intimidade adulta.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt31883677.json"
-      ]
-    },
-    {
-      "imdb": "tt23888758",
-      "type": "movie",
-      "year": 2024,
-      "title": "Layla",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A relação com Max atravessa a vida de uma drag queen árabe. As fontes de base deixam em aberto o papel continuado da sexualidade física.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt23888758.json"
-      ]
-    },
-    {
-      "imdb": "tt22803220",
-      "type": "movie",
-      "year": 2023,
-      "title": "National Anthem",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "Corpos, performance e descobertas na comunidade do rodeio queer são promissores. A ficha precisa de confirmação da centralidade recorrente da intimidade.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt22803220.json"
-      ]
-    },
-    {
-      "imdb": "tt20114686",
-      "type": "movie",
-      "year": 2023,
-      "title": "Femme",
-      "tags": [
-        "indie",
-        "thriller"
-      ],
-      "status": "approved",
-      "reason": "O encontro na sauna inicia uma sequência de aproximações íntimas e jogos de poder entre Jules e o homem que o agrediu.",
-      "editorial": [
-        "https://www.bfi.org.uk/sight-and-sound/reviews/femme-modern-erotic-thriller-with-looks-kill"
-      ]
-    },
-    {
-      "imdb": "tt21192142",
-      "type": "movie",
-      "year": 2023,
-      "title": "All of Us Strangers",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O vínculo corporal de Adam e Harry é plausível para o recorte. Investigar como se distribui entre o luto, as visitas aos pais e a trama sobrenatural.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt21192142.json"
-      ]
-    },
-    {
-      "imdb": "tt13139228",
-      "type": "movie",
-      "year": 2022,
-      "title": "My Policeman",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O triângulo entre Tom, Marion e Patrick atravessa diferentes fases da vida. Confirmar se a intimidade física tem recorrência própria na adaptação.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt13139228.json"
-      ]
-    },
-    {
-      "imdb": "tt15218000",
-      "type": "movie",
-      "year": 2022,
-      "title": "Fire Island",
-      "tags": [],
-      "status": "review",
-      "reason": "Férias num espaço gay adulto e encontros casuais criam aderência possível. Verificar a integração da sexualidade ao longo da comédia, além da busca romântica.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt15218000.json"
-      ]
-    },
-    {
-      "imdb": "tt7947604",
-      "type": "movie",
-      "year": 2022,
-      "title": "In from the Side",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O desejo entre jogadores adultos ameaça relações e lealdades no rúgbi. Confirmar o peso recorrente da dimensão corporal além do caso amoroso.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt7947604.json"
-      ]
-    },
-    {
-      "imdb": "tt12850216",
-      "type": "movie",
-      "year": 2022,
-      "title": "Unidentified Objects",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O encontro entre um homem gay com nanismo e uma trabalhadora sexual sugere material sobre corpo, estigma e intimidade. A ficha se concentra na viagem e na amizade.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt12850216.json"
-      ]
-    },
-    {
-      "imdb": "tt15041866",
-      "type": "movie",
-      "year": 2021,
-      "title": "The Swimmer",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O ambiente de competição na natação torna a leitura do corpo masculino plausível. Confirmar se a exposição corporal e o desejo são sistemáticos na encenação.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt15041866.json"
-      ]
-    },
-    {
-      "imdb": "tt14775784",
-      "type": "movie",
-      "year": 2021,
-      "title": "Great Freedom",
-      "tags": [
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "A criminalização do sexo entre homens, a vigilância e a intimidade construída em sucessivas passagens pela prisão organizam a história de Hans.",
-      "editorial": [
-        "https://www.festival-cannes.com/en/2021/great-freedom-as-seen-by-sebastian-meise/",
-        "https://www.bbfc.co.uk/release/great-freedom-q29sbgvjdglvbjpwwc0xmdaymdi1"
-      ]
-    },
-    {
-      "imdb": "tt4061620",
-      "type": "movie",
-      "year": 2021,
-      "title": "Firebird",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A paixão entre militares adultos é central e atravessa vários anos. Falta comprovar que o corpo ou a intimidade têm peso recorrente além do triângulo e do perigo político.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt4061620.json"
-      ]
-    },
-    {
-      "imdb": "tt9845398",
-      "type": "movie",
-      "year": 2019,
-      "title": "End of the Century",
-      "tags": [
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "A partir de um encontro sexual entre adultos, o filme reencena momentos do vínculo e contrapõe intimidade casual e diferentes arranjos de vida.",
-      "editorial": [
-        "https://www.frameline.org/films/frameline43/end-of-the-century"
-      ]
+      "frontalNuditySource": "https://www.alberta.ca/search-movie-ratings.aspx?fid=32289"
     },
     {
       "imdb": "tt11719648",
       "type": "movie",
       "year": 2020,
       "title": "Dry Wind",
+      "status": "approved",
+      "reason": "O programa do Outfest descreve nudez frontal abundante no corte de festival, ao longo do drama brasileiro centrado nos desejos e fantasias de um operário adulto.",
+      "editorial": [
+        "https://cdnc.heyzine.com/files/uploaded/v2/96d7571a0cedb7cc3e2bf0e691f2362cb0207a1e.pdf#page=11",
+        "https://www.bbfc.co.uk/release/dry-wind-q29sbgvjdglvbjpwwc00otk3mtc",
+        "https://www.frameline.org/films/frameline44/dry-wind",
+        "https://www.berlinale.de/de/2020/programm/202005746.html"
+      ],
       "tags": [
         "indie",
         "body",
         "brazil"
       ],
-      "status": "approved",
-      "reason": "Os desejos reais e imaginados de Sandro atravessam o trabalho, o convívio em Goiás e a encenação recorrente de corpos adultos e fetiches.",
-      "editorial": [
-        "https://www.frameline.org/films/frameline44/dry-wind",
-        "https://www.berlinale.de/de/2020/programm/202005746.html"
-      ]
-    },
-    {
-      "imdb": "tt9187214",
-      "type": "movie",
-      "year": 2019,
-      "title": "The Strong Ones",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A atração entre o visitante e o pescador tem relevância. O retorno familiar e a mudança de país também estruturam o filme. Falta confirmar a recorrência da intimidade.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt9187214.json"
-      ]
-    },
-    {
-      "imdb": "tt9733388",
-      "type": "movie",
-      "year": 2020,
-      "title": "Sublet",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A convivência entre o viajante e o homem mais jovem sugere exploração do desejo intergeracional. A ficha dá prioridade à viagem e à retomada após o luto.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt9733388.json"
-      ]
-    },
-    {
-      "imdb": "tt9789686",
-      "type": "movie",
-      "year": 2019,
-      "title": "The Blonde One",
-      "tags": [
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "A convivência dos dois homens, os olhares e as aproximações físicas recorrentes fazem o desejo crescer dentro de uma rotina doméstica masculina.",
-      "editorial": [
-        "https://www.marcoberger.com/en/unrubio",
-        "https://player.bfi.org.uk/rentals/film/watch-the-blonde-one-2019-online"
-      ]
-    },
-    {
-      "imdb": "tt8800266",
-      "type": "movie",
-      "year": 2019,
-      "title": "Ema",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A dança e o desejo atravessam a ação de Ema. Confirmar a extensão dos vínculos eróticos queer em relação à trama de adoção.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt8800266.json"
-      ]
-    },
-    {
-      "imdb": "tt7534054",
-      "type": "movie",
-      "year": 2018,
-      "title": "Sorry Angel",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O amor entre Arthur e Jacques e as relações atravessadas pelo HIV são pertinentes. Falta comprovar como a intimidade física retorna na linguagem do filme.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt7534054.json"
-      ]
-    },
-    {
-      "imdb": "tt6280608",
-      "type": "movie",
-      "year": 2018,
-      "title": "Postcards from London",
-      "tags": [
-        "indie"
-      ],
-      "editorial": [
-        "https://strandreleasing.com/films/postcards-from-london/",
-        "https://strandreleasing.com/wp-content/uploads/2018/07/postcards-from-london_pk.pdf#page=2",
-        "https://player.bfi.org.uk/subscription/film/watch-postcards-from-london-2018-online"
-      ],
-      "status": "approved",
-      "reason": "O trabalho como acompanhante e os encontros que reorganizam desejo, arte e a postura do corpo são componentes repetidos do percurso do protagonista."
-    },
-    {
-      "imdb": "tt5635086",
-      "type": "movie",
-      "year": 2017,
-      "title": "God's Own Country",
-      "tags": [
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "O contraste entre o padrão de sexo casual de Johnny e a intimidade corporal que ele desenvolve com Gheorghe atravessa a rotina rural do filme.",
-      "editorial": [
-        "https://www.bbfc.co.uk/release/gods-own-country-q29sbgvjdglvbjpwwc0zotu4nti"
-      ]
-    },
-    {
-      "imdb": "tt6099416",
-      "type": "movie",
-      "year": 2017,
-      "title": "Discreet",
-      "tags": [
-        "indie",
-        "thriller",
-        "brazil"
-      ],
-      "status": "review",
-      "reason": "A ficha prioriza vingança e trauma de infância. Verificar a função dos encontros gays entre adultos, sua recorrência e o tratamento das lembranças de abuso.",
-      "editorial": [
-        "https://www.frameline.org/films/frameline41/discreet"
-      ]
-    },
-    {
-      "imdb": "tt5226984",
-      "type": "movie",
-      "year": 2017,
-      "title": "Tom of Finland",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A iconografia gay masculina de Laaksonen tem aderência. Confirmar como a cinebiografia usa essa linguagem corporal ao longo do filme, em vez de apenas narrar a carreira.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt5226984.json"
-      ]
-    },
-    {
-      "imdb": "tt6333070",
-      "type": "movie",
-      "year": 2017,
-      "title": "The Wound",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O vínculo de dois adultos cruza um rito de iniciação com adolescentes. A curadoria precisa distinguir as sequências adultas e seu peso na prática corporal do filme.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt6333070.json"
-      ]
-    },
-    {
-      "imdb": "tt6256872",
-      "type": "movie",
-      "year": 2017,
-      "title": "A Moment in the Reeds",
-      "tags": [
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "A aproximação entre Leevi e Tareq na casa de verão é desenvolvida por encontros físicos e conversas íntimas entre adultos ao longo da convivência.",
-      "editorial": [
-        "https://www.frameline.org/films/frameline42/a-moment-in-the-reeds",
-        "https://player.bfi.org.uk/subscription/film/watch-a-moment-in-the-reeds-2017-online"
-      ]
-    },
-    {
-      "imdb": "tt5096628",
-      "type": "movie",
-      "year": 2016,
-      "title": "Paris 05:59: Théo & Hugo",
-      "tags": [
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "A noite começa em um clube de sexo entre adultos e dá continuidade à intimidade pela negociação de risco, cuidado e confiança dos dois homens.",
-      "editorial": [
-        "https://www.frameline.org/films/frameline40/paris-05-59-theo-hugo",
-        "https://peccadillo.film/pages/films/theo-and-hugo"
-      ]
-    },
-    {
-      "imdb": "tt4929038",
-      "type": "movie",
-      "year": 2016,
-      "title": "The Ornithologist",
-      "tags": [
-        "indie",
-        "brazil"
-      ],
-      "status": "approved",
-      "reason": "A metamorfose do ornitólogo desenvolve desejo entre homens, exposição corporal e reencenação queer de imagens religiosas em uma coprodução que inclui o Brasil.",
-      "editorial": [
-        "https://iffr.com/en/iffr/2017/films/o-ornit%C3%B3logo",
-        "https://www.filmlinc.org/films/the-ornithologist/"
-      ]
-    },
-    {
-      "imdb": "tt5883632",
-      "type": "movie",
-      "year": 2016,
-      "title": "Esteros",
-      "tags": [
-        "indie",
-        "brazil"
-      ],
-      "status": "review",
-      "reason": "O filme alterna a descoberta adolescente com o reencontro dos dois homens adultos. Verificar a centralidade e a separação da dimensão corporal no arco adulto.",
-      "editorial": [
-        "https://www.outplayfilms.com/video/esteros/"
-      ]
-    },
-    {
-      "imdb": "tt4327510",
-      "type": "movie",
-      "year": 2016,
-      "title": "Retake",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O sexo remunerado e a reencenação de uma viagem são parte do dispositivo dramático. Falta detalhamento da recorrência e da função da intimidade física.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt4327510.json"
-      ]
-    },
-    {
-      "imdb": "tt4027504",
-      "type": "movie",
-      "year": 2016,
-      "title": "Lazy Eye",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O reencontro entre ex-amantes em um fim de semana é promissor. A ficha não detalha se a intimidade corporal tem função recorrente na relação.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt4027504.json"
-      ]
-    },
-    {
-      "imdb": "tt5106400",
-      "type": "movie",
-      "year": 2016,
-      "title": "Shared Rooms",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "As três histórias mencionam desejos e sexo de homens adultos. Confirmar em quais arcos a intimidade é recorrente e como se liga ao convívio.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt5106400.json"
-      ]
+      "frontalNuditySource": "https://cdnc.heyzine.com/files/uploaded/v2/96d7571a0cedb7cc3e2bf0e691f2362cb0207a1e.pdf#page=11"
     },
     {
       "imdb": "tt1702429",
       "type": "movie",
       "year": 2015,
       "title": "Eisenstein in Guanajuato",
-      "tags": [
-        "indie"
-      ],
       "editorial": [
+        "https://cinema.indiana.edu/upcoming-films/screening/2025-fall-tuesday-october-21-700pm",
         "https://strandreleasing.com/films/eisenstein-guanajuato/",
-        "https://www.berlinale.de/en/2015/programme/201504777.html"
+        "https://www.berlinale.de/en/2015/programme/201504777.html",
+        "https://www.hallwalls.org/media-arts/5728.html",
+        "https://www.washingtonpost.com/goingoutguide/movies/eisenstein-in-guanajuato-russian-filmmaker-finds-love-in-the-new-world/2016/03/03/287d83b4-df33-11e5-846c-10191d1fc4ec_story.html"
       ],
       "overrides": {
         "descriptionPtBr": "Em 1931, Sergei Eisenstein viaja ao México para filmar. Em Guanajuato, a convivência com seu guia o leva a questionar suas certezas sobre sexo, arte e morte."
       },
       "status": "approved",
-      "reason": "A descoberta sexual de Eisenstein e a transformação de sua percepção do próprio corpo e do corpo masculino são elaboradas pela encenação biográfica experimental."
-    },
-    {
-      "imdb": "tt5160154",
-      "type": "movie",
-      "year": 2016,
-      "title": "The Pass",
+      "reason": "A ficha de exibição confirma nudez frontal no corte de 105 minutos. O centro cultural Hallwalls e a crítica descrevem o frontal em diferentes momentos da estadia do cineasta adulto no México.",
       "tags": [
         "indie"
       ],
-      "status": "review",
-      "reason": "O filme retorna a encontros em quartos ao longo da carreira dos jogadores. Verificar se o corpo adulto sustenta essas cenas além do subtexto e do segredo profissional.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt5160154.json"
-      ]
-    },
-    {
-      "imdb": "tt2199543",
-      "type": "movie",
-      "year": 2014,
-      "title": "Futuro Beach",
-      "tags": [
-        "indie",
-        "brazil"
-      ],
-      "status": "review",
-      "reason": "O encontro de Donato e Konrad e a fisicalidade da praia justificam pesquisa adicional. As fontes de base destacam também resgate, migração e relação com o irmão.",
-      "editorial": [
-        "https://strandreleasing.com/wp-content/uploads/2014/12/PRAIA_DO_FUTURO_press_book.pdf#page=12"
-      ]
-    },
-    {
-      "imdb": "tt3148952",
-      "type": "movie",
-      "year": 2014,
-      "title": "The Circle",
-      "tags": [
-        "doc",
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A sociedade clandestina e o casal fornecem contexto de intimidade. Investigar o tratamento corporal nas reconstituições e nas cenas de clube.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt3148952.json"
-      ]
-    },
-    {
-      "imdb": "tt3607322",
-      "type": "movie",
-      "year": 2014,
-      "title": "The Third One",
-      "tags": [
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "O encontro filmado percorre aproximação, negociação e intimidade entre três homens adultos. O arranjo sexual organiza a duração e o sentido da noite.",
-      "editorial": [
-        "https://www.frameline.org/films/frameline38/the-third-one"
-      ]
-    },
-    {
-      "imdb": "tt2991092",
-      "type": "movie",
-      "year": 2013,
-      "title": "Eastern Boys",
-      "tags": [
-        "indie",
-        "thriller"
-      ],
-      "status": "review",
-      "reason": "O sexo negociado e a relação posterior atravessam a trama. A idade de Marek e a recorrência da intimidade adulta precisam de confirmação independente.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt2991092.json"
-      ]
-    },
-    {
-      "imdb": "tt1815717",
-      "type": "movie",
-      "year": 2013,
-      "title": "Gerontophilia",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A atração por corpos envelhecidos é um bom sinal. Verificar a idade do protagonista, o tratamento do consentimento e a presença continuada do corpo na encenação.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt1815717.json"
-      ]
-    },
-    {
-      "imdb": "tt2624412",
-      "type": "movie",
-      "year": 2014,
-      "title": "Boulevard",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "Os encontros com um profissional do sexo confrontam o protagonista adulto com seu desejo. Verificar como essa intimidade retorna durante a transformação do casamento.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt2624412.json"
-      ]
-    },
-    {
-      "imdb": "tt2407380",
-      "type": "movie",
-      "year": 2013,
-      "title": "Test",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O corpo na dança e o teste de HIV aproximam o título da pauta. A ficha deixa em aberto o peso recorrente das práticas e dos vínculos sexuais.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt2407380.json"
-      ]
-    },
-    {
-      "imdb": "tt2617828",
-      "type": "movie",
-      "year": 2013,
-      "title": "Free Fall",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A atração entre policiais adultos e o segredo do caso são documentados. Confirmar se a sexualidade física estrutura o filme ao longo da crise familiar e profissional.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt2617828.json"
-      ]
-    },
-    {
-      "imdb": "tt2776106",
-      "type": "movie",
-      "year": 2013,
-      "title": "Floating Skyscrapers",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O desejo entre homens em ambiente esportivo é pertinente. Falta fonte sobre o papel recorrente da sensualidade corporal além do triângulo.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt2776106.json"
-      ]
-    },
-    {
-      "imdb": "tt2801746",
-      "type": "movie",
-      "year": 2013,
-      "title": "Hawaii",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O reencontro de dois homens observados no cotidiano de verão sugere uma abordagem corporal. Falta comprovar a recorrência dessa linguagem além da tensão romântica.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt2801746.json"
-      ]
-    },
-    {
-      "imdb": "tt2573206",
-      "type": "movie",
-      "year": 2013,
-      "title": "Big Gay Love",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A insegurança em torno do peso e o desejo gay aproximam o tema do recorte. Verificar se o corpo tem presença recorrente além dos conflitos de autoestima da comédia.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt2573206.json"
-      ]
-    },
-    {
-      "imdb": "tt2011953",
-      "type": "movie",
-      "year": 2012,
-      "title": "Keep the Lights On",
-      "tags": [
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "Os encontros e a intimidade dos dois homens são retomados ao longo de uma década, entre desejo, dependência, rotina e relações abertas.",
-      "editorial": [
-        "https://www.sundance.org/blogs/ira-sachs-on-letting-his-guard-down-and-making-keep-the-lights-on-3/",
-        "https://www.musicboxfilms.com/film/keep-the-lights-on/"
-      ]
-    },
-    {
-      "imdb": "tt1705113",
-      "type": "movie",
-      "year": 2012,
-      "title": "Joshua Tree, 1951: A Portrait of James Dean",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O retrato experimental do ator é promissor. A ficha de base oferece pouca informação sobre a presença concreta e recorrente do desejo entre homens adultos.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt1705113.json"
-      ]
-    },
-    {
-      "imdb": "tt1368491",
-      "type": "movie",
-      "year": 2009,
-      "title": "Undertow",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O desejo do pescador por Santiago compõe o drama de uma vida dupla. Confirmar o papel recorrente do contato físico diante do segredo e do elemento sobrenatural.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt1368491.json"
-      ]
-    },
-    {
-      "imdb": "tt1426320",
-      "type": "movie",
-      "year": 2010,
-      "title": "BearCity",
-      "tags": [
-        "indie",
-        "body"
-      ],
-      "status": "approved",
-      "reason": "Os encontros e a sociabilidade ursina fazem do desejo por diferentes corpos masculinos e da insegurança corporal assuntos recorrentes do grupo.",
-      "editorial": [
-        "https://bearcity.com/"
-      ]
-    },
-    {
-      "imdb": "tt2005156",
-      "type": "movie",
-      "year": 2012,
-      "title": "BearCity 2: The Proposal",
-      "tags": [
-        "indie",
-        "body"
-      ],
-      "status": "review",
-      "reason": "A Bear Week fornece contexto de sociabilidade corporal, enquanto o casamento domina a ficha. Confirmar como o filme usa os espaços e as culturas do corpo.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt2005156.json"
-      ]
-    },
-    {
-      "imdb": "tt4945528",
-      "type": "movie",
-      "year": 2016,
-      "title": "BearCity 3",
-      "tags": [
-        "indie",
-        "body"
-      ],
-      "status": "review",
-      "reason": "O acampamento ursino é relevante para a busca. A ficha anuncia novos amores e paternidade. Verificar o uso narrativo do espaço e da liberdade corporal.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt4945528.json"
-      ]
-    },
-    {
-      "imdb": "tt1408972",
-      "type": "movie",
-      "year": 2009,
-      "title": "Plan B",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A estratégia de vingança muda quando os dois homens se aproximam. Verificar até onde a encenação retorna à intimidade corporal além da ambiguidade amorosa.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt1408972.json"
-      ]
-    },
-    {
-      "imdb": "tt1051981",
-      "type": "movie",
-      "year": 2008,
-      "title": "Another Gay Sequel: Gays Gone Wild!",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O resort e a competição sexual são diretamente relevantes. Verificar as idades dos personagens e o papel continuado do corpo adulto na comédia.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt1051981.json"
-      ]
-    },
-    {
-      "imdb": "tt0795376",
-      "type": "movie",
-      "year": 2006,
-      "title": "Eating Out 2: Sloppy Seconds",
-      "tags": [
-        "indie",
-        "body"
-      ],
-      "status": "review",
-      "reason": "O modelo nu e as estratégias de atração sugerem recorrência. Falta fonte que detalhe as situações, o contexto adulto e a função do corpo.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0795376.json"
-      ]
-    },
-    {
-      "imdb": "tt0372884",
-      "type": "movie",
-      "year": 2004,
-      "title": "Eating Out",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O engano ocupa uma comédia sexual com diversas relações. Confirmar se o tratamento corporal ou a negociação de intimidade se sustenta ao longo da história.",
-      "editorial": [
-        "https://www.frameline.org/films/frameline28/eating-out"
-      ]
-    },
-    {
-      "imdb": "tt1472059",
-      "type": "movie",
-      "year": 2009,
-      "title": "Eating Out: All You Can Eat",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "As identidades trocadas no namoro e a figura do dançarino tornam o título plausível. Confirmar a função recorrente do sexo e do corpo além da farsa.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt1472059.json"
-      ]
-    },
-    {
-      "imdb": "tt1833845",
-      "type": "movie",
-      "year": 2011,
-      "title": "Eating Out: Drama Camp",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "As tentações no acampamento dão um caminho de pesquisa. A ficha é curta e oferece pouca informação sobre idade e dinâmica corporal.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt1833845.json"
-      ]
+      "frontalNuditySource": "https://cinema.indiana.edu/upcoming-films/screening/2025-fall-tuesday-october-21-700pm"
     },
     {
       "imdb": "tt1833846",
       "type": "movie",
       "year": 2011,
       "title": "Eating Out: The Open Weekend",
-      "tags": [
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "A decisão de abrir a relação durante a estadia num resort organiza repetidos encontros e negociações de desejo entre homens adultos.",
-      "editorial": [
-        "https://www.pro-fun.de/php/detail.php?film_id=327"
-      ]
-    },
-    {
-      "imdb": "tt0835034",
-      "type": "movie",
-      "year": 2007,
-      "title": "A Four Letter Word",
-      "tags": [
-        "indie"
-      ],
       "status": "review",
-      "reason": "A loja de artigos sexuais e as relações entre os protagonistas justificam pesquisa. Verificar como a sexualidade retorna além do ambiente de trabalho.",
+      "reason": "A resenha da edição em DVD identifica nudez frontal de mais de um homem adulto. Falta confirmar sua distribuição pelo filme e se as versões editada e integral diferem nesse ponto.",
       "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0835034.json"
-      ]
+        "https://themreporter.blogspot.com/2012/05/dvd-review-eating-out-open-weekend.html",
+        "https://vimeo.com/ondemand/eatingout5",
+        "https://www.pro-fun.de/php/detail.php?film_id=327"
+      ],
+      "tags": [
+        "indie"
+      ],
+      "frontalNuditySource": "https://themreporter.blogspot.com/2012/05/dvd-review-eating-out-open-weekend.html"
     },
     {
       "imdb": "tt0367027",
       "type": "movie",
       "year": 2006,
       "title": "Shortbus",
+      "status": "approved",
+      "reason": "A classificação de Alberta registra nudez masculina em cenas explícitas frequentes. O frontal aparece repetidamente em situações separadas do filme, inclusive nos encontros dos frequentadores adultos do clube.",
+      "editorial": [
+        "https://www.alberta.ca/search-movie-ratings.aspx?fid=3228",
+        "https://www.classification.gov.au/titles/shortbus",
+        "https://www.festival-cannes.com/en/f/shortbus/",
+        "https://www.siskelfilmcenter.org/shortbus"
+      ],
       "tags": [
         "indie",
         "body"
       ],
-      "status": "approved",
-      "reason": "O salão semanal reúne práticas e corpos adultos distintos. Desejo, prazer, abertura do casal e liberdade de expressão conduzem vários arcos.",
-      "editorial": [
-        "https://www.festival-cannes.com/en/f/shortbus/",
-        "https://www.siskelfilmcenter.org/shortbus"
-      ]
-    },
-    {
-      "imdb": "tt0433350",
-      "type": "movie",
-      "year": 2006,
-      "title": "Boy Culture",
-      "tags": [
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "A experiência do acompanhante e a tensão entre sexo remunerado, cliente íntimo e parceiros de casa estruturam repetidamente a narração.",
-      "editorial": [
-        "https://www.queer.film/wickedqueer/wq-events/boy-culture",
-        "https://miff.com.au/festival-archive/films/12182/boy-culture"
-      ]
-    },
-    {
-      "imdb": "tt0345551",
-      "type": "movie",
-      "year": 2003,
-      "title": "Latter Days",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A vida sexual de Christian contrasta com a experiência religiosa de Aaron. Verificar se a dimensão íntima tem resolução própria ao longo da conversão afetiva.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0345551.json"
-      ]
-    },
-    {
-      "imdb": "tt0250067",
-      "type": "movie",
-      "year": 2002,
-      "title": "The Trip",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A ficha destaca sexo, política e romance em um arco de onze anos. Falta uma fonte que quantifique ou descreva a integração de intimidade e corpo na encenação.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0250067.json"
-      ]
-    },
-    {
-      "imdb": "tt0245115",
-      "type": "movie",
-      "year": 2001,
-      "title": "The Fluffer",
-      "tags": [
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "O trabalho num set de entretenimento adulto, a performance da masculinidade e a atração do empregado por um ator sustentam o drama ficcional.",
-      "editorial": [
-        "https://iffr.com/en/iffr/2002/films/the-fluffer",
-        "https://catalog.afi.com/Film/62384-THE-FLUFFER"
-      ]
+      "frontalNuditySource": "https://www.alberta.ca/search-movie-ratings.aspx?fid=3228"
     },
     {
       "imdb": "tt0239381",
       "type": "movie",
       "year": 2000,
       "title": "O Fantasma",
-      "tags": [
-        "indie"
-      ],
       "status": "approved",
-      "reason": "A procura de encontros anônimos, o fetiche e a exposição física recorrem ao longo das noites de Sérgio em Lisboa.",
+      "reason": "A exibição no Garden Cinema confirma nudez frontal. A cobertura da obra descreve presença abundante entre adultos em diferentes encontros do protagonista.",
       "editorial": [
+        "https://www.out.com/film/unsimulated-queer-sex-scenes-film-ranking",
+        "https://www.thegardencinema.co.uk/film/o-fantasma-intro/",
+        "https://cinemien.nl/wp-content/uploads/movie/10163/688_persmap.pdf#page=5",
         "https://www.filmlinc.org/films/o-fantasma/"
-      ]
-    },
-    {
-      "imdb": "tt0162710",
-      "type": "movie",
-      "year": 1999,
-      "title": "Trick",
+      ],
       "tags": [
         "indie"
       ],
-      "status": "review",
-      "reason": "A busca por privacidade para um encontro sexual estrutura a noite. Verificar o peso da intimidade corporal além dos desencontros da comédia.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0162710.json"
-      ]
-    },
-    {
-      "imdb": "tt0120684",
-      "type": "movie",
-      "year": 1998,
-      "title": "Gods and Monsters",
-      "tags": [
-        "indie",
-        "here"
-      ],
-      "editorial": [
-        "https://watch.here.tv/originals/"
-      ],
-      "status": "review",
-      "reason": "O olhar de Whale sobre o jardineiro e a condição física do cineasta são temas pertinentes. Confirmar o papel recorrente do desejo corporal nesse retrato biográfico."
-    },
-    {
-      "imdb": "tt0159696",
-      "type": "movie",
-      "year": 1998,
-      "title": "Relax... It's Just Sex",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O grupo polissexual vive diversos casos. A apresentação o descreve de forma genérica e deixa em aberto o peso material do corpo e da intimidade.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0159696.json"
-      ]
-    },
-    {
-      "imdb": "tt0138487",
-      "type": "movie",
-      "year": 1998,
-      "title": "Head On",
-      "tags": [
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "Ari tem 19 anos e seus sucessivos encontros, majoritariamente com homens, estruturam uma jornada em que desejo e repressão comunitária se chocam.",
-      "editorial": [
-        "https://tickets.nfsa.gov.au/Events/BOOK-CLUB-HEAD-ON-Discussion"
-      ]
-    },
-    {
-      "imdb": "tt0119578",
-      "type": "movie",
-      "year": 1997,
-      "title": "Love! Valour! Compassion!",
-      "tags": [
-        "indie",
-        "body"
-      ],
-      "status": "approved",
-      "reason": "Banhos coletivos e cenas de nudez ao sol fazem parte dos fins de semana de convivência dos amigos. Esses momentos revelam como o grupo lida com desejo, conflito e cuidado.",
-      "editorial": [
-        "https://catalog.afi.com/Film/61031-LOVE%21-VALOUR%21-COMPASSION%21",
-        "https://www.houstonpress.com/film/warm-fuzzy-gay-6570998/"
-      ]
-    },
-    {
-      "imdb": "tt0119508",
-      "type": "movie",
-      "year": 1997,
-      "title": "Leather Jacket Love Story",
-      "tags": [
-        "indie",
-        "here"
-      ],
-      "editorial": [
-        "https://watch.here.tv/originals/"
-      ],
-      "status": "review",
-      "reason": "O protagonista tem dezoito anos e o filme começa por sua formação afetiva. Confirmar o tratamento da intimidade adulta no conjunto da obra."
-    },
-    {
-      "imdb": "tt0115964",
-      "type": "movie",
-      "year": 1996,
-      "title": "Crash",
-      "tags": [
-        "thriller",
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "O fetiche por acidentes organiza práticas sexuais, espaços e relações de um grupo adulto. A encenação tem desejo queer e bissexual como parte do dispositivo.",
-      "editorial": [
-        "https://www.bbfc.co.uk/case-studies/crash",
-        "https://www.criterion.com/films/29014-crash"
-      ]
-    },
-    {
-      "imdb": "tt0113464",
-      "type": "movie",
-      "year": 1995,
-      "title": "Jeffrey",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O celibato e o medo de HIV fazem sexo e negociação de risco temas relevantes. Confirmar quanto esse eixo supera as convenções da comédia romântica.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0113464.json"
-      ]
-    },
-    {
-      "imdb": "tt0104745",
-      "type": "movie",
-      "year": 1992,
-      "title": "The Living End",
-      "tags": [
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "O filme de estrada vincula o desejo entre dois homens vivendo com HIV ao risco, à intimidade e às decisões que os mantêm em fuga.",
-      "editorial": [
-        "https://www.frameline.org/films/frameline36/the-living-end"
-      ]
-    },
-    {
-      "imdb": "tt0101798",
-      "type": "movie",
-      "year": 1991,
-      "title": "Edward II",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A relação pública do rei e de Gaveston e a mise-en-scène queer justificam pesquisa. Confirmar a recorrência da linguagem corporal em relação à disputa de poder.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0101798.json"
-      ]
-    },
-    {
-      "imdb": "tt0102494",
-      "type": "movie",
-      "year": 1991,
-      "title": "My Own Private Idaho",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A prostituição e o desejo entre rapazes estruturam a estrada. Verificar a idade das personagens nos encontros e a função continuada da intimidade adulta.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0102494.json"
-      ]
-    },
-    {
-      "imdb": "tt0095545",
-      "type": "movie",
-      "year": 1989,
-      "title": "Looking for Langston",
-      "tags": [
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "O ensaio visual reencena desejos entre homens negros e alterna corpos, dança, fotografia e arquivo para construir intimidade e memória.",
-      "editorial": [
-        "https://www.isaacjulien.com/projects/looking-for-langston",
-        "https://www.bfi.org.uk/film/8db8c603-67d1-559b-8ead-23ddb360ab61/looking-for-langston"
-      ]
-    },
-    {
-      "imdb": "tt0103099",
-      "type": "movie",
-      "year": 1989,
-      "title": "Tongues Untied",
-      "tags": [
-        "doc",
-        "indie",
-        "body"
-      ],
-      "status": "review",
-      "reason": "Poesia, performance e testemunho incluem o desejo entre homens negros. Verificar a recorrência da linguagem corporal no ensaio sobre racismo e homofobia.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0103099.json"
-      ]
-    },
-    {
-      "imdb": "tt0093512",
-      "type": "movie",
-      "year": 1987,
-      "title": "Maurice",
-      "tags": [
-        "indie"
-      ],
-      "editorial": [
-        "https://www.bfi.org.uk/lists/10-great-british-gay-films"
-      ],
-      "status": "review",
-      "reason": "Diferentes relações confrontam a opressão eduardiana. Falta detalhamento do lugar recorrente da intimidade corporal nessa adaptação."
-    },
-    {
-      "imdb": "tt0093412",
-      "type": "movie",
-      "year": 1987,
-      "title": "Law of Desire",
-      "tags": [
-        "thriller",
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "Encontros casuais, correspondência e obsessão sexual entre homens adultos reorganizam repetidamente o triângulo e fazem avançar o thriller.",
-      "editorial": [
-        "https://www.bfi.org.uk/film/5df315df-9772-525a-a8eb-d51c90b68310/la-ley-del-deseo"
-      ]
-    },
-    {
-      "imdb": "tt0084293",
-      "type": "movie",
-      "year": 1982,
-      "title": "Making Love",
-      "tags": [],
-      "status": "review",
-      "reason": "A descoberta sexual do médico é relevante. Confirmar a recorrência de intimidade entre adultos além da ruptura do casamento.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0084293.json"
-      ]
-    },
-    {
-      "imdb": "tt0084565",
-      "type": "movie",
-      "year": 1982,
-      "title": "Querelle",
-      "tags": [
-        "indie",
-        "thriller"
-      ],
-      "status": "approved",
-      "reason": "A zona portuária e o bordel organizam repetidas trocas eróticas entre homens, relações de poder e encenação fetichista.",
-      "editorial": [
-        "https://www.criterion.com/current/posts/8500-querelle-erogenous-zones",
-        "https://www.frameline.org/films/frameline39/querelle"
-      ]
-    },
-    {
-      "imdb": "tt0080569",
-      "type": "movie",
-      "year": 1980,
-      "title": "Cruising",
-      "tags": [
-        "thriller"
-      ],
-      "status": "approved",
-      "reason": "A infiltração percorre clubes de couro e cultura BDSM gay masculina de forma recorrente. Corpo, desejo e policiamento integram o dispositivo do suspense.",
-      "editorial": [
-        "https://www.bbfc.co.uk/release/cruising-q29sbgvjdglvbjpwwc0zmdixoti",
-        "https://www.bfi.org.uk/features/where-begin-with-william-friedkin"
-      ]
+      "frontalNuditySource": "https://www.out.com/film/unsimulated-queer-sex-scenes-film-ranking"
     },
     {
       "imdb": "tt0075177",
       "type": "movie",
       "year": 1976,
       "title": "Sebastiane",
-      "tags": [
-        "indie",
-        "body"
-      ],
       "editorial": [
+        "https://www.cathoderaytube.co.uk/2009/02/films-of-derek-jarman-part-one.html",
+        "https://www.barbican.org.uk/our-story/press-room/barbican-cinema-programme-july-2025",
+        "https://player.bfi.org.uk/subscription/film/watch-sebastiane-1976-online",
         "https://www.bfi.org.uk/lists/10-great-british-gay-films",
         "https://www.bfi.org.uk/film/2bd14cd5-82da-5373-9f73-47e3c56ab4e3/sebastiane"
       ],
       "status": "approved",
-      "reason": "A convivência entre soldados, a exposição corporal recorrente e o desejo de Severus compõem a releitura erótica da narrativa do martírio."
-    },
-    {
-      "imdb": "tt0072976",
-      "type": "movie",
-      "year": 1975,
-      "title": "Fox and His Friends",
+      "reason": "A nudez masculina é recorrente no grupo de soldados adultos. A programação do Barbican destaca a frequência e a análise do filme confirma que a exposição é frontal.",
       "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "Sociabilidade gay, sedução e ambientes de lazer são pertinentes. A ficha principal dá prioridade à exploração econômica de Franz. Confirmar a recorrência corporal.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0072976.json"
-      ]
-    },
-    {
-      "imdb": "tt0072362",
-      "type": "movie",
-      "year": 1974,
-      "title": "A Very Natural Thing",
-      "tags": [
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "A convivência, as experiências sexuais e a divergência sobre exclusividade organizam um retrato adulto de vida e intimidade gay.",
-      "editorial": [
-        "https://catalog.afi.com/Film/55443-A-VERY-NATURAL-THING"
-      ]
-    },
-    {
-      "imdb": "tt0062185",
-      "type": "movie",
-      "year": 1967,
-      "title": "Reflections in a Golden Eye",
-      "tags": [],
-      "status": "review",
-      "reason": "O desejo do major e o voyeurismo sugerem aderência. Confirmar se a observação do corpo adulto retorna de forma estruturante.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0062185.json"
-      ]
-    },
-    {
-      "imdb": "tt24079774",
-      "type": "movie",
-      "year": 2023,
-      "title": "The Stroll",
-      "tags": [
-        "doc",
-        "indie"
-      ],
-      "status": "approved",
-      "reason": "Trabalhadoras sexuais adultas narram o uso, a vigilância e a defesa do corpo no espaço público. Essa experiência estrutura a história do bairro e da organização do grupo.",
-      "editorial": [
-        "https://www.sundance.org/blogs/in-conversation-with-glaad-and-the-directors-behind-the-stroll/"
-      ]
-    },
-    {
-      "imdb": "tt21374850",
-      "type": "movie",
-      "year": 2022,
-      "title": "All the Beauty and the Bloodshed",
-      "tags": [
-        "doc",
-        "indie"
-      ],
-      "status": "review",
-      "reason": "A fotografia íntima de Nan Goldin é relevante. Verificar sua função recorrente e o peso que tem junto da investigação da crise de opioides.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt21374850.json"
-      ]
-    },
-    {
-      "imdb": "tt8492826",
-      "type": "movie",
-      "year": 2021,
-      "title": "Rebel Dykes",
-      "tags": [
-        "doc",
         "indie",
         "body"
       ],
-      "status": "approved",
-      "reason": "A cultura lésbica adulta das festas, performances e práticas BDSM é reconstituída em imagens e testemunhos. A autonomia corporal é parte do arco coletivo.",
-      "editorial": [
-        "https://www.bfi.org.uk/interviews/rebel-dykes-punk-lesbian-subculture",
-        "https://player.bfi.org.uk/rentals/film/watch-rebel-dykes-2021-online"
-      ]
-    },
-    {
-      "imdb": "tt8727582",
-      "type": "movie",
-      "year": 2019,
-      "title": "Circus of Books",
-      "tags": [
-        "doc"
-      ],
-      "status": "approved",
-      "reason": "A livraria erótica funciona repetidamente como lugar de encontro, circulação de imagens e sociabilidade sexual gay adulta. A história familiar atravessa esse arquivo.",
-      "editorial": [
-        "https://media.netflix.com/en/only-on-netflix/81011569",
-        "https://tribecafilm.com/news/tribeca-film-festival-2019-features"
-      ]
-    },
-    {
-      "imdb": "tt5073738",
-      "type": "movie",
-      "year": 2015,
-      "title": "Chemsex",
-      "tags": [
-        "doc",
-        "indie"
-      ],
-      "editorial": [
-        "https://www2.bfi.org.uk/sites/bfi.org.uk/files/downloads/bfi-flare-2020-programme-guide-v1.pdf",
-        "https://player.bfi.org.uk/rentals/film/watch-chemsex-2015-online"
-      ],
-      "status": "approved",
-      "reason": "Os depoimentos examinam repetidamente práticas sexuais de homens adultos, vulnerabilidade, uso de substâncias e redes de cuidado."
-    },
-    {
-      "imdb": "tt1737724",
-      "type": "movie",
-      "year": 2015,
-      "title": "Seed Money: The Chuck Holmes Story",
-      "tags": [
-        "doc",
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O trabalho de Chuck Holmes na indústria audiovisual gay é pertinente para história da sexualidade. Confirmar como o documentário usa o corpo e o arquivo erótico além do perfil empresarial e político.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt1737724.json"
-      ]
-    },
-    {
-      "imdb": "tt0303321",
-      "type": "movie",
-      "year": 2002,
-      "title": "The Cockettes",
-      "tags": [
-        "doc",
-        "indie",
-        "body"
-      ],
-      "status": "review",
-      "reason": "A trupe experimental e sua linguagem de palco sugerem uso corporal relevante. Verificar se nudez e liberdade sexual aparecem como práticas recorrentes no arquivo.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0303321.json"
-      ]
-    },
-    {
-      "imdb": "tt0107693",
-      "type": "movie",
-      "year": 1992,
-      "title": "Nitrate Kisses",
-      "tags": [
-        "doc",
-        "indie",
-        "body"
-      ],
-      "status": "approved",
-      "reason": "Quatro situações de intimidade adulta e diferentes arquivos tornam a visibilidade de corpos e práticas sexuais o princípio formal do filme.",
-      "editorial": [
-        "https://barbarahammer.com/films/nitrate-kisses/",
-        "https://www.filmlinc.org/nyff2026/films/nitrate-kisses/"
-      ]
-    },
-    {
-      "imdb": "tt21351618",
-      "type": "movie",
-      "year": 2022,
-      "title": "Jacked",
-      "tags": [
-        "here"
-      ],
-      "editorial": [
-        "https://watch.here.tv/originals/"
-      ],
-      "status": "review",
-      "reason": "O personagem é expulso de casa e chega ao trabalho sexual. Verificar se o filme dá lugar recorrente ao corpo e à intimidade adulta além da trajetória de vulnerabilidade."
-    },
-    {
-      "imdb": "tt0958611",
-      "type": "series",
-      "year": 2007,
-      "title": "The Lair",
-      "tags": [
-        "here",
-        "thriller"
-      ],
-      "editorial": [
-        "https://watch.here.tv/titles/the-lair/"
-      ],
-      "status": "approved",
-      "reason": "A investigação retorna ao clube masculino e à sedução vampírica. O desejo, as relações corporais e o perigo constituem o formato seriado."
-    },
-    {
-      "imdb": "tt28330528",
-      "type": "series",
-      "year": 2024,
-      "title": "The Lair: OnlyFangs",
-      "tags": [
-        "here",
-        "thriller"
-      ],
-      "editorial": [
-        "https://watch.here.tv/titles/the-lair-onlyfangs/"
-      ],
-      "overrides": {
-        "descriptionPtBr": "Em Los Angeles, vampiros e lobisomens gays disputam território. Sedução e traição alimentam a guerra entre os dois grupos."
-      },
-      "status": "approved",
-      "reason": "A disputa fantástica entre grupos queer é desenvolvida por sedução, relações e traição recorrentes dentro do universo dos vampiros e lobisomens."
+      "frontalNuditySource": "https://www.cathoderaytube.co.uk/2009/02/films-of-derek-jarman-part-one.html"
     },
     {
       "imdb": "tt35131360",
       "type": "series",
       "year": 2026,
       "title": "Laid Bare",
-      "tags": [
-        "out",
-        "thriller",
-        "body"
-      ],
       "editorial": [
-        "https://www.youtube.com/watch?v=AOp9ddBZOCs",
-        "https://outtvglobal.com/blogs/laid-bare-inside-outtvs-bold-new-murder-mystery/"
+        "https://www.attitude.co.uk/culture/laid-bare-creators-full-frontal-casting-slips-zero-prosthetics-512136/",
+        "https://www.attitude.co.uk/culture/laid-bare-series-orgy-butts-full-frontals-509683/",
+        "https://outtvglobal.com/blogs/laid-bare-inside-outtvs-bold-new-murder-mystery/",
+        "https://www.youtube.com/watch?v=AOp9ddBZOCs"
       ],
       "overrides": {
         "distributor": "OUTtv",
@@ -1583,690 +216,86 @@
         ]
       },
       "status": "approved",
-      "reason": "A hospedagem num resort gay de roupa opcional integra a nudez social, a confiança entre os hóspedes e a mecânica do suspense ao longo da série."
-    },
-    {
-      "imdb": "tt2581458",
-      "type": "series",
-      "year": 2014,
-      "title": "Looking",
-      "tags": [],
-      "editorial": [
-        "https://www.hbo.com/looking",
-        "https://www.phillymag.com/news/2014/01/18/girl-talk-hbos-looking-star-jonathan-groff/"
-      ],
-      "status": "approved",
-      "reason": "A série retorna às práticas, às inseguranças e às conversas sexuais de três homens adultos em diferentes relações e fases da vida."
-    },
-    {
-      "imdb": "tt19868934",
-      "type": "series",
-      "year": 2022,
-      "title": "Gogo for the Gold",
+      "reason": "A nudez frontal masculina reaparece em episódios ambientados em um resort nudista para homens adultos. Os criadores descrevem o frontal no elenco e a cobertura dos dois primeiros episódios confirma a repetição.",
       "tags": [
         "out",
-        "reality"
-      ],
-      "editorial": [
-        "https://outtvglobal.com/press-releases/outtv-renews-gogo-for-the-gold-for-a-second-season/"
-      ],
-      "overrides": {
-        "distributor": "OUTtv",
-        "premiereDate": "2022-05-13",
-        "descriptionPtBr": "Dançarinos go-go de várias partes dos Estados Unidos competem em Hollywood em provas de performance pelo prêmio principal."
-      },
-      "status": "approved",
-      "reason": "A exposição do corpo masculino adulto é parte repetida do formato. Dançarinos go-go são avaliados por performance, presença e relação com o público."
-    },
-    {
-      "imdb": "tt15397704",
-      "type": "series",
-      "year": 2022,
-      "title": "Sugar Highs",
-      "tags": [
-        "out"
-      ],
-      "editorial": [
-        "https://outtvglobal.com/documents/OUTtv-Accessibility-Progress-Report-05-12-26-v1.pdf"
-      ],
-      "status": "review",
-      "reason": "A procura de financiadores íntimos é recorrente na premissa. Verificar se os encontros adultos e o corpo estruturam episódios além das dificuldades financeiras e da comédia."
-    },
-    {
-      "imdb": "tt26674570",
-      "type": "series",
-      "year": 2023,
-      "title": "For the Love of DILFs",
-      "tags": [
-        "out",
-        "reality",
+        "thriller",
         "body"
       ],
-      "editorial": [
-        "https://outtvglobal.com/documents/OUTtv-Accessibility-Progress-Report-05-12-26-v1.pdf"
-      ],
-      "status": "review",
-      "reason": "A diferença de idade e as categorias de atração orientam a seleção dos participantes. Confirmar se a exposição corporal é elemento recorrente do formato."
+      "frontalNuditySource": "https://www.attitude.co.uk/culture/laid-bare-creators-full-frontal-casting-slips-zero-prosthetics-512136/"
     },
     {
       "imdb": "tt12825254",
       "type": "series",
       "year": 2021,
       "title": "Cam Boy",
+      "editorial": [
+        "https://www.imdb.com/title/tt12825254/parentalguide/",
+        "https://outtvglobal.com/blogs/cam-boy-season-2-qa/",
+        "https://www.imdb.com/title/tt12825254/episodes/",
+        "https://outtvglobal.com/press-releases/outtv-commissions-laid-bare-eyes-in-the-woods-and-diy-dungeon-renews-hit-series-drag-house-rules-and-cam-boy/"
+      ],
+      "status": "review",
+      "reason": "O guia de conteúdo identifica nudez frontal masculina explícita e a emissora descreve performances recorrentes do protagonista adulto. Falta confirmar em quais episódios o frontal é visível e em qual versão.",
       "tags": [
         "out"
       ],
-      "editorial": [
-        "https://outtvglobal.com/press-releases/outtv-commissions-laid-bare-eyes-in-the-woods-and-diy-dungeon-renews-hit-series-drag-house-rules-and-cam-boy/"
-      ],
-      "status": "approved",
-      "reason": "O trabalho com transmissão íntima e a negociação de limites e relações do protagonista adulto são uma prática recorrente na ficção seriada."
-    },
-    {
-      "imdb": "tt22771154",
-      "type": "series",
-      "year": 2023,
-      "title": "Go Go",
-      "tags": [
-        "here",
-        "thriller"
-      ],
-      "editorial": [
-        "https://watch.here.tv/originals/",
-        "https://watch.here.tv/titles/go-go/"
-      ],
-      "status": "approved",
-      "reason": "A trama retorna ao clube de striptease gay e à performance corporal dos dançarinos. O desejo e o trabalho adulto estruturam o mistério."
-    },
-    {
-      "imdb": "tt7694282",
-      "type": "series",
-      "year": 2017,
-      "title": "Falling for Angels",
-      "tags": [
-        "here"
-      ],
-      "editorial": [
-        "https://watch.here.tv/originals/",
-        "https://watch.here.tv/gay-series/"
-      ],
-      "status": "review",
-      "reason": "O projeto vincula namoro de homens adultos, saúde sexual e prevenção. Verificar o conteúdo de cada episódio e a participação recorrente do corpo ou da negociação íntima."
-    },
-    {
-      "imdb": "tt15845416",
-      "type": "series",
-      "year": 2021,
-      "title": "Collar Confessions",
-      "tags": [
-        "here",
-        "thriller"
-      ],
-      "editorial": [
-        "https://watch.here.tv/originals/",
-        "https://watch.here.tv/titles/collar-confessions/"
-      ],
-      "overrides": {
-        "descriptionPtBr": "Um pastor mantém relações secretas com homens e mulheres. Quando sua vida privada vem à tona, a revelação abala a confiança de quem vive ao seu redor.",
-        "genres": [
-          "Suspense"
-        ],
-        "certifications": [
-          {
-            "region": "US",
-            "rating": "TV-MA",
-            "source": "https://watch.here.tv/titles/collar-confessions/"
-          }
-        ]
-      },
-      "status": "approved",
-      "reason": "As relações secretas do pastor com homens e mulheres retornam como parte do conflito entre prazer, poder religioso e exposição pública na série de suspense."
-    },
-    {
-      "imdb": "tt33130754",
-      "type": "series",
-      "year": 2025,
-      "title": "Guap",
-      "tags": [
-        "here"
-      ],
-      "editorial": [
-        "https://watch.here.tv/originals/"
-      ],
-      "status": "review",
-      "reason": "O retorno de dois ex-amantes aos golpes constitui a premissa. Confirmar se os corpos e as práticas íntimas, além do passado do casal, estruturam episódios."
-    },
-    {
-      "imdb": "tt39113547",
-      "type": "series",
-      "year": 2026,
-      "title": "Jamaal: Love Coded",
-      "tags": [
-        "here"
-      ],
-      "editorial": [
-        "https://watch.here.tv/titles/jamaal-love-coded/"
-      ],
-      "overrides": {
-        "descriptionPtBr": "Nesta antologia de ficção científica, homens gays se relacionam num futuro em que aplicativos, inteligência artificial e robôs humanoides podem interferir na escolha de um parceiro.",
-        "genres": [
-          "Drama",
-          "Ficção científica"
-        ],
-        "certifications": [
-          {
-            "region": "US",
-            "rating": "TV-14",
-            "source": "https://watch.here.tv/titles/jamaal-love-coded/"
-          }
-        ]
-      },
-      "status": "review",
-      "reason": "As formas de relacionamento com robôs e aplicativos tornam a série promissora. Verificar em quais episódios a intimidade corporal ou sexual tem papel continuado."
-    },
-    {
-      "imdb": "tt35495073",
-      "type": "series",
-      "year": 2025,
-      "title": "Heated Rivalry",
-      "tags": [],
-      "status": "approved",
-      "reason": "Os encontros físicos e as conversas sobre o que significam retornam ao longo da relação entre dois atletas adultos e de suas carreiras no hóquei.",
-      "editorial": [
-        "https://www.bellmedia.ca/the-lede/press/crave-greenlights-heated-rivalry-season-2-while-global-momentum-continues/",
-        "https://ca.rollingstone.com/heated-rivalry-how-a-hockey-romance-novel-became-a-smutty-hbo-hit/",
-        "https://www.tvinsider.com/swooon/1249436/heated-rivalry-who-fell-in-love-first-shane-ilya/"
-      ]
-    },
-    {
-      "imdb": "tt15384586",
-      "type": "series",
-      "year": 2023,
-      "title": "Fellow Travelers",
-      "tags": [],
-      "status": "approved",
-      "reason": "O vínculo sexual de Hawk e Tim retorna em diferentes décadas. A intimidade adulta é um mecanismo recorrente do segredo, do poder e da confiança entre eles.",
-      "editorial": [
-        "https://www.paramountplus.com/shows/video/0DPDybKxQ_eTh0wYF4bOYCPAMLpuju8r/"
-      ]
-    },
-    {
-      "imdb": "tt15466144",
-      "type": "series",
-      "year": 2022,
-      "title": "Uncoupled",
-      "tags": [],
-      "status": "review",
-      "reason": "Os reencontros do protagonista de meia-idade com práticas contemporâneas de namoro permitem uma leitura adulta. Verificar se o corpo e a sexualidade têm peso continuado nos episódios.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/series/tt15466144.json"
-      ]
-    },
-    {
-      "imdb": "tt9569528",
-      "type": "series",
-      "year": 2022,
-      "title": "Queer as Folk",
-      "tags": [],
-      "status": "review",
-      "reason": "A reconstrução da comunidade em Nova Orleans envolve sociabilidade e sexualidade. Confirmar a recorrência específica de intimidade entre adultos além da trama de trauma coletivo.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/series/tt9569528.json"
-      ]
-    },
-    {
-      "imdb": "tt0262985",
-      "type": "series",
-      "year": 2000,
-      "title": "Queer as Folk",
-      "tags": [],
-      "status": "review",
-      "reason": "A série norte-americana inclui vida sexual adulta recorrente e um arco central iniciado com personagem adolescente. É necessária revisão etária por temporada antes de recomendar o conjunto.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/series/tt0262985.json"
-      ]
-    },
-    {
-      "imdb": "tt9140342",
-      "type": "series",
-      "year": 2021,
-      "title": "It's a Sin",
-      "tags": [],
-      "status": "review",
-      "reason": "Sexo e saúde sexual integram a vida dos jovens e a história da epidemia. Verificar a idade das personagens e a recorrência da linguagem corporal além do arco histórico.",
-      "editorial": [
-        "https://www.bfi.org.uk/sight-and-sound/reviews/its-sin-russell-t-davies-channel-4-aids-drama-series-1980s-gay-culture"
-      ]
-    },
-    {
-      "imdb": "tt10383046",
-      "type": "series",
-      "year": 2020,
-      "title": "Veneno",
-      "tags": [
-        "body"
-      ],
-      "status": "review",
-      "reason": "A vida adulta e a experiência corporal de La Veneno são relevantes. Confirmar a função da sexualidade nos episódios e separar os trechos biográficos da infância e adolescência.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/series/tt10383046.json"
-      ]
-    },
-    {
-      "imdb": "tt0106148",
-      "type": "series",
-      "year": 1993,
-      "title": "Tales of the City",
-      "tags": [],
-      "status": "review",
-      "reason": "A San Francisco dos anos 1970 oferece contexto de liberação sexual. Falta comprovação de seu peso corporal recorrente nesta minissérie.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/series/tt0106148.json"
-      ]
-    },
-    {
-      "imdb": "tt2558816",
-      "type": "series",
-      "year": 2012,
-      "title": "EastSiders",
-      "tags": [],
-      "status": "review",
-      "reason": "A infidelidade e os acordos de casal são relevantes. Verificar se sexualidade e intimidade moldam de modo recorrente os episódios além do conflito entre parceiros.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/series/tt2558816.json"
-      ]
-    },
-    {
-      "imdb": "tt3735680",
-      "type": "series",
-      "year": 2009,
-      "title": "The Horizon",
-      "tags": [],
-      "status": "review",
-      "reason": "A ficha de base descreve genericamente a comunidade gay de Sydney. Pesquisar práticas sexuais, ambientes corporais recorrentes e idades no elenco de personagens.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/series/tt3735680.json"
-      ]
-    },
-    {
-      "imdb": "tt3848112",
-      "type": "series",
-      "year": 2015,
-      "title": "Cucumber",
-      "tags": [],
-      "status": "approved",
-      "reason": "A série retorna ao desejo, à diferença geracional e às práticas de homens adultos, examinados pelos encontros, conflitos e acordos que desestabilizam a vida de Henry.",
-      "editorial": [
-        "https://www.channel4.com/press/news/russell-t-davies-explores-21st-century-gay-life-new-drama-c4"
-      ]
-    },
-    {
-      "imdb": "tt3848126",
-      "type": "series",
-      "year": 2015,
-      "title": "Banana",
-      "tags": [],
-      "status": "review",
-      "reason": "O formato de antologia trata de experiências sexuais diversas. A inclusão do conjunto depende de avaliar as idades e a centralidade do corpo por episódio.",
-      "editorial": [
-        "https://www.channel4.com/press/news/russell-t-davies-explores-21st-century-gay-life-new-drama-c4"
-      ]
-    },
-    {
-      "imdb": "tt3848136",
-      "type": "series",
-      "year": 2015,
-      "title": "Tofu",
-      "tags": [
-        "doc"
-      ],
-      "status": "approved",
-      "reason": "O documentário seriado faz das práticas sexuais, dos limites e dos relatos de intimidade contemporânea o assunto que se repete de episódio a episódio.",
-      "editorial": [
-        "https://www.channel4.com/press/news/tofu",
-        "https://www.channel4.com/press/news/introduction-tofu-benjamin-cook"
-      ]
-    },
-    {
-      "imdb": "tt2482774",
-      "type": "series",
-      "year": 2012,
-      "title": "DTLA",
-      "tags": [],
-      "status": "approved",
-      "reason": "O formato acompanha tanto relações quanto práticas sexuais de um grupo adulto em Los Angeles, com esses vínculos definidos como assunto recorrente da série.",
-      "editorial": [
-        "https://ir.paramount.com/news-releases/news-release-details/scripted-ensemble-drama-series-dtla-makes-us-television-premiere"
-      ]
-    },
-    {
-      "imdb": "tt0478079",
-      "type": "series",
-      "year": 2005,
-      "title": "Noah's Arc",
-      "tags": [],
-      "status": "review",
-      "reason": "A série acompanha os vínculos de quatro homens negros gays. Verificar se corpo e relações sexuais estruturam os episódios além da rotina e dos romances.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/series/tt0478079.json"
-      ]
-    },
-    {
-      "imdb": "tt9381622",
-      "type": "series",
-      "year": 2019,
-      "title": "Special",
-      "tags": [
-        "body"
-      ],
-      "status": "review",
-      "reason": "A autonomia de um homem gay com paralisia cerebral e a cena de sexo remunerado são relevantes. Confirmar a recorrência do tema corporal para além desse episódio.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/series/tt9381622.json"
-      ]
-    },
-    {
-      "imdb": "tt0077993",
-      "type": "movie",
-      "year": 1978,
-      "title": "Nighthawks",
-      "tags": [
-        "indie"
-      ],
-      "editorial": [
-        "https://www.bfi.org.uk/lists/10-great-films-about-queer-history"
-      ],
-      "status": "approved",
-      "reason": "O filme contrapõe a rotina de professor à busca recorrente de parceiros e de encontros físicos entre homens, à noite, em Londres."
+      "frontalNuditySource": "https://www.imdb.com/title/tt12825254/parentalguide/"
     },
     {
       "imdb": "tt0081606",
       "type": "movie",
       "year": 1980,
       "title": "Taxi to the Toilet",
-      "tags": [
-        "indie"
-      ],
       "status": "approved",
-      "reason": "Os encontros de um professor gay adulto e a forma como desejo e cotidiano interferem entre si constituem a estrutura autobiográfica do filme.",
+      "reason": "Há nudez frontal masculina em várias cenas dos encontros do professor adulto. A retrospectiva do BFI situa o filme na vida noturna gay berlinense e o BBFC documenta a edição britânica.",
       "editorial": [
+        "https://www.advocate.com/film/2018/9/04/25-lgbtq-sex-scenes-made-film-history",
+        "https://www.bbfc.co.uk/release/taxi-zum-klo-q29sbgvjdglvbjpwwc0zmdmwodg",
         "https://player.bfi.org.uk/subscription/film/watch-taxi-zum-klo-1981-online"
-      ]
-    },
-    {
-      "imdb": "tt0118845",
-      "type": "movie",
-      "year": 1997,
-      "title": "Happy Together",
+      ],
       "tags": [
         "indie"
       ],
-      "status": "review",
-      "reason": "A convivência física dos amantes é importante. Confirmar se o filme retorna à dimensão sexual além dos ciclos de rompimento, exílio e reaproximação.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0118845.json"
-      ]
-    },
-    {
-      "imdb": "tt0384929",
-      "type": "movie",
-      "year": 2005,
-      "title": "The Dying Gaul",
-      "tags": [
-        "indie",
-        "thriller"
-      ],
-      "status": "review",
-      "reason": "A atração entre adultos e o uso de intimidade em jogos de poder são sugestivos. Confirmar o peso recorrente desse componente em relação à manipulação e ao suspense profissional.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt0384929.json"
-      ]
+      "frontalNuditySource": "https://www.advocate.com/film/2018/9/04/25-lgbtq-sex-scenes-made-film-history"
     },
     {
       "imdb": "tt0414731",
       "type": "series",
       "year": 2004,
       "title": "Dante's Cove",
-      "tags": [
-        "here",
-        "thriller"
-      ],
       "editorial": [
+        "https://afterellen.com/review-of-dantes-cove-season-2/",
+        "https://afterellen.com/interview-with-dantes-cove-actress-erin-cummings/",
         "https://watch.here.tv/titles/dantes-cove/"
       ],
       "overrides": {
         "descriptionPtBr": "Kevin e Toby se mudam para uma cidade litorânea em busca de um recomeço. A volta de um feiticeiro que deseja Kevin coloca o casal no centro de uma disputa sobrenatural."
       },
       "status": "approved",
-      "reason": "Apoiando-se em relações eróticas e sedução sobrenatural recorrentes entre homens adultos, a série faz do desejo parte da maldição e do formato."
-    },
-    {
-      "imdb": "tt13022732",
-      "type": "series",
-      "year": 2022,
-      "title": "Single, Out",
-      "tags": [
-        "here"
-      ],
-      "editorial": [
-        "https://watch.here.tv/about/"
-      ],
-      "status": "review",
-      "reason": "A primeira experiência sexual é apresentada como ponto de partida do amadurecimento. Verificar idades e se a sexualidade física torna a estruturar o conjunto."
-    },
-    {
-      "imdb": "tt1311082",
-      "type": "movie",
-      "year": 2009,
-      "title": "Edgar Allan Poe's The Pit and the Pendulum",
+      "reason": "A segunda temporada em DVD tem nudez frontal masculina recorrente nos encontros de adultos, documentada na cobertura da temporada e em entrevista com o elenco. A confirmação se refere à segunda temporada.",
       "tags": [
         "here",
         "thriller"
       ],
-      "editorial": [
-        "https://watch.here.tv/titles/edgar-allan-poes-the-pit-and-the-pendulum/"
-      ],
-      "status": "review",
-      "reason": "A experiência com dor e desaparecimentos dá contexto para uso do corpo em horror. Confirmar idades, centralidade queer e a função recorrente da linguagem erótica."
-    },
-    {
-      "imdb": "tt1424327",
-      "type": "movie",
-      "year": 2009,
-      "title": "Eyes Wide Open",
-      "tags": [
-        "indie"
-      ],
-      "status": "review",
-      "reason": "O vínculo sexual entre o açougueiro e o aprendiz tensiona a vida comunitária e doméstica. Confirmar idades e recorrência da intimidade além das consequências da revelação.",
-      "editorial": [
-        "https://v3-cinemeta.strem.io/meta/movie/tt1424327.json"
-      ]
-    },
-    {
-      "imdb": "tt1714210",
-      "type": "movie",
-      "year": 2011,
-      "title": "Weekend",
-      "tags": [
-        "indie"
-      ],
-      "editorial": [
-        "https://www.bfi.org.uk/lists/10-great-british-gay-films"
-      ],
-      "status": "approved",
-      "reason": "O fim de semana parte de um encontro sexual adulto e volta à intimidade dos dois homens, por meio da convivência, do desejo e das conversas sobre relações."
-    },
-    {
-      "imdb": "tt22299436",
-      "type": "movie",
-      "year": 2024,
-      "title": "The Astronaut Lovers",
-      "tags": [
-        "indie",
-        "body"
-      ],
-      "editorial": [
-        "https://www.frameline.org/films/frameline48/the-astronaut-lovers",
-        "https://www.bbfc.co.uk/release/the-astronaut-lovers-q29sbgvjdglvbjpwwc0xmdi5ndcz"
-      ],
-      "status": "approved",
-      "reason": "A convivência entre homens adultos numa casa de férias usa o contato, a exposição do corpo e os jogos reiterados de desejo como parte da encenação."
-    },
-    {
-      "imdb": "tt31851883",
-      "type": "movie",
-      "year": 2025,
-      "title": "We'll Find Happiness",
-      "tags": [
-        "indie"
-      ],
-      "editorial": [
-        "https://www.frameline.org/films/frameline50/well-find-happiness"
-      ],
-      "status": "review",
-      "reason": "O amor de Saad e Reza é relevante, enquanto o risco de deportação organiza a ação. Confirmar a recorrência da intimidade adulta e sua função no conflito."
-    },
-    {
-      "imdb": "tt32056738",
-      "type": "movie",
-      "year": 2026,
-      "title": "Downtown",
-      "tags": [
-        "indie"
-      ],
-      "editorial": [
-        "https://www.frameline.org/films/frameline50/downtown"
-      ],
-      "status": "review",
-      "reason": "A vida sexual dos três amigos figura no retrato da noite gay de Amsterdã. Confirmar se o filme a desenvolve de modo recorrente além do arco histórico do HIV."
-    },
-    {
-      "imdb": "tt38773516",
-      "type": "movie",
-      "year": 2026,
-      "title": "The Passion According to G.H.B.",
-      "tags": [
-        "indie",
-        "body",
-        "brazil"
-      ],
-      "editorial": [
-        "https://www.frameline.org/films/frameline50/the-passion-according-to-g-h-b",
-        "https://iffr.com/en/blog-iffr-first-world-premieres-iffr-2026"
-      ],
-      "status": "approved",
-      "reason": "O apartamento e a sucessão dos encontros entre homens adultos organizam o experimento de realismo mágico sobre desejo, exposição do corpo e intimidade."
-    },
-    {
-      "imdb": "tt39401770",
-      "type": "movie",
-      "year": 2026,
-      "title": "Before I Do",
-      "tags": [
-        "indie"
-      ],
-      "editorial": [
-        "https://www.frameline.org/films/frameline50/before-i-do",
-        "https://www.imdb.com/title/tt39401770/releaseinfo/"
-      ],
-      "overrides": {
-        "premiereDate": "2026-06-26"
-      },
-      "status": "review",
-      "reason": "A despedida de solteiro e a reaproximação do noivo com o padrinho são documentadas. Falta esclarecer se a sexualidade adulta tem peso além da comédia de casamento."
-    },
-    {
-      "imdb": "tt4552118",
-      "type": "movie",
-      "year": 2016,
-      "title": "Looking: The Movie",
-      "tags": [],
-      "editorial": [
-        "https://www.hbo.com/looking"
-      ],
-      "status": "review",
-      "reason": "O encerramento retoma os vínculos de Patrick, mas a inclusão precisa de evidência do papel continuado da intimidade neste filme específico."
+      "frontalNuditySource": "https://afterellen.com/review-of-dantes-cove-season-2/"
     },
     {
       "imdb": "tt5275838",
       "type": "movie",
       "year": 2016,
       "title": "Mapplethorpe: Look at the Pictures",
+      "status": "approved",
+      "reason": "O documentário apresenta repetidamente fotografias com nudez genital masculina de adultos, sobretudo no conjunto sobre a obra erótica de Mapplethorpe. A recorrência se refere ao acervo fotográfico exibido.",
+      "editorial": [
+        "https://www.latimes.com/entertainment/arts/la-et-cm-mapplethorpe-film-20160404-story.html",
+        "https://outnow.ch/en/Movies/2016/Mapplethorpe-LookAtThePictures/Review/",
+        "https://www.lacma.org/sites/default/files/Mapplethorpe%20documentary%20-%20One%20pager.pdf#page=1"
+      ],
       "tags": [
         "doc"
       ],
-      "status": "approved",
-      "reason": "O documentário revisita o corpo masculino nu e a sexualidade gay na obra de Mapplethorpe em diferentes períodos e debates sobre a circulação das imagens.",
-      "editorial": [
-        "https://www.lacma.org/sites/default/files/Mapplethorpe%20documentary%20-%20One%20pager.pdf#page=1"
-      ]
-    },
-    {
-      "imdb": "tt6135348",
-      "type": "movie",
-      "year": 2017,
-      "title": "120 BPM (Beats per Minute)",
-      "tags": [
-        "indie"
-      ],
-      "editorial": [
-        "https://www.festival-cannes.com/en/f/120-battements-par-minute/"
-      ],
-      "status": "review",
-      "reason": "A intimidade de ativistas adultos e o corpo atravessado pelo HIV são relevantes. Verificar sua recorrência formal além da mobilização pública de Act Up."
-    },
-    {
-      "imdb": "tt35050890",
-      "type": "movie",
-      "year": 2025,
-      "title": "Ato Noturno",
-      "status": "approved",
-      "reason": "O caso entre um ator e um político adultos gira em torno de encontros em público, um desejo compartilhado que aumenta o risco dos protagonistas.",
-      "tags": [
-        "brazil",
-        "indie",
-        "thriller"
-      ],
-      "editorial": [
-        "https://www.frameline.org/films/frameline49/night-stage",
-        "https://www.bfi.org.uk/interviews/night-stage-filipe-matzembacher-marcio-reolon",
-        "https://festivaldorio.s3.us-east-1.amazonaws.com/2025/catalogo/catalogo-festivaldorio-2025.pdf#page=34"
-      ]
-    },
-    {
-      "imdb": "tt7925066",
-      "type": "movie",
-      "year": 2018,
-      "title": "Tinta Bruta",
-      "status": "approved",
-      "reason": "As transmissões de webcam nas quais Pedro pinta o próprio corpo se repetem ao longo do filme e organizam sua relação com a visibilidade, o trabalho e o desejo.",
-      "tags": [
-        "brazil",
-        "indie",
-        "body"
-      ],
-      "editorial": [
-        "https://www.berlinale.de/en/2018/programme/201812805.html",
-        "https://www.festivaldorio.com.br/br/edicoes-anteriores/2018/filmes/tinta-bruta"
-      ]
-    },
-    {
-      "imdb": "tt6474626",
-      "type": "movie",
-      "year": 2017,
-      "title": "Corpo Elétrico",
-      "status": "approved",
-      "reason": "O trabalho de Elias numa fábrica e seus encontros sexuais casuais compõem, em paralelo, um cotidiano adulto de intimidade e sociabilidade queer.",
-      "tags": [
-        "brazil",
-        "indie"
-      ],
-      "editorial": [
-        "https://iffr.com/en/iffr/2017/films/corpo-el%C3%A9trico",
-        "https://tede2.pucrs.br/tede2/handle/tede/10168",
-        "https://www.itaucultural.org.br/secoes/icplay/novos-filmes-itau-cultural-play-maio"
-      ]
+      "frontalNuditySource": "https://www.latimes.com/entertainment/arts/la-et-cm-mapplethorpe-film-20160404-story.html"
     },
     {
       "imdb": "tt4096762",
@@ -2274,237 +303,209 @@
       "year": 2014,
       "title": "Nova Dubai",
       "status": "approved",
-      "reason": "O filme experimental repete ações corporais e sexuais adultas em espaços urbanos. Os lugares e os corpos compõem a crítica à transformação da cidade.",
-      "tags": [
-        "brazil",
-        "indie",
-        "body"
-      ],
+      "reason": "A nudez frontal masculina se repete em encontros de adultos em diferentes espaços da cidade. A análise das cenas explicita o uso recorrente da exposição corporal na crítica à especulação imobiliária.",
       "editorial": [
+        "https://www.adorocinema.com/filmes/filme-233398/criticas-adorocinema/",
+        "https://cinefestivais.com.br/entrevista-com-gustavo-vinagre-sobre-nova-dubai/",
+        "https://www.davidpublisher.com/Public/uploads/Contribute/600e30b9986df.pdf#page=5",
         "https://iffr.com/en/iffr/2015/films/nova-dubai",
         "https://bdtd.ibict.br/vufind/Record/UFPE_c35d4c4a0bba5cebc807f107127bf759"
-      ]
-    },
-    {
-      "imdb": "tt9573740",
-      "type": "movie",
-      "year": 2018,
-      "title": "A Rosa Azul de Novalis",
-      "status": "approved",
-      "reason": "Marcelo encena e relata experiências do próprio corpo, desejo, memória e HIV. A exposição corporal e íntima integra o método do autorretrato.",
-      "tags": [
-        "brazil",
-        "doc",
-        "indie",
-        "body"
       ],
-      "editorial": [
-        "https://www.teddyaward.tv/en/archive/a-rosa-azul-de-novalis/",
-        "https://www.papodecinema.com.br/entrevistas/a-rosa-azul-de-novalis-ninguem-se-choca-com-a-violencia-mas-ainda-criticamos-a-imagem-do-sexo-explicam-gustavo-vinagre-e-rodrigo-carneiro",
-        "https://bdtd.ibict.br/vufind/Record/UFPE_c35d4c4a0bba5cebc807f107127bf759"
-      ]
-    },
-    {
-      "imdb": "tt7754496",
-      "type": "movie",
-      "year": 2018,
-      "title": "Bixa Travesty",
-      "status": "approved",
-      "reason": "Linn da Quebrada usa voz e corpo como parte de sua atuação artística e política. O filme estende a discussão sobre autonomia corporal às cenas da vida cotidiana. Amplia o recorte com uma perspectiva trans adulta.",
-      "tags": [
-        "brazil",
-        "doc",
-        "indie",
-        "body"
-      ],
-      "editorial": [
-        "https://www.figafilms.com/bixatravesty",
-        "https://www.idfa.nl/en/film/17db73a7-7ba8-435d-9aed-af48acd278c8/bixa-travesty/"
-      ]
-    },
-    {
-      "imdb": "tt32119268",
-      "type": "movie",
-      "year": 2024,
-      "title": "Baby",
-      "status": "approved",
-      "reason": "Wellington tem 18 anos ao sair da detenção. O aprendizado do trabalho sexual e o vínculo com Ronaldo estruturam sua sobrevivência e intimidade em São Paulo.",
-      "tags": [
-        "brazil",
-        "indie"
-      ],
-      "editorial": [
-        "https://2024.cineceara.com/exibicoes-especiais/baby.html",
-        "https://www.semainedelacritique.com/en/edition/2024/movie/baby",
-        "https://m-appeal.com/media/pages/catalogue/baby/3a600df1ca-1719998420/baby-press-kit_final_update_06.2024.pdf#page=16"
-      ]
-    },
-    {
-      "imdb": "tt8956088",
-      "type": "movie",
-      "year": 2019,
-      "title": "Mr. Leather",
-      "status": "approved",
-      "reason": "A disputa pelo título de Mr. Leather Brasil estrutura o retrato de uma comunidade gay adulta. O documentário examina suas práticas, códigos fetichistas e modos de se apresentar.",
-      "tags": [
-        "brazil",
-        "doc",
-        "indie"
-      ],
-      "editorial": [
-        "https://olharfilmes.com.br/filmes/mr-leather/",
-        "https://tlareleasing.com/films/mr-leather/"
-      ]
-    },
-    {
-      "imdb": "tt15728022",
-      "type": "movie",
-      "year": 2021,
-      "title": "Uma Paciência Selvagem Me Trouxe Até Aqui",
-      "status": "review",
-      "reason": "O encontro entre uma motociclista e um grupo de jovens lésbicas sustenta uma proposta de desejo e convívio entre gerações. As fichas consultadas ainda deixam em aberto a recorrência corporal na forma do filme.",
       "tags": [
         "brazil",
         "indie",
         "body"
       ],
-      "editorial": [
-        "https://www.portacurtas.org.br/filme/default.aspx?name=uma_paciencia_selvagem_me_trouxe_ate_aqui",
-        "https://www.frameline.org/films/frameline46/a-wild-patience-has-taken-me-here"
-      ]
+      "frontalNuditySource": "https://www.adorocinema.com/filmes/filme-233398/criticas-adorocinema/"
     },
     {
-      "imdb": "tt14867180",
+      "imdb": "tt20603692",
       "type": "movie",
-      "year": 2021,
-      "title": "Desaprender a Dormir",
-      "status": "review",
-      "reason": "O trabalho da protagonista com vídeo adulto aparece na proposta autoral. Falta confirmar quanto dessa relação com a intimidade permaneceu na obra exibida e como se distribui ao longo dela.",
+      "year": 2022,
+      "title": "Bodyshop",
       "tags": [
-        "brazil",
         "indie"
       ],
+      "status": "approved",
+      "reason": "O BBFC descreve nudez frontal masculina ao longo do filme. O IFFR documenta o uso do corpo e da sexualidade adulta na ficção experimental de Scud.",
       "editorial": [
-        "https://play.mixbrasil.org.br/filmes-inscritos-selecionados-29o-festival-mixbrasil/",
-        "https://www.berlinale-talents.de/bt/project/profile/302876",
-        "https://cenasdecinema.com/desaprender-a-dormir/"
-      ]
+        "https://www.bbfc.co.uk/release/bodyshop-q29sbgvjdglvbjpwwc0xmde1nzqz",
+        "https://iffr.com/en/iffr/2023/films/bodyshop"
+      ],
+      "frontalNuditySource": "https://www.bbfc.co.uk/release/bodyshop-q29sbgvjdglvbjpwwc0xmde1nzqz"
     },
     {
-      "imdb": "tt15393438",
+      "imdb": "tt12009240",
       "type": "movie",
-      "year": 2021,
-      "title": "Deus Tem AIDS",
-      "status": "review",
-      "reason": "As práticas artísticas e os depoimentos de pessoas vivendo com HIV documentam corpo e estigma. A recorrência de intimidade ou de autonomia corporal no tratamento do filme precisa de confirmação.",
+      "year": 2020,
+      "title": "Bare",
       "tags": [
-        "brazil",
         "doc",
-        "indie"
+        "indie",
+        "body"
       ],
+      "status": "approved",
+      "reason": "O BBFC registra nudez frontal masculina do início ao fim. O documentário acompanha onze dançarinos adultos durante a criação e os ensaios de uma coreografia em nudez.",
       "editorial": [
-        "https://play.mixbrasil.org.br/filmes-inscritos-selecionados-29o-festival-mixbrasil/",
-        "https://www.papodecinema.com.br/filmes/deus-tem-aids/"
-      ]
+        "https://www.bbfc.co.uk/release/bare-q29sbgvjdglvbjpwwc01mzaymzq",
+        "https://www.docnyc.net/film/bare/"
+      ],
+      "frontalNuditySource": "https://www.bbfc.co.uk/release/bare-q29sbgvjdglvbjpwwc01mzaymzq"
     },
     {
-      "imdb": "tt6236504",
-      "type": "movie",
-      "year": 2016,
-      "title": "O Porteiro do Dia",
-      "status": "review",
-      "reason": "A atração entre um morador e o porteiro aparece na apresentação. É preciso verificar se a intimidade organiza o curta ou se a obra se concentra no jogo de olhares e na diferença de classe.",
-      "tags": [
-        "brazil",
-        "indie"
-      ],
-      "editorial": [
-        "https://tvbrasil.ebc.com.br/curta-em-cena/2018/05/carne-e-fraca"
-      ]
-    },
-    {
-      "imdb": "tt6065230",
+      "imdb": "tt5969074",
       "type": "series",
       "year": 2016,
-      "title": "O Ninho",
-      "status": "review",
-      "reason": "A procura pelo irmão leva o protagonista a uma família escolhida. As fichas consultadas deixam em aberto o peso da sexualidade adulta, dos encontros íntimos e do corpo nos diferentes episódios.",
+      "title": "Naked Attraction",
       "tags": [
-        "brazil"
+        "reality",
+        "body"
       ],
+      "status": "approved",
+      "reason": "O formato britânico revela frontalmente os corpos de participantes adultos em etapas ao longo dos episódios. A documentação da Ofcom confirma a nudez frontal no formato, que inclui participantes queer.",
       "editorial": [
-        "https://pombocorreio.art.br/?p=6773",
-        "https://www.imdb.com/title/tt6065230/"
-      ]
+        "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/tv-radio-and-on-demand-research/tv-research/attitudes-to-violent-and-sexual-content/audience-attitudes-to-violent-and-sexual-content-on-television?v=330346#page=77",
+        "https://www.channel4.com/press/news/anna-richardson-interview-naked-attraction"
+      ],
+      "frontalNuditySource": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/tv-radio-and-on-demand-research/tv-research/attitudes-to-violent-and-sexual-content/audience-attitudes-to-violent-and-sexual-content-on-television?v=330346#page=77"
     },
     {
-      "imdb": "tt5069098",
+      "imdb": "tt15258032",
       "type": "movie",
-      "year": 2015,
-      "title": "A Seita",
-      "status": "review",
-      "reason": "A ficção experimental retrata jovens que se reúnem clandestinamente em uma Recife futurista. A convivência queer está documentada e a função recorrente da intimidade ainda requer confirmação.",
+      "year": 2022,
+      "title": "Lonesome",
       "tags": [
-        "brazil",
         "indie"
       ],
+      "status": "approved",
+      "reason": "O BBFC registra nudez genital frequente em diferentes cenas. A programação do Frameline confirma que os encontros recorrentes envolvem homens adultos e organizam o drama.",
       "editorial": [
-        "https://embaubaplay.com/catalogo/a-seita/",
-        "https://www.feciba.com.br/2016/mostras/a-seita/"
-      ]
+        "https://www.bbfc.co.uk/release/lonesome-q29sbgvjdglvbjpwwc0xmdewmjiz",
+        "https://www.frameline.org/films/frameline46/lonesome"
+      ],
+      "frontalNuditySource": "https://www.bbfc.co.uk/release/lonesome-q29sbgvjdglvbjpwwc0xmdewmjiz"
     },
     {
-      "imdb": "tt2815564",
+      "imdb": "tt1701995",
       "type": "movie",
-      "year": 2011,
-      "title": "Na Sua Companhia",
-      "status": "review",
-      "reason": "O desejo entre homens aparece na ficha e na pesquisa sobre o diretor. Vale confirmar o peso da intimidade na linguagem do curta a partir de uma descrição mais precisa ou de visionamento.",
+      "year": 2010,
+      "title": "Homme au bain",
       "tags": [
-        "brazil",
         "indie"
       ],
+      "status": "approved",
+      "reason": "A cobertura da estreia em Locarno descreve nudez frontal masculina abundante. Em cenas distintas, a exposição acompanha a vida afetiva e sexual dos protagonistas adultos.",
       "editorial": [
-        "https://www.imdb.com/title/tt2815564/",
-        "https://dialnet.unirioja.es/descarga/articulo/8089253.pdf#page=13"
-      ]
+        "https://www.screendaily.com/man-at-bath-homme-au-bain/5016874.article",
+        "https://www.unifrance.org/film/31790/homme-au-bain"
+      ],
+      "frontalNuditySource": "https://www.screendaily.com/man-at-bath-homme-au-bain/5016874.article"
     },
     {
-      "imdb": "tt16024372",
+      "imdb": "tt1198059",
       "type": "movie",
-      "year": 2021,
-      "title": "Vênus de Nyke",
-      "status": "review",
-      "reason": "As consultas do personagem e as colagens sobre o fetiche oferecem uma hipótese de revisão sobre corpo e sexualidade. Confirmar a função recorrente do motivo corporal no filme.",
+      "year": 2008,
+      "title": "City Without Baseball",
       "tags": [
-        "brazil",
         "indie",
         "body"
       ],
+      "status": "approved",
+      "reason": "A crítica registra nudez frontal masculina abundante entre jogadores adultos. O diretor confirma a nudez coletiva dos jogadores, usada também em situações cotidianas do time.",
       "editorial": [
-        "https://mixbrasil.org.br/29/venus-in-nykes/",
-        "https://embaubaplay.com/catalogo/venus-de-nyke/",
-        "https://bdtd.ibict.br/vufind/Record/UFPE_c35d4c4a0bba5cebc807f107127bf759",
-        "https://www.indiekino.de/film/en/venus_in_nykes"
-      ]
+        "https://lovehkfilm.com/reviews_2/city_without_baseball.html",
+        "https://www.jamesweggreview.org/Articles.aspx?ID=2109",
+        "https://www.sfu.ca/~hhl/resources/Queer_Aesthetics.pdf#page=11"
+      ],
+      "frontalNuditySource": "https://lovehkfilm.com/reviews_2/city_without_baseball.html"
     },
     {
-      "imdb": "tt2574100",
+      "imdb": "tt14361426",
       "type": "movie",
-      "year": 2012,
-      "title": "Filme para Poeta Cego",
-      "status": "review",
-      "reason": "O retrato de Glauco Mattoso inclui práticas corporais e sadomasoquismo. Confirmar como essas práticas se desenvolvem ao longo do curta e que papel desempenham em seu dispositivo documental.",
+      "year": 2021,
+      "title": "Todo a la vez",
       "tags": [
-        "brazil",
         "doc",
         "indie",
         "body"
       ],
+      "status": "approved",
+      "reason": "O BBFC registra nudez frontal masculina ao longo do documentário. Ela aparece nos ensaios e imagens dos fotógrafos adultos por trás da revista Kink.",
       "editorial": [
-        "https://iffr.com/en/iffr/2013/films/film-for-blind-poet",
-        "https://portacurtas.org.br/filme/?name=filme_para_poeta_cego"
-      ]
+        "https://www.bbfc.co.uk/release/everything-at-once-q29sbgvjdglvbjpwwc0xmda2mtkw",
+        "https://theopenreel.com/film/everything-at-once/"
+      ],
+      "frontalNuditySource": "https://www.bbfc.co.uk/release/everything-at-once-q29sbgvjdglvbjpwwc0xmda2mtkw"
+    },
+    {
+      "imdb": "tt7397146",
+      "type": "movie",
+      "year": 2017,
+      "title": "Thirty Years of Adonis",
+      "tags": [
+        "indie"
+      ],
+      "status": "approved",
+      "reason": "As fichas de circulação e a crítica especializada descrevem nudez masculina integral frequente em um drama sobre um aspirante a ator adulto que passa a trabalhar como acompanhante.",
+      "editorial": [
+        "https://www.melonfarmers.co.uk/hitshard18.htm",
+        "https://www.scudfilms.com/2023/10/26/adonis/",
+        "https://archive.boyz.co.uk/2019/12/adonis-a-naked-odyssey-review-by-jack-cline/",
+        "https://iffr.com/en/iffr/2024/films/thirty-years-of-adonis"
+      ],
+      "frontalNuditySource": "https://www.melonfarmers.co.uk/hitshard18.htm"
+    },
+    {
+      "imdb": "tt36204337",
+      "type": "movie",
+      "year": 2025,
+      "title": "Apenas Coisas Boas",
+      "tags": [
+        "indie",
+        "brazil"
+      ],
+      "status": "review",
+      "reason": "A crítica descreve nudez frontal masculina e a entrevista com o diretor documenta cenas explícitas recorrentes entre adultos. Falta confirmar com que frequência a nudez frontal fica visível nas duas partes do filme.",
+      "editorial": [
+        "https://tasteisnoobject.blogspot.com/search/label/Short%20Takes",
+        "https://www.diariodecuiaba.com.br/ilustrado/daniel-nolasco-usa-o-sexo-para-buscar-o-afeto-gay-no-interior-de-goias-em-filme/741230",
+        "https://roxie.com/film/frameline49-only-good-things/"
+      ],
+      "frontalNuditySource": "https://tasteisnoobject.blogspot.com/search/label/Short%20Takes"
+    },
+    {
+      "imdb": "tt0928413",
+      "type": "movie",
+      "year": 2007,
+      "title": "Naked Boys Singing!",
+      "status": "approved",
+      "tags": [
+        "doc",
+        "indie",
+        "body"
+      ],
+      "reason": "No registro do espetáculo, a nudez frontal dos artistas adultos está presente em vários números. A resenha do DVD confirma a frequência e a ficha de distribuição identifica o formato de apresentação ao vivo.",
+      "editorial": [
+        "https://www.dvdtalk.com/reviews/30954/naked-boys-singing/",
+        "https://tubitv.com/movies/500187/naked-boys-singing"
+      ],
+      "frontalNuditySource": "https://www.dvdtalk.com/reviews/30954/naked-boys-singing/"
+    },
+    {
+      "imdb": "tt5643398",
+      "type": "movie",
+      "year": 2016,
+      "title": "La noche",
+      "status": "approved",
+      "tags": [
+        "indie"
+      ],
+      "reason": "A crítica brasileira identifica nudez genital masculina em várias cenas explícitas. A sessão da La Casa Encendida confirma que a ficção segue sucessivos encontros de homens adultos ao longo da madrugada.",
+      "editorial": [
+        "https://www.adorocinema.com/filmes/filme-260451/criticas-adorocinema/",
+        "https://www.lacasaencendida.es/cine/noche-edgardo-castro"
+      ],
+      "frontalNuditySource": "https://www.adorocinema.com/filmes/filme-260451/criticas-adorocinema/"
     }
   ]
 }

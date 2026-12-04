@@ -17,7 +17,7 @@ const manifest = {
   id: 'org.queerafterdark.catalogs',
   version,
   name: 'Queer After Dark',
-  description: 'Cinema e televisão queer sobre intimidade e liberdade corporal. As coleções separam obras aprovadas e em revisão.',
+  description: 'Cinema e televisão queer para adultos com foco em nudez frontal masculina recorrente.',
   resources: ['catalog'],
   types,
   idPrefixes: ['tt'],
