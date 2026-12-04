@@ -26,16 +26,17 @@
       "year": 2018,
       "title": "Sauvage / Wild",
       "editorial": [
+        "https://www.azmen.com/view/movie/s/sauvagewild.html",
         "https://www.bbfc.co.uk/release/sauvage-q29sbgvjdglvbjpwwc00mdi2mju",
-        "https://www.semainedelacritique.com/en/edition/2018/movie/sauvage",
-        "https://ocmoviereviews.com/interviews/interview-with-camillevidal-naquet-felix-maritaud/"
+        "https://ocmoviereviews.com/interviews/interview-with-camillevidal-naquet-felix-maritaud/",
+        "https://www.semainedelacritique.com/en/edition/2018/movie/sauvage"
       ],
-      "status": "review",
-      "reason": "O BBFC documenta exposição genital masculina e descreve outros encontros explícitos do protagonista adulto. Falta confirmar em quantos momentos o frontal fica visível.",
+      "status": "approved",
+      "reason": "O AZMen identifica exposição genital masculina em quatro clipes distintos, com grupos de personagens diferentes. O BBFC e a entrevista com o protagonista corroboram o frontal no drama sobre um trabalhador sexual adulto.",
       "tags": [
         "indie"
       ],
-      "frontalNuditySource": "https://www.bbfc.co.uk/release/sauvage-q29sbgvjdglvbjpwwc00mdi2mju"
+      "frontalNuditySource": "https://www.azmen.com/view/movie/s/sauvagewild.html"
     },
     {
       "imdb": "tt24146896",
@@ -267,7 +268,8 @@
       "editorial": [
         "https://afterellen.com/review-of-dantes-cove-season-2/",
         "https://afterellen.com/interview-with-dantes-cove-actress-erin-cummings/",
-        "https://watch.here.tv/titles/dantes-cove/"
+        "https://watch.here.tv/titles/dantes-cove/",
+        "https://www.azmen.com/view/movie/d/dantescove.html"
       ],
       "overrides": {
         "descriptionPtBr": "Kevin e Toby se mudam para uma cidade litorânea em busca de um recomeço. A volta de um feiticeiro que deseja Kevin coloca o casal no centro de uma disputa sobrenatural."
@@ -506,6 +508,540 @@
         "https://www.lacasaencendida.es/cine/noche-edgardo-castro"
       ],
       "frontalNuditySource": "https://www.adorocinema.com/filmes/filme-260451/criticas-adorocinema/"
+    },
+    {
+      "imdb": "tt2617828",
+      "type": "movie",
+      "year": 2013,
+      "title": "Free Fall",
+      "tags": [
+        "indie"
+      ],
+      "status": "approved",
+      "reason": "A ficha do AZMen identifica nudez genital masculina em quatro clipes distintos, incluindo os protagonistas e outros personagens adultos em situações separadas.",
+      "editorial": [
+        "https://www.azmen.com/view/movie/f/freefall.html",
+        "https://v3-cinemeta.strem.io/meta/movie/tt2617828.json"
+      ],
+      "frontalNuditySource": "https://www.azmen.com/view/movie/f/freefall.html"
+    },
+    {
+      "imdb": "tt0795376",
+      "type": "movie",
+      "year": 2006,
+      "title": "Eating Out 2: Sloppy Seconds",
+      "tags": [
+        "indie",
+        "body"
+      ],
+      "status": "approved",
+      "reason": "O AZMen identifica exposição genital masculina em dois clipes distintos. A edição em DVD e o guia de conteúdo registram nudez frontal masculina na comédia adulta.",
+      "editorial": [
+        "https://www.azmen.com/view/movie/e/eatingout2sloppyseconds-54740.html",
+        "https://www.imdb.com/title/tt0795376/parentalguide/",
+        "https://archive.wislgbthistory.com/media/print/quest/issues-v11-v15/quest-v14-08.pdf#page=22",
+        "https://v3-cinemeta.strem.io/meta/movie/tt0795376.json"
+      ],
+      "frontalNuditySource": "https://www.azmen.com/view/movie/e/eatingout2sloppyseconds-54740.html"
+    },
+    {
+      "imdb": "tt2199543",
+      "type": "movie",
+      "year": 2014,
+      "title": "Futuro Beach",
+      "tags": [
+        "indie",
+        "brazil"
+      ],
+      "status": "approved",
+      "reason": "Estudos brasileiros e relatos de exibição identificam nudez frontal dos dois protagonistas adultos em cenas diferentes. O filme é uma coprodução Brasil–Alemanha.",
+      "editorial": [
+        "https://www.rua.ufscar.br/o-desejo-e-a-erotizacao-dos-corpos-em-praia-do-futuro-de-karim-ainouz/",
+        "https://odia.ig.com.br/diversao/2014-05-07/wagner-moura-aparece-em-nu-frontal-no-longa-praia-do-futuro.html",
+        "https://www.imdb.com/title/tt2199543/parentalguide/",
+        "https://ijcmr.online/2/article/view/153/162",
+        "https://strandreleasing.com/wp-content/uploads/2014/12/PRAIA_DO_FUTURO_press_book.pdf#page=12"
+      ],
+      "frontalNuditySource": "https://www.rua.ufscar.br/o-desejo-e-a-erotizacao-dos-corpos-em-praia-do-futuro-de-karim-ainouz/"
+    },
+    {
+      "imdb": "tt7925066",
+      "type": "movie",
+      "year": 2018,
+      "title": "Tinta Bruta",
+      "status": "approved",
+      "reason": "A crítica identifica nudez frontal masculina nas performances para a webcam. A ficha do Frameline descreve a rotina de Pedro e a entrada de outro performer adulto, em uma dinâmica que se repete.",
+      "tags": [
+        "brazil",
+        "indie",
+        "body"
+      ],
+      "editorial": [
+        "https://www.maturetimes.co.uk/joyce-glasser-reviews-hard-paint/",
+        "https://www.frameline.org/films/frameline42/hard-paint",
+        "https://www.berlinale.de/en/2018/programme/201812805.html",
+        "https://www.festivaldorio.com.br/br/edicoes-anteriores/2018/filmes/tinta-bruta"
+      ],
+      "frontalNuditySource": "https://www.maturetimes.co.uk/joyce-glasser-reviews-hard-paint/"
+    },
+    {
+      "imdb": "tt14867180",
+      "type": "movie",
+      "year": 2021,
+      "title": "Desaprender a Dormir",
+      "status": "review",
+      "reason": "A crítica brasileira identifica exposição genital masculina entre adultos em um filme que alterna situações íntimas, sonhos e material de arquivo. Falta confirmar quais ocorrências pertencem a sequências distintas.",
+      "tags": [
+        "brazil",
+        "indie"
+      ],
+      "editorial": [
+        "https://vertentesdocinema.com/desaprender-a-dormir/",
+        "https://revistaogrito.com/gustavo-vinagre-e-a-renovada-leitura-do-portador-de-hiv-no-cinema/",
+        "https://play.mixbrasil.org.br/filmes-inscritos-selecionados-29o-festival-mixbrasil/",
+        "https://www.berlinale-talents.de/bt/project/profile/302876",
+        "https://cenasdecinema.com/desaprender-a-dormir/"
+      ],
+      "frontalNuditySource": "https://vertentesdocinema.com/desaprender-a-dormir/"
+    },
+    {
+      "imdb": "tt30317033",
+      "type": "movie",
+      "year": 2024,
+      "title": "Sebastian",
+      "tags": [
+        "indie"
+      ],
+      "editorial": [
+        "https://www.bbfc.co.uk/release/sebastian-q29sbgvjdglvbjpwwc0xmdi4mdyy",
+        "https://www.mikkomakela.com/sebastian-1",
+        "https://www.frameline.org/films/frameline48/sebastian",
+        "https://www.bfi.org.uk/interviews/sex-work-city-mikko-makela-his-intimate-meta-narrative-sebastian"
+      ],
+      "status": "review",
+      "reason": "O BBFC confirma nudez genital masculina e descreve cenas íntimas prolongadas em momentos diferentes. Falta determinar em quais cenas se vê o frontal na versão de 2024.",
+      "frontalNuditySource": "https://www.bbfc.co.uk/release/sebastian-q29sbgvjdglvbjpwwc0xmdi4mdyy"
+    },
+    {
+      "imdb": "tt5096628",
+      "type": "movie",
+      "year": 2016,
+      "title": "Paris 05:59: Théo & Hugo",
+      "tags": [
+        "indie"
+      ],
+      "status": "review",
+      "reason": "O festival de Toronto documenta uma abertura de cerca de 18 minutos em um clube adulto, com frontal masculino sustentado. Falta confirmar o alcance da nudez fora dessa abertura.",
+      "editorial": [
+        "https://insideout.ca/wp-content/uploads/2026/02/2016_compressed.pdf#page=28",
+        "https://www.filmdoo.com/blog/2016/07/21/interview-geoffrey-couet-and-francois-nambot-talk-theo-and-hugo/",
+        "https://www.queerhorrormovies.com/inside-out-toronto-lgbt-film-festival-paris-0559-theo-hugo/",
+        "https://www.frameline.org/films/frameline40/paris-05-59-theo-hugo",
+        "https://peccadillo.film/pages/films/theo-and-hugo"
+      ],
+      "frontalNuditySource": "https://insideout.ca/wp-content/uploads/2026/02/2016_compressed.pdf#page=28"
+    },
+    {
+      "imdb": "tt0958611",
+      "type": "series",
+      "year": 2007,
+      "title": "The Lair",
+      "tags": [
+        "here",
+        "thriller"
+      ],
+      "editorial": [
+        "https://comic-watch.com/television-shows/psychotronic-pride-the-lair/amp",
+        "https://watch.here.tv/titles/the-lair/"
+      ],
+      "status": "review",
+      "reason": "A crítica da série original de 2007 identifica frontal masculino em um elenco adulto. Falta localizar os episódios e conferir se a frequência muda entre cortes, com a identidade do original confirmada pela Here TV.",
+      "frontalNuditySource": "https://comic-watch.com/television-shows/psychotronic-pride-the-lair/amp"
+    },
+    {
+      "imdb": "tt35050890",
+      "type": "movie",
+      "year": 2025,
+      "title": "Ato Noturno",
+      "status": "review",
+      "reason": "A ficha especializada marca frontal masculino e a Berlinale documenta encontros recorrentes do casal adulto. Falta verificar se o frontal aparece em mais de uma cena no corte de festival.",
+      "tags": [
+        "brazil",
+        "indie",
+        "thriller"
+      ],
+      "editorial": [
+        "https://www.whatsafterthemovie.com/movies/nightstage-2025",
+        "https://www.berlinale.de/en/press/press-material/presskit-download-action.html?file=Panorama%2FAlle_Filme%2F202501572_en_1_Night_Stage.pdf#page=5",
+        "https://www.anomalyfilmfest.com/content-warnings-2025",
+        "https://www.frameline.org/films/frameline49/night-stage",
+        "https://www.bfi.org.uk/interviews/night-stage-filipe-matzembacher-marcio-reolon",
+        "https://festivaldorio.s3.us-east-1.amazonaws.com/2025/catalogo/catalogo-festivaldorio-2025.pdf#page=34"
+      ],
+      "frontalNuditySource": "https://www.whatsafterthemovie.com/movies/nightstage-2025"
+    },
+    {
+      "imdb": "tt7945236",
+      "type": "movie",
+      "year": 2019,
+      "title": "El príncipe",
+      "status": "approved",
+      "tags": [
+        "indie"
+      ],
+      "reason": "O AZMen marca exposição genital masculina em seis clipes distintos. O BBFC confirma nudez genital em múltiplos momentos do drama prisional entre adultos.",
+      "editorial": [
+        "https://www.azmen.com/view/movie/t/theprince.html",
+        "https://www.bbfc.co.uk/release/the-prince-q29sbgvjdglvbjpwwc00otk4mda",
+        "https://festival.imageout.org/2019/movies/program-17-the-prince/"
+      ],
+      "frontalNuditySource": "https://www.azmen.com/view/movie/t/theprince.html"
+    },
+    {
+      "imdb": "tt1177966",
+      "type": "movie",
+      "year": 1980,
+      "title": "Équation à un inconnu",
+      "status": "approved",
+      "tags": [
+        "indie"
+      ],
+      "reason": "A ficha do AZMen tem quatro clipes distintos com exposição genital masculina. A programação queer identifica o longa adulto restaurado de Francis Savel, sob o nome Dietrich de Velsa.",
+      "editorial": [
+        "https://www.azmen.com/view/movie/e/equationtoanunknown.html",
+        "https://gdac.org/en/queer-o-rama/fiction/equation-a-un-inconnu"
+      ],
+      "frontalNuditySource": "https://www.azmen.com/view/movie/e/equationtoanunknown.html"
+    },
+    {
+      "imdb": "tt2433190",
+      "type": "movie",
+      "year": 2012,
+      "title": "Tensión sexual: Volátil",
+      "status": "approved",
+      "tags": [
+        "indie"
+      ],
+      "reason": "A ficha do AZMen registra exposição genital masculina em dois clipes com intérpretes e segmentos distintos. A crítica da antologia identifica frontal em encontros entre homens adultos.",
+      "editorial": [
+        "https://www.azmen.com/view/movie/s/sexualtensionvolatile.html",
+        "https://queerfilmreviews.com/reviews/sexual-tension-volatile/",
+        "https://www.gaycelluloid.com/search/2013010.htm"
+      ],
+      "frontalNuditySource": "https://www.azmen.com/view/movie/s/sexualtensionvolatile.html"
+    },
+    {
+      "imdb": "tt2368518",
+      "type": "series",
+      "year": 2012,
+      "title": "Hunting Season",
+      "status": "approved",
+      "tags": [],
+      "reason": "A amostra do AZMen identifica exposição genital em pelo menos cinco clipes, incluindo dois episódios identificáveis da segunda temporada. O site da série diferencia o corte sem censura.",
+      "editorial": [
+        "https://www.azmen.com/view/movie/h/huntingseason.html",
+        "https://huntingseason.tv/",
+        "https://www.pride.com/queer/2014/12/12/ultimate-queer-web-series-viewing-guide"
+      ],
+      "frontalNuditySource": "https://www.azmen.com/view/movie/h/huntingseason.html"
+    },
+    {
+      "imdb": "tt20771626",
+      "type": "movie",
+      "year": 2022,
+      "title": "Los agitadores",
+      "status": "approved",
+      "tags": [
+        "indie",
+        "body"
+      ],
+      "reason": "A nudez frontal masculina aparece em meio às provocações de um grupo de amigos adultos. As programações de festival e a cobertura da estreia situam a exposição recorrente dentro da convivência do grupo.",
+      "editorial": [
+        "https://www.filmaffinity.com/es/reviews/1/326245.html",
+        "https://www.tlvfest.com/en/fest_movie/horseplay/",
+        "https://queerscreen.org.au/wp-content/uploads/2023/01/MGFF23-Film-Guide.pdf#page=23",
+        "https://en.wikipedia.org/wiki/Horseplay_(2022_film)#Reception"
+      ],
+      "frontalNuditySource": "https://www.filmaffinity.com/es/reviews/1/326245.html"
+    },
+    {
+      "imdb": "tt5643380",
+      "type": "movie",
+      "year": 2016,
+      "title": "Taekwondo",
+      "status": "approved",
+      "tags": [
+        "indie",
+        "body"
+      ],
+      "reason": "A crítica registra nudez frontal masculina abundante em diferentes situações de convivência dos homens adultos. O festival e a distribuidora confirmam a ambientação e a identidade da produção.",
+      "editorial": [
+        "https://www.cinemaparadiso.co.uk/rentals/taekwondo-205908.html",
+        "https://www.outplayfilms.com/video/taekwondo/",
+        "https://mqff.com.au/wp-content/uploads/2018/02/mqff_program_2017.pdf#page=15"
+      ],
+      "frontalNuditySource": "https://www.cinemaparadiso.co.uk/rentals/taekwondo-205908.html"
+    },
+    {
+      "imdb": "tt2871256",
+      "type": "movie",
+      "year": 2014,
+      "title": "Yo soy la felicidad de este mundo",
+      "status": "approved",
+      "tags": [
+        "indie"
+      ],
+      "reason": "O AZMen identifica exposição genital masculina em cinco clipes com diferentes combinações de intérpretes. O guia de cenas distingue os momentos com frontal dos encontros em que ele fica fora do quadro.",
+      "editorial": [
+        "https://www.azmen.com/view/movie/i/iamhappinessonearth-54765.html",
+        "https://simkl.com/movies/297864/i-am-happiness-on-earth"
+      ],
+      "frontalNuditySource": "https://www.azmen.com/view/movie/i/iamhappinessonearth-54765.html"
+    },
+    {
+      "imdb": "tt11947418",
+      "type": "series",
+      "year": 2022,
+      "title": "Minx",
+      "status": "approved",
+      "tags": [
+        "body"
+      ],
+      "reason": "A criadora confirma o frontal masculino no piloto. A análise por episódio documenta sua repetição nos ensaios fotográficos e em outros contextos adultos em ambas as temporadas.",
+      "editorial": [
+        "https://www.cabletv.com/entertainment/spiciest-minx-episodes",
+        "https://www.latimes.com/entertainment-arts/tv/story/2022-03-31/minx-hbo-welcome-to-flatch-fox-paul-feig-producing"
+      ],
+      "frontalNuditySource": "https://www.cabletv.com/entertainment/spiciest-minx-episodes"
+    },
+    {
+      "imdb": "tt33262257",
+      "type": "series",
+      "year": 2024,
+      "title": "Dating Naked UK",
+      "status": "approved",
+      "tags": [
+        "reality",
+        "body"
+      ],
+      "reason": "A ficha de exibição descreve nudez frontal masculina contínua no formato britânico para adultos. Ela está presente na dinâmica de convivência entre participantes.",
+      "editorial": [
+        "https://www.sky.com/watch/dating-naked-uk",
+        "https://paramountglobalcontent.com/title/dating-naked-uk",
+        "https://www.attitude.co.uk/culture/dating-naked-uk-rylan-470325/"
+      ],
+      "frontalNuditySource": "https://www.sky.com/watch/dating-naked-uk"
+    },
+    {
+      "imdb": "tt32029003",
+      "type": "series",
+      "year": 2024,
+      "title": "Naked Attraction España",
+      "status": "approved",
+      "tags": [
+        "reality",
+        "body"
+      ],
+      "reason": "A emissora confirma que o formato espanhol apresenta participantes adultos inteiramente nus a cada rodada. A cobertura identifica a exposição genital nas revelações que orientam as escolhas.",
+      "editorial": [
+        "https://www.mundodeportivo.com/elotromundo/television/20240521/1002250887/disponible-naked-attraction-programa-citas-elige-pareja-ver-genitales-dct.html?facet=amp",
+        "https://www.dkiss.es/prensa/desnudos-en-la-primera-cita-ante-toda-espana-dkiss-estrena-naked-attraction/",
+        "https://www.hbomax.com/ad/es/show/a6c022c5-2589-4068-9bf4-3f424e2d5e21"
+      ],
+      "frontalNuditySource": "https://www.mundodeportivo.com/elotromundo/television/20240521/1002250887/disponible-naked-attraction-programa-citas-elige-pareja-ver-genitales-dct.html?facet=amp"
+    },
+    {
+      "imdb": "tt3229630",
+      "type": "movie",
+      "year": 2013,
+      "title": "Dick: The Documentary",
+      "status": "approved",
+      "tags": [
+        "doc",
+        "indie",
+        "body"
+      ],
+      "reason": "A distribuidora e a cobertura do festival descrevem a exposição genital recorrente de homens adultos anônimos entrevistados para o documentário.",
+      "editorial": [
+        "https://soundviewmediapartners.com/dick-the-documentary/",
+        "https://whatnottodoc.com/2014/09/11/on-vod-dick-the-documentary/",
+        "https://www.wired.it/play/cultura/2014/10/07/dick-the-documentary-parola-pene/"
+      ],
+      "frontalNuditySource": "https://soundviewmediapartners.com/dick-the-documentary/"
+    },
+    {
+      "imdb": "tt2649370",
+      "type": "movie",
+      "year": 2013,
+      "title": "Exposed",
+      "status": "approved",
+      "tags": [
+        "doc",
+        "indie",
+        "body"
+      ],
+      "reason": "O material da distribuidora confirma frontal integral. A crítica identifica diferentes performances de homens adultos que o documentário mostra enquanto investiga o burlesco experimental.",
+      "editorial": [
+        "https://zeitgeistfilms.com/media/films/250/Exposed_sellsheet_final.pdf#page=1",
+        "https://www.timeout.com/movies/exposed-beyond-burlesque",
+        "https://twi-ny.com/2014/03/13/exposed/"
+      ],
+      "frontalNuditySource": "https://zeitgeistfilms.com/media/films/250/Exposed_sellsheet_final.pdf#page=1"
+    },
+    {
+      "imdb": "tt3672616",
+      "type": "movie",
+      "year": 2015,
+      "title": "Fulboy",
+      "status": "approved",
+      "tags": [
+        "doc",
+        "indie",
+        "body"
+      ],
+      "reason": "O estudo sobre o filme analisa a exposição corporal recorrente de jogadores adultos, inclusive o frontal. O registro do BFI delimita o ambiente de vestiários e convivência do clube.",
+      "editorial": [
+        "https://www.academia.edu/78526021/Full_Frontal_F%C3%BAtbol_Macho_Bodies_and_Homoaffectivity_in_Mart%C3%ADn_Farinas_Fulboy",
+        "https://player.bfi.org.uk/rentals/film/watch-fulboy-2015-online",
+        "https://www.imdb.com/title/tt3672616/parentalguide/",
+        "https://whatson.bfi.org.uk/flare/Online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=fulboy"
+      ],
+      "frontalNuditySource": "https://www.academia.edu/78526021/Full_Frontal_F%C3%BAtbol_Macho_Bodies_and_Homoaffectivity_in_Mart%C3%ADn_Farinas_Fulboy"
+    },
+    {
+      "imdb": "tt1442449",
+      "type": "series",
+      "year": 2010,
+      "title": "Spartacus",
+      "status": "approved",
+      "tags": [],
+      "reason": "A cobertura identifica frontal masculino frequente e entrevistas de produção confirmam a exposição no elenco adulto, em parte com próteses. O recorte inclui a relação entre Agron e Nasir.",
+      "editorial": [
+        "https://www.commonsensemedia.org/tv-reviews/spartacus-blood-and-sand",
+        "https://www.tvline.com/interviews/spartacus-finale-spoilers-liam-mcintyre-402829/",
+        "https://www.dvdtalk.com/reviews/65304/spartacus-the-complete-series/"
+      ],
+      "frontalNuditySource": "https://www.commonsensemedia.org/tv-reviews/spartacus-blood-and-sand"
+    },
+    {
+      "imdb": "tt17279488",
+      "type": "movie",
+      "year": 2022,
+      "title": "Seguindo Todos os Protocolos",
+      "status": "approved",
+      "tags": [
+        "indie",
+        "brazil",
+        "body"
+      ],
+      "reason": "A análise da Socine descreve a exposição do corpo e dos genitais em diferentes registros de encontros adultos. A entrevista com Fábio Leal e a programação do Frameline contextualizam as cenas explícitas.",
+      "editorial": [
+        "https://www.socine.org/wp-content/uploads/anais/AnaisDeTextosCompletos2022%28XXV%29.pdf#page=284",
+        "https://www.frameline.org/films/frameline46/follow-the-protocol",
+        "https://jc.uol.com.br/cultura/cinema/2022/06/15034539-nao-vejo-pessoas-como-eu-no-cinema-em-relacoes-sexuais-diz-o-ator-e-diretor-fabio-leal-que-estreia-o-filme-seguindo-todos-os-protocolos.html"
+      ],
+      "frontalNuditySource": "https://www.socine.org/wp-content/uploads/anais/AnaisDeTextosCompletos2022%28XXV%29.pdf#page=284"
+    },
+    {
+      "imdb": "tt1386963",
+      "type": "movie",
+      "year": 2009,
+      "title": "Permanent Residence",
+      "status": "approved",
+      "tags": [
+        "indie",
+        "body"
+      ],
+      "reason": "A cobertura da obra identifica frontal masculino em diferentes cenas do relacionamento entre os dois protagonistas adultos. A ficha do IFFR documenta o uso recorrente do corpo na encenação de Scud.",
+      "editorial": [
+        "https://edmundlee.weebly.com/uploads/4/3/0/7/4307162/26-film-scud.pdf#page=1",
+        "https://iffr.com/en/iffr/2024/films/permanent-residence",
+        "https://en.wikipedia.org/wiki/Permanent_Residence"
+      ],
+      "frontalNuditySource": "https://edmundlee.weebly.com/uploads/4/3/0/7/4307162/26-film-scud.pdf#page=1"
+    },
+    {
+      "imdb": "tt1603789",
+      "type": "movie",
+      "year": 2010,
+      "title": "Amphetamine",
+      "status": "approved",
+      "tags": [
+        "indie"
+      ],
+      "reason": "A crítica da exibição de Hong Kong confirma frontal masculino abundante. A evidência se refere ao corte de festival e à relação de dois homens adultos.",
+      "editorial": [
+        "https://screenanarchy.com/2010/04/hkiff-2010-amphetamine-review.html",
+        "https://iffr.com/en/iffr/2024/films/amphetamine",
+        "https://www.scudfilms.com/product/amphetamine/"
+      ],
+      "frontalNuditySource": "https://screenanarchy.com/2010/04/hkiff-2010-amphetamine-review.html"
+    },
+    {
+      "imdb": "tt35511966",
+      "type": "movie",
+      "year": 2026,
+      "title": "La bola negra",
+      "status": "approved",
+      "tags": [
+        "indie"
+      ],
+      "reason": "A classificação de Alberta registra frontal masculino recorrente em contexto não sexual. O catálogo do ICAA identifica a obra e seu recorte de três histórias queer em épocas diferentes.",
+      "editorial": [
+        "https://www.alberta.ca/search-movie-ratings.aspx?fid=33701",
+        "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?pelicula=195625"
+      ],
+      "frontalNuditySource": "https://www.alberta.ca/search-movie-ratings.aspx?fid=33701"
+    },
+    {
+      "imdb": "tt1995329",
+      "type": "movie",
+      "year": 2012,
+      "title": "I Want Your Love",
+      "status": "approved",
+      "tags": [
+        "indie"
+      ],
+      "reason": "A classificação britânica descreve várias cenas explícitas entre homens adultos e a crítica confirma frontal. A evidência corresponde ao longa-metragem de 2012.",
+      "editorial": [
+        "https://www.bbfc.co.uk/release/i-want-your-love-q29sbgvjdglvbjpwwc00mjc5mdy",
+        "https://themreporter.blogspot.com/2014/08/vod-review-i-want-your-love.html"
+      ],
+      "frontalNuditySource": "https://www.bbfc.co.uk/release/i-want-your-love-q29sbgvjdglvbjpwwc00mjc5mdy"
+    },
+    {
+      "imdb": "tt2352488",
+      "type": "movie",
+      "year": 2013,
+      "title": "Interior. Leather Bar.",
+      "status": "review",
+      "tags": [
+        "doc",
+        "indie"
+      ],
+      "reason": "A cobertura de Sundance descreve exposição genital masculina durante a recriação com intérpretes adultos. Falta diferenciar as ocorrências distribuídas pelo filme das tomadas reunidas no bloco principal.",
+      "editorial": [
+        "https://www.cinemablend.com/new/James-Franco-Brings-Graphic-Gay-Sex-Sundance-With-Interior-Leather-Bar-35214.html",
+        "https://queerporto.pt/contents/pasteditions/17-queer-lisboa--festival-internacional-de-cinema-queer-2013_8002.pdf#page=54"
+      ],
+      "frontalNuditySource": "https://www.cinemablend.com/new/James-Franco-Brings-Graphic-Gay-Sex-Sundance-With-Interior-Leather-Bar-35214.html"
+    },
+    {
+      "imdb": "tt23745668",
+      "type": "movie",
+      "year": 2025,
+      "title": "Jimpa",
+      "status": "approved",
+      "tags": [
+        "indie"
+      ],
+      "reason": "A avaliação descreve frontal de homens adultos em dois contextos do longa, um clube e uma sessão de pintura. O guia do IMDb identifica duas cenas e a programação de Sundance confirma a estreia de 2025.",
+      "editorial": [
+        "https://www.commonsensemedia.org/movie-reviews/jimpa",
+        "https://www.imdb.com/title/tt23745668/parentalguide/",
+        "https://www.sundance.org/blogs/2025-sundance-film-festival-reveals-93-projects-for-feature-film-and-episodic-programs/"
+      ],
+      "frontalNuditySource": "https://www.commonsensemedia.org/movie-reviews/jimpa"
     }
   ]
 }

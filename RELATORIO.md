@@ -1,5 +1,29 @@
 # Relatório de validação
 
+## Pesquisa por cenas e seções preenchidas · versão 1.3.0
+
+Em 4 de dezembro de 2026, a nova pesquisa elevou o catálogo de 27 para **57 títulos únicos**, com **48 aprovados e 9 em revisão**. Houve 30 inclusões, entre elas 9 obras recuperadas da versão 1.1.0. *Sauvage / Wild* passou de **Em revisão** para **Aprovados** depois da identificação de quatro trechos distintos. [Ficha de Sauvage / Wild no AZMen](https://www.azmen.com/view/movie/s/sauvagewild.html) · [Classificação britânica](https://www.bbfc.co.uk/release/sauvage-q29sbgvjdglvbjpwwc00mdi2mju)
+
+| Coleção | Aprovados | Em revisão |
+| --- | ---: | ---: |
+| Filmes | 33 | 6 |
+| Séries | 5 | 2 |
+| Reality Shows | 3 | — |
+| Documentários e especiais | 7 | 1 |
+| Cinema independente | 39 | 7 |
+| Suspense adulto | 4 | 2 |
+| Naturismo e liberdade corporal | 24 | — |
+| OUTtv Originals | 1 | 1 |
+| Here TV Originals | 1 | 1 |
+| Brasil | 5 | 3 |
+| Lançamentos recentes | 6 | 3 |
+
+Uma obra pode integrar várias coleções. A página omite categorias e estados sem obras. As 24 seções publicadas no Stremio têm pelo menos um título em cada combinação de formato e estado.
+
+- **Método.** O AZMen entrou como fonte de descoberta e evidência por cena. A conferência separou etiquetas de exposição genital e nudez traseira e deduplicou clipes que aparecem sob mais de um intérprete. Também verificou episódios ou contextos distintos quando identificáveis. Críticas, entrevistas, festivais e classificações complementaram as descrições, e o Cinemeta confirmou a identidade e o formato das inclusões. [Índice de nudez frontal do AZMen](https://www.azmen.com/browse/tags/vids/fullfrontal/1.html) · [Decisões e fontes por obra](data/curation.json)
+- **Novas confirmações.** *El Príncipe* tem seis clipes distintos com exposição genital masculina identificados no AZMen. *Hunting Season* tem ocorrências em episódios identificados da segunda temporada. *Praia do Futuro* e *Tinta Bruta* retornaram à seleção com fontes específicas sobre a nudez. [El Príncipe](https://www.azmen.com/view/movie/t/theprince.html) · [Hunting Season](https://www.azmen.com/view/movie/h/huntingseason.html) · [Praia do Futuro](https://www.rua.ufscar.br/o-desejo-e-a-erotizacao-dos-corpos-em-praia-do-futuro-de-karim-ainouz/) · [Tinta Bruta](https://www.maturetimes.co.uk/joyce-glasser-reviews-hard-paint/)
+- **Lacunas de documentação.** Os bloqueios da rodada anterior foram retirados da lista de exclusão automática, para que títulos sem evidência suficiente possam voltar à pesquisa quando aparecerem fontes novas. Os casos admitidos em **Em revisão** têm uma dúvida editorial registrada sobre frequência, versão ou cobertura.
+
 ## Nudez frontal masculina recorrente · versão 1.2.0
 
 Em 4 de dezembro de 2026, os 167 registros ativos passaram por um novo filtro documental. A edição reúne **23 aprovados e 4 em revisão**, dos quais **11 são novos no addon**. Foram retirados 151 títulos do conjunto anterior. A triagem considerou fontes específicas e deixou de fora obras cuja documentação só indicava intimidade, nudez genérica ou ocorrência isolada.

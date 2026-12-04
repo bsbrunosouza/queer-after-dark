@@ -95,7 +95,7 @@ export function projectCatalogs(titles, day) {
         },
         items: entries.filter((item) => item.type === type)
       }));
-    });
+    }).filter(({ items }) => items.length > 0);
     return { ...collection, count: ordered.length, counts, sections };
-  });
+  }).filter(({ sections }) => sections.length > 0);
 }

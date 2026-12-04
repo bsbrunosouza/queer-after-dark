@@ -71,7 +71,8 @@ const lastUpdate = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'long', timeZon
 const rows = collections.map(({ name, description, icon, counts }) =>
   '<li class="catalog-row"><svg aria-hidden="true" class="catalog-icon"><use href="assets/icons.svg#' + icon +
   '"></use></svg><div><h3>' + escape(name) + '</h3><p>' + escape(description) + '</p></div><dl class="catalog-counts">' +
-  Object.entries(editorialStatuses).map(([status, { label }]) => '<div><dt>' + label + '</dt><dd class="count">' +
+  Object.entries(editorialStatuses).filter(([status]) => counts[status] > 0)
+    .map(([status, { label }]) => '<div><dt>' + label + '</dt><dd class="count">' +
     labels.format(counts[status]) + '</dd></div>').join('') + '</dl></li>').join('\n');
 const template = await readFile(join(root, 'site', 'index.html'), 'utf8');
 const replacements = {

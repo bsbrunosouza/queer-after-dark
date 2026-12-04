@@ -23,23 +23,25 @@ test('valida a decisão editorial e deduplica por IMDb', () => {
   assert.throws(() => validateData({ ...curation, titles: [{ ...curation.titles[0], frontalNuditySource: undefined }, ...curation.titles.slice(1)] }, metadata, day), /fonte específica/u);
 });
 
-test('projeta as onze coleções sem misturar tipos e decisões editoriais', () => {
+test('projeta coleções sem seções vazias e sem misturar tipos ou decisões', () => {
   const projected = projectCatalogs(validateData(curation, metadata, day), day);
-  assert.equal(projected.length, 11);
+  assert.ok(projected.every(({ sections }) => sections.length > 0));
   assert.ok(projected.every(({ count, sections }) => count === sections.reduce((sum, { items }) => sum + items.length, 0)));
   for (const { id, types, counts, sections } of projected) {
-    assert.equal(sections.length, types.length * 2);
     assert.ok(counts.approved + counts.review === sections.reduce((sum, { items }) => sum + items.length, 0));
-    for (const type of types) {
-      for (const [status, expectedId] of [['approved', id], ['review', id + '-em-revisao']]) {
-        const section = sections.find(({ descriptor }) => descriptor.type === type && descriptor.id === expectedId);
-        assert.ok(section.items.every((item) => item.type === type && item.status === status));
-      }
+    for (const { descriptor, items } of sections) {
+      const { type, id: sectionId } = descriptor;
+      assert.ok(types.includes(type) && items.length > 0);
+      assert.ok(items.every((item) => item.type === type && sectionId === (item.status === 'approved' ? id : id + '-em-revisao')));
     }
   }
+  const onlyMovie = { type: 'movie', tags: [], year: 2000, status: 'approved' };
+  const single = projectCatalogs([onlyMovie], day);
+  assert.deepEqual(single.map(({ id }) => id), ['filmes']);
+  assert.deepEqual(single[0].sections.map(({ descriptor: { type, id } }) => [type, id]), [['movie', 'filmes']]);
   const recent = projected.find(({ id }) => id === 'lancamentos');
   const firstYear = Number(day.slice(0, 4)) - 2;
-  assert.ok(recent.sections.flatMap(({ items }) => items).every(({ year }) => year >= firstYear));
+  assert.ok(!recent || recent.sections.flatMap(({ items }) => items).every(({ year }) => year >= firstYear));
 });
 
 test('preserva campos anteriores se o fornecedor não os retornar', async () => {
@@ -137,8 +139,10 @@ test('serve manifesto, catálogos, paginação, página e ativos com CORS', asyn
   assert.equal(result.titles, curation.titles.length);
   assert.equal(result.approved, curation.titles.filter(({ status }) => status === 'approved').length);
   assert.equal(result.review, curation.titles.filter(({ status }) => status === 'review').length);
-  assert.ok(result.routes >= 27);
-  const count = projectCatalogs(validateData(curation, metadata, day), day)[0].counts.approved;
+  const projected = projectCatalogs(validateData(curation, metadata, day), day);
+  const descriptors = projected.flatMap(({ sections }) => sections.map(({ descriptor }) => descriptor));
+  assert.deepEqual((await (await fetch(base + 'manifest.json')).json()).catalogs, descriptors);
+  const count = projected[0].counts.approved;
   const pageOffset = count > pageSize ? pageSize : count;
   const encoded = await fetch(base + 'catalog/movie/filmes/skip%3D' + pageOffset + '.json');
   assert.equal(encoded.status, 200);

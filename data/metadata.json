@@ -888,6 +888,898 @@
       "background": "https://live.metahub.space/background/medium/tt5643398/img",
       "tmdb": 413667,
       "descriptionPtBr": "Ao longo de madrugadas em Buenos Aires, Martín procura companhia em uma sucessão de encontros que revelam seu isolamento."
+    },
+    "tt2617828": {
+      "originalTitle": "Freier Fall",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt2617828/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt2617828.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/167581"
+        }
+      ],
+      "titleEn": "Free Fall",
+      "description": "A soon-to-be-father policeman falls for a gay fellow officer and his life starts falling apart.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "Germany"
+      ],
+      "tmdb": 167581,
+      "poster": "https://media.themoviedb.org/t/p/w342/iRMvhJj7U2lWSYvMkkBzOcWDXMg.jpg",
+      "background": "https://media.themoviedb.org/t/p/w780/aCNfKTJstRM5LjbLRy2s3cOnNkE.jpg",
+      "titlePtBr": "Queda Livre",
+      "descriptionPtBr": "Com uma promissora carreira na polícia e um bebê a caminho, a vida de Marc (Hanno Koffler) parece estar no caminho certo, até o momento em que conhece Kay (Max Riemelt), um colega de quarto do campo de treinamento policial. Em meio aos exercícios de corrida, Marc experimenta uma sensação fácil e sem esforço nunca sentida antes, se apaixonar por um homem. Dividido entre sua família e sua paixão, sua vida sai do seu controle até ele perceber que não pode fazer todos felizes.",
+      "certifications": [
+        {
+          "region": "DE",
+          "rating": "12",
+          "source": "https://www.themoviedb.org/movie/167581"
+        }
+      ]
+    },
+    "tt0795376": {
+      "originalTitle": "Eating Out 2: Sloppy Seconds",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0795376/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0795376.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/17028"
+        }
+      ],
+      "titleEn": "Eating Out 2: Sloppy Seconds",
+      "description": "After Marc dumps him, Kyle unites with Gwen and Tiffani to land sexually confused art model Troy by pretending to be straight. However, Marc wants Troy, too, and members from a notorious \"ex-gay\" group are slipping for the both of...",
+      "genres": [
+        "Romance"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "tmdb": 17028,
+      "poster": "https://media.themoviedb.org/t/p/w342/lcncbunLP4cz51SsPNjvKgEE8H0.jpg",
+      "background": "https://media.themoviedb.org/t/p/w780/luUZAWrsGnPBF9MzDAujMIdlZZh.jpg",
+      "titlePtBr": "Comendo fora 2 - Uma Segunda desajeitada",
+      "descriptionPtBr": "Até onde você iria para conseguir a pessoa dos seus sonhos? Com a ajuda de Gwen e Tiffani, Kyle finge ser heterossexual para conseguir Troy, o novo cara (e modelo nu) que está virando a cabeça de homens e mulheres. Ele logo se vê entrando no grupo de apoio ex-gay do campus e pegando uma namorada! O ex-namorado de Kyle, Marc, está horrorizado com o plano e decide perseguir Troy confuso com sua própria tática - sendo seu \"gay\" gay. Quem ganhará Troy primeiro?"
+    },
+    "tt2199543": {
+      "originalTitle": "Praia do Futuro",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt2199543/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt2199543.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/227975"
+        }
+      ],
+      "titleEn": "Futuro Beach",
+      "description": "Shortly after failing to rescue a drowning man, Donato meets Konrad, a friend of the victim. They soon begin a relationship which seems doomed from the start, while Donato's past catches up with him.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Brazil",
+        "Germany"
+      ],
+      "tmdb": 227975,
+      "poster": "https://media.themoviedb.org/t/p/w342/u0svu7MxWp4OryaEqXDbDXX0q4r.jpg",
+      "background": "https://media.themoviedb.org/t/p/w780/AuzyTuRHzmS78cP6pR9SgDQC6ys.jpg",
+      "descriptionPtBr": "Donato trabalha como salva-vidas, e seu irmão caçula tem grande admiração por ele, devido à coragem demonstrada ao se atirar no mar para resgatar desconhecidos. Um deles é Konrad, um alemão de olhos azuis que muda por completo a vida de Donato após ser salvo por ele. É quando Ayrton, querendo reencontrar o irmão, parte para Berlim",
+      "certifications": [
+        {
+          "region": "BR",
+          "rating": "14",
+          "source": "https://www.themoviedb.org/movie/227975"
+        }
+      ]
+    },
+    "tt7925066": {
+      "originalTitle": "Tinta Bruta",
+      "titlePtBr": "Tinta Bruta",
+      "descriptionPtBr": "Em Porto Alegre, Pedro transmite apresentações em que pinta seu corpo com tinta fluorescente. A aparição de outro performer com o mesmo estilo transforma sua rotina.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt7925066/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt7925066.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/500854"
+        },
+        {
+          "kind": "editorial",
+          "url": "https://www.berlinale.de/en/2018/programme/201812805.html"
+        },
+        {
+          "kind": "editorial",
+          "url": "https://www.festivaldorio.com.br/br/edicoes-anteriores/2018/filmes/tinta-bruta"
+        }
+      ],
+      "titleEn": "Hard Paint",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Brazil",
+        "Netherlands"
+      ],
+      "poster": "https://images.metahub.space/poster/small/tt7925066/img",
+      "background": "https://images.metahub.space/background/medium/tt7925066/img",
+      "tmdb": 500854
+    },
+    "tt14867180": {
+      "originalTitle": "Desaprender a Dormir",
+      "titlePtBr": "Desaprender a Dormir",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt14867180/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt14867180.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/821232"
+        },
+        {
+          "kind": "editorial",
+          "url": "https://play.mixbrasil.org.br/filmes-inscritos-selecionados-29o-festival-mixbrasil/"
+        },
+        {
+          "kind": "editorial",
+          "url": "https://www.berlinale-talents.de/bt/project/profile/302876"
+        },
+        {
+          "kind": "editorial",
+          "url": "https://cenasdecinema.com/desaprender-a-dormir/"
+        }
+      ],
+      "titleEn": "Unlearning to Sleep",
+      "description": "Flávio loses his sexual appetite editing porn videos. José, his husband, is trying to create an equation that determines when humans will colonize Mars. Flávio is focused on a more internal journey, and José is trying to find ways to bring Flávio's lust back. Meanwhile, Hypnos, god of sleep and youtuber, tries to give people back the art of rest.",
+      "genres": [
+        "Comédia"
+      ],
+      "countries": [
+        "Brazil"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt14867180/img",
+      "background": "https://live.metahub.space/background/medium/tt14867180/img",
+      "tmdb": 821232
+    },
+    "tt30317033": {
+      "originalTitle": "Sebastian",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt30317033/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt30317033.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/1067485"
+        },
+        {
+          "kind": "editorial",
+          "url": "https://www.frameline.org/films/frameline48/sebastian"
+        }
+      ],
+      "titleEn": "Sebastian",
+      "description": "Max, a 25-year-old aspiring writer living in London, begins a double life as a sex worker in order to research his debut novel.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "United Kingdom",
+        "Finland",
+        "Belgium"
+      ],
+      "tmdb": 1067485,
+      "poster": "https://media.themoviedb.org/t/p/w342/22JTGme2MLETmvhHQdiKP78S5Qf.jpg",
+      "background": "https://media.themoviedb.org/t/p/w780/kyaH8OgL7Wt88GAoWHm6fI9tpKW.jpg",
+      "descriptionPtBr": "Max, um aspirante a escritor de 25 anos que vive em Londres, começa uma vida dupla como profissional do sexo para pesquisar seu romance de estreia.",
+      "certifications": [
+        {
+          "region": "BR",
+          "rating": "18",
+          "source": "https://www.themoviedb.org/movie/1067485"
+        }
+      ]
+    },
+    "tt5096628": {
+      "originalTitle": "Théo et Hugo dans le même bateau",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt5096628/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt5096628.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/382892"
+        }
+      ],
+      "titleEn": "Paris 05:59: Théo & Hugo",
+      "description": "Two men meet in a sex club, become entangled in a passionate embrace, and spend the night getting to know each other. As they wander through the empty streets of Paris, they must confront the feelings that are growing between them.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "France"
+      ],
+      "tmdb": 382892,
+      "poster": "https://media.themoviedb.org/t/p/w342/4RUg5stVmZ5fm6q7z6GT77YsBPU.jpg",
+      "background": "https://media.themoviedb.org/t/p/w780/5iGt8QkPa71RbcyBzkORYZOW531.jpg",
+      "titlePtBr": "Théo e Hugo",
+      "descriptionPtBr": "Dois homens se conhecem em um clube de sexo, se envolvem em um abraço apaixonado e passam a noite se conhecendo. Enquanto vagam pelas ruas vazias de Paris, eles precisam confrontar os sentimentos que crescem entre eles.",
+      "certifications": [
+        {
+          "region": "FR",
+          "rating": "16",
+          "source": "https://www.themoviedb.org/movie/382892"
+        }
+      ]
+    },
+    "tt0958611": {
+      "originalTitle": "The Lair",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0958611/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/series/tt0958611.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/tv/4811"
+        },
+        {
+          "kind": "editorial",
+          "url": "https://watch.here.tv/titles/the-lair/"
+        }
+      ],
+      "titleEn": "The Lair",
+      "description": "Gay vampire club owner Damian believes journalist Thom is his reincarnated lover. Thom investigates bloodless bodies while unwittingly endangering his boyfriend by drawing Damian's attention.",
+      "genres": [
+        "Mistério",
+        "Drama"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "tmdb": 4811,
+      "poster": "https://media.themoviedb.org/t/p/w342/dTCIB5kfrvQRmFhSWZPYGRoKaaP.jpg",
+      "background": "https://media.themoviedb.org/t/p/w780/uLmuGt56BMisj8P6JkYtxk0vdi8.jpg",
+      "descriptionPtBr": "Jovens sem identidades começam a aparecer mortos em uma pequena ilha com seus pescoços dilacerados. Thom, um jovem jornalista começa a investigar os assassinatos, levando-o a um clube para homens chamado The Lair.",
+      "distributor": "Here TV",
+      "certifications": [
+        {
+          "region": "US",
+          "rating": "TV-MA",
+          "source": "https://watch.here.tv/titles/the-lair/"
+        }
+      ]
+    },
+    "tt35050890": {
+      "originalTitle": "Ato Noturno",
+      "titlePtBr": "Ato Noturno",
+      "descriptionPtBr": "Um ator e um político iniciam um caso secreto e descobrem o desejo em comum por encontros em locais públicos. À medida que suas carreiras avançam, o risco ameaça a vida que construíram.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt35050890/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt35050890.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/1403903"
+        },
+        {
+          "kind": "editorial",
+          "url": "https://www.frameline.org/films/frameline49/night-stage"
+        },
+        {
+          "kind": "editorial",
+          "url": "https://www.bfi.org.uk/interviews/night-stage-filipe-matzembacher-marcio-reolon"
+        },
+        {
+          "kind": "editorial",
+          "url": "https://festivaldorio.s3.us-east-1.amazonaws.com/2025/catalogo/catalogo-festivaldorio-2025.pdf#page=34"
+        }
+      ],
+      "titleEn": "Night Stage",
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Romance"
+      ],
+      "countries": [
+        "Brazil"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt35050890/img",
+      "background": "https://live.metahub.space/background/medium/tt35050890/img",
+      "tmdb": 1403903
+    },
+    "tt7945236": {
+      "originalTitle": "El príncipe",
+      "titlePtBr": "O Príncipe",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt7945236/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt7945236.json"
+        }
+      ],
+      "titleEn": "The Prince",
+      "description": "Chile, 1970. During a night of heavy drinking, lonely 20-year-old Jaime is sentenced to prison. There, he meets The Stallion, an older and respected man in whom he finds protection, and from whom he learns about love and loyalty. But as their relationship grows stronger, Jaime faces the violent power struggles within the prison.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Chile",
+        "Argentina",
+        "Belgium"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt7945236/img",
+      "background": "https://live.metahub.space/background/medium/tt7945236/img",
+      "tmdb": 574954,
+      "descriptionPtBr": "Em uma prisão no Chile de 1970, Jaime estabelece uma relação com um detento influente e descobre as regras de convivência do lugar."
+    },
+    "tt1177966": {
+      "originalTitle": "Équation à un inconnu",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt1177966/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt1177966.json"
+        }
+      ],
+      "titleEn": "Equation to an Unknown",
+      "description": "A handsome young stud rides his motorcycle through a myriad of sexual encounters, from a soccer game’s locker room to a dreamy and unsettling orgy where the film reaches its melancholic peak.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Fantasia"
+      ],
+      "countries": [
+        "France"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt1177966/img",
+      "background": "https://live.metahub.space/background/medium/tt1177966/img",
+      "tmdb": 426138,
+      "descriptionPtBr": "Um motociclista atravessa Paris, passando por encontros que misturam fantasia, desejo e solidão."
+    },
+    "tt2433190": {
+      "originalTitle": "Tensión sexual: Volátil",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt2433190/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt2433190.json"
+        }
+      ],
+      "titleEn": "Sexual Tension: Volatile",
+      "description": "A pulsating, thrill ride that weaves six scintillating experiences of men in various forms of male bonding, Sexual Tension: Volatile will leave you wanting more! A young man feels the adrenaline rush of his sexy tattooist’s needle in ‘Ari’ while in ‘The Cousin,’ a cute boy has a taboo attraction for a family member. Two ‘straight’ buddies literally show, each other, how to make love to a woman in ‘The Other One,’ while a man with ‘Broken Arms’ receives a sensual sponge bath from a male nurse. ‘Love’ is questionable when a broken shower brings a married man and an innkeeper together and in ‘Workout’ two muscular men begin to explore each other chiseled bodies. Voyeuristic pleasures await you as the camera penetrates and caresses the men’s bodies while exploring the mysterious and electrifying nature of male intimacy.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Argentina",
+        "United States",
+        "France"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt2433190/img",
+      "background": "https://live.metahub.space/background/medium/tt2433190/img",
+      "tmdb": 177656,
+      "descriptionPtBr": "Seis histórias argentinas exploram os limites entre amizade, curiosidade e desejo entre homens."
+    },
+    "tt2368518": {
+      "originalTitle": "Hunting Season",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt2368518/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/series/tt2368518.json"
+        }
+      ],
+      "titleEn": "Hunting Season",
+      "description": "Hunting Season is an American LGBT-themed comedy-drama web series created by Jon Marcus. Following the romantic and sexual exploits of Alex and his small group of friends in New York City, the story was inspired by and largely based on the 2005–08 blog The Great Cock Hunt and the 2008 novel of the same name published by Kensington Books.",
+      "genres": [
+        "Comédia"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt2368518/img",
+      "background": "https://live.metahub.space/background/medium/tt2368518/img",
+      "tmdb": 68151,
+      "descriptionPtBr": "Um escritor gay de Nova York registra suas aventuras e as dos amigos em um blog anônimo."
+    },
+    "tt20771626": {
+      "originalTitle": "Los agitadores",
+      "titlePtBr": "Os Agitadores",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt20771626/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt20771626.json"
+        }
+      ],
+      "titleEn": "Horseplay",
+      "description": "It is Christmas break, and Andy leaves the city to spend some time at a luxury villa with his best friends. The days spent in male company amidst the timeless atmosphere of the holidays foster rest, relaxation, and occasional horseplay. However, their initial consensual fooling around reveals that each of them has different personal boundaries.",
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "countries": [
+        "Argentina"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt20771626/img",
+      "background": "https://live.metahub.space/background/medium/tt20771626/img",
+      "tmdb": 978415,
+      "descriptionPtBr": "Um grupo de amigos divide uma casa de férias. A brincadeira e a competição expõem as tensões por trás da camaradagem."
+    },
+    "tt5643380": {
+      "originalTitle": "Taekwondo",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt5643380/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt5643380.json"
+        }
+      ],
+      "titleEn": "Taekwondo",
+      "description": "Fernando is on vacation with his friends at a country house in Ezeiza. They relax by the pool, drink, smoke, and reveal their deepest secrets while displaying a playful freedom, as if they were children at summer camp.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Comédia"
+      ],
+      "countries": [
+        "Argentina"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt5643380/img",
+      "background": "https://live.metahub.space/background/medium/tt5643380/img",
+      "tmdb": 413666,
+      "descriptionPtBr": "Fernando convida Germán para passar férias com os amigos. A proximidade entre os dois cresce entre conversas e dias à beira da piscina."
+    },
+    "tt2871256": {
+      "originalTitle": "Yo soy la felicidad de este mundo",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt2871256/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt2871256.json"
+        }
+      ],
+      "titleEn": "I Am Happiness on Earth",
+      "description": "Emiliano looks at his life with the eyes of a film director, mixing the objective reality with the processes of the artistic creation. The story he is filming flounders with his daily life, until his world is trapped in the lens of his camera. Confused, always alone and in front of a screen, now become a transfigured reality, but at the same time a measurable, controllable and manipulable one, he listens in loop to a song: one of those songs you sing or repeat as a prayer and forcing you to remember, believe and convince yourself.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Mexico"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt2871256/img",
+      "background": "https://live.metahub.space/background/medium/tt2871256/img",
+      "tmdb": 202456,
+      "descriptionPtBr": "Um cineasta mexicano transforma o desejo e as relações que observa em matéria para o próximo filme."
+    },
+    "tt11947418": {
+      "originalTitle": "Minx",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt11947418/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/series/tt11947418.json"
+        }
+      ],
+      "titleEn": "Minx",
+      "description": "An earnest young feminist joins forces with a low-rent publisher to make the world's first erotic magazine for women.",
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt11947418/img",
+      "background": "https://live.metahub.space/background/medium/tt11947418/img",
+      "tmdb": 118303,
+      "descriptionPtBr": "Na Los Angeles dos anos 1970, uma escritora e um editor lançam uma revista erótica voltada às mulheres."
+    },
+    "tt33262257": {
+      "originalTitle": "Dating Naked UK",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt33262257/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/series/tt33262257.json"
+        }
+      ],
+      "titleEn": "Dating Naked UK",
+      "description": "In the pursuit of love, 10 singles take the brave steps of stripping off before entering a daring, dating experience. Unclothed they must begin to get to know each other, before their connections are put at risk.",
+      "genres": [
+        "Reality Show"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt33262257/img",
+      "background": "https://live.metahub.space/background/medium/tt33262257/img",
+      "tmdb": 262469,
+      "descriptionPtBr": "Apresentado por Rylan Clark, o reality acompanha adultos solteiros que convivem e se conhecem sem roupa."
+    },
+    "tt32029003": {
+      "originalTitle": "Naked Attraction España",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt32029003/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/series/tt32029003.json"
+        }
+      ],
+      "titleEn": "Naked Attraction España",
+      "description": "Program that bases the choice of the perfect partner on physical attraction to find love naked and live liberating moments that offer a space in which to show all types of bodies.",
+      "genres": [
+        "Reality Show"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt32029003/img",
+      "background": "https://live.metahub.space/background/medium/tt32029003/img",
+      "tmdb": 254994,
+      "descriptionPtBr": "Na versão espanhola do reality, os candidatos são revelados aos poucos antes de um primeiro encontro."
+    },
+    "tt3229630": {
+      "originalTitle": "Dick: The Documentary",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt3229630/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt3229630.json"
+        }
+      ],
+      "titleEn": "Dick: The Documentary",
+      "description": "In August 2008, filmmaker Brian Fender posted an add on Craigslist to solicit volunteers for a documentary project. He invited \"subjects\" into his living room to strip down and reveal themselves physically and emotionally through personal stories about their relationship to their penises. Fender interviewed a vast cross-section of anonymous, naked men about their prized appendage: from monks to transsexuals to ex-marines to designers, ranging in age from 21 to 80. Hoping to demystify, illuminate, and even celebrate this \"member\" in our society, this DIY documentary is a candid exploration of what it means to have a dick.",
+      "countries": [
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt3229630/img",
+      "background": "https://live.metahub.space/background/medium/tt3229630/img",
+      "tmdb": 574496,
+      "descriptionPtBr": "Brian Fender entrevista homens de diferentes idades e origens sobre corpo, sexualidade e vulnerabilidade."
+    },
+    "tt2649370": {
+      "originalTitle": "Exposed",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt2649370/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt2649370.json"
+        }
+      ],
+      "titleEn": "Exposed",
+      "description": "Beth B takes us into the 21st century underground and reveals a secret world where cutting-edge performers are taking hold of a taboo art form, Burlesque, and driving it to extremes that most people have never seen. It's satire. It's parody. It's a populist blend of art and entertainment that gives new meaning to the word \"transgression.\" Above all, it's a lot of fun, and it will blow your mind.",
+      "genres": [
+        "Documentário",
+        "Comédia"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt2649370/img",
+      "background": "https://live.metahub.space/background/medium/tt2649370/img",
+      "tmdb": 168319,
+      "descriptionPtBr": "Beth B acompanha artistas do burlesco nova-iorquino que usam a performance para questionar normas de gênero e de corpo."
+    },
+    "tt3672616": {
+      "originalTitle": "Fulboy",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt3672616/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt3672616.json"
+        }
+      ],
+      "titleEn": "Fulboy",
+      "description": "On the verge of achieving his dream career, Tomás allows his older brother Martin Farina an inside look at his life as a professional football player. Martin, never able to fulfill his own dream of playing football, steps into the world of Tomás and his teammates through the lens of his camera.",
+      "genres": [
+        "Documentário"
+      ],
+      "countries": [
+        "Argentina"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt3672616/img",
+      "background": "https://live.metahub.space/background/medium/tt3672616/img",
+      "tmdb": 332600,
+      "descriptionPtBr": "Martín Farina acompanha os bastidores de um clube de futebol argentino e observa a convivência entre os jogadores."
+    },
+    "tt1442449": {
+      "originalTitle": "Spartacus",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt1442449/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/series/tt1442449.json"
+        }
+      ],
+      "titleEn": "Spartacus",
+      "description": "Torn from his homeland and the woman he loves, Spartacus is condemned to the brutal world of the arena where blood and death are primetime entertainment.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt1442449/img",
+      "background": "https://live.metahub.space/background/medium/tt1442449/img",
+      "tmdb": 46296,
+      "descriptionPtBr": "Um gladiador lidera uma revolta de escravizados contra Roma, enquanto alianças e romances se formam no campo rebelde."
+    },
+    "tt17279488": {
+      "originalTitle": "Seguindo Todos os Protocolos",
+      "titlePtBr": "Seguindo Todos os Protocolos",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt17279488/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt17279488.json"
+        }
+      ],
+      "titleEn": "Follow the Protocol",
+      "description": "After 10 months of a self imposed lockdown, Francisco wants to have sex.",
+      "genres": [
+        "Comédia"
+      ],
+      "countries": [
+        "Brazil"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt17279488/img",
+      "background": "https://live.metahub.space/background/medium/tt17279488/img",
+      "tmdb": 928985,
+      "descriptionPtBr": "Em meio ao isolamento da pandemia, Francisco tenta retomar a vida sexual sem abrir mão de seus protocolos de segurança."
+    },
+    "tt1386963": {
+      "originalTitle": "Permanent Residence",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt1386963/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt1386963.json"
+        }
+      ],
+      "titleEn": "Permanent Residence",
+      "description": "The life story of a young man who has been pursuing an impossible love with his straight boyfriend and contemplating on the mortality of his loved ones.",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "countries": [
+        "Hong Kong"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt1386963/img",
+      "background": "https://live.metahub.space/background/medium/tt1386963/img",
+      "tmdb": 77616,
+      "descriptionPtBr": "Em Hong Kong, Ivan se aproxima de Windson e revisita sua relação com o desejo, a amizade e a mortalidade."
+    },
+    "tt1603789": {
+      "originalTitle": "Amphetamine",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt1603789/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt1603789.json"
+        }
+      ],
+      "titleEn": "Amphetamine",
+      "description": "Daniel, a gay banker, falls for Kafka, a straight instructor battling addiction, believing love can conquer all, but past memories threaten their bond.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "Hong Kong"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt1603789/img",
+      "background": "https://live.metahub.space/background/medium/tt1603789/img",
+      "tmdb": 46104,
+      "descriptionPtBr": "Um instrutor de natação e um jovem profissional se aproximam em Hong Kong enquanto lidam com traumas e dependência."
+    },
+    "tt35511966": {
+      "originalTitle": "La bola negra",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt35511966/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt35511966.json"
+        }
+      ],
+      "titleEn": "LA BOLA NEGRA",
+      "description": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+      "genres": [
+        "Drama",
+        "Guerra"
+      ],
+      "countries": [
+        "Spain",
+        "France"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt35511966/img",
+      "background": "https://live.metahub.space/background/medium/tt35511966/img",
+      "tmdb": 1422041,
+      "descriptionPtBr": "Três histórias, em 1932, 1937 e 2017, entrelaçam desejo, repressão e memória na Espanha."
+    },
+    "tt1995329": {
+      "originalTitle": "I Want Your Love",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt1995329/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt1995329.json"
+        }
+      ],
+      "titleEn": "I Want Your Love",
+      "description": "After a decade of living in San Francisco, Jesse is forced to move back to his Midwestern roots because he can no longer afford the city. On his final night in the city, friends and ex-lovers gather for a going away party that promises to heighten Jesse's already bittersweet feelings about leaving.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt1995329/img",
+      "background": "https://live.metahub.space/background/medium/tt1995329/img",
+      "tmdb": 142108,
+      "descriptionPtBr": "Prestes a deixar São Francisco, Jesse passa os últimos dias na cidade ao lado de amigos e antigos parceiros."
+    },
+    "tt2352488": {
+      "originalTitle": "Interior. Leather Bar.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt2352488/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt2352488.json"
+        }
+      ],
+      "titleEn": "Interior. Leather Bar.",
+      "description": "Filmmakers James Franco and Travis Mathews re-imagine the lost 40 minutes from \"Cruising\" as a starting point to a broader exploration of sexual and creative freedom.",
+      "genres": [
+        "Drama",
+        "Documentário"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt2352488/img",
+      "background": "https://live.metahub.space/background/medium/tt2352488/img",
+      "tmdb": 158936,
+      "descriptionPtBr": "James Franco e Travis Mathews imaginam trechos suprimidos de Cruising em um híbrido de registro de bastidores e encenação."
+    },
+    "tt23745668": {
+      "originalTitle": "Jimpa",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt23745668/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt23745668.json"
+        }
+      ],
+      "titleEn": "Jimpa",
+      "description": "Hannah and her non-binary teenager Frances visit her gay grandfather Jimpa in Amsterdam. Frances expresses a desire to stay with their grandfather for a year, challenging Hannah's parenting beliefs and forcing her to confront past issues.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Australia",
+        "Netherlands",
+        "Finland"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt23745668/img",
+      "background": "https://live.metahub.space/background/medium/tt23745668/img",
+      "tmdb": 1286491,
+      "descriptionPtBr": "Hannah leva o filho adolescente para visitar o avô gay em Amsterdã, onde os adultos da família reabrem antigas conversas."
     }
   }
 }

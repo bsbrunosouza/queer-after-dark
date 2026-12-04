@@ -18,7 +18,7 @@ Addon de descoberta para o Stremio com filmes e programas queer para adultos e f
 | Brasil | Produções e coproduções brasileiras |
 | Lançamentos recentes | Estreias do ano corrente e dos dois anos anteriores |
 
-Cada coleção tem as seções **Aprovados** e **Em revisão** na página inicial e em **Descobrir**. A primeira exige confirmação de nudez frontal masculina recorrente. A segunda reúne obras com indício específico de recorrência e uma pendência sobre frequência, versão ou cobertura. Nos catálogos com os dois formatos, o manifesto oferece cada seção em Filmes e em Séries. O cliente pode ocultar seções vazias. Uma obra pode aparecer em mais de uma coleção e entra uma única vez nas contagens gerais.
+As coleções oferecem seções **Aprovados** e **Em revisão** na página inicial e em **Descobrir**. A primeira exige confirmação de nudez frontal masculina recorrente. A segunda reúne obras com indício específico de recorrência e uma pendência sobre frequência, versão ou cobertura. A página mostra as coleções e os estados com obras. O manifesto inclui cada combinação de coleção, estado e formato que tenha pelo menos um título. Uma obra pode aparecer em mais de uma coleção e entra uma única vez nas contagens gerais.
 
 ## Instalação
 
@@ -82,6 +82,8 @@ Para retirar uma obra, remova o registro dos dois arquivos e atualize a data da 
 ## Curadoria e créditos
 
 A inclusão é editorial e prioriza obras com personagens ou participantes adultos. Cada registro reúne fontes de identidade e informações sobre a presença de nudez frontal masculina. Quando a evidência vale para um corte, temporada ou tipo de material, a justificativa registra esse alcance.
+
+A pesquisa cruza arquivos de cenas com classificações, festivais, distribuidoras, entrevistas e crítica. O AZMen ajuda a encontrar obras e localizar ocorrências. A conferência usa as etiquetas dos trechos, verifica duplicatas e confirma título e formato com IMDb e Cinemeta. [Índice de nudez frontal do AZMen](https://www.azmen.com/browse/tags/vids/fullfrontal/1.html)
 
 - Identidade, localização e referências de cruzamento. [IMDb](https://www.imdb.com/) · [The Movie Database](https://www.themoviedb.org/) · [Cinemeta](https://github.com/Stremio/stremio-addon-sdk/blob/master/docs/advanced.md) · [Letterboxd](https://letterboxd.com/film/stranger-by-the-lake/) · [Trakt](https://trakt.tv/movies/stranger-by-the-lake-2013)
 - Originais e lançamentos das emissoras. [OUTtv](https://outtvglobal.com/press-releases/) · [Here TV Originals](https://watch.here.tv/originals/)

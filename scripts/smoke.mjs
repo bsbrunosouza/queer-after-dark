@@ -25,17 +25,20 @@ export async function smoke(base, { allFiles = false } = {}) {
       key: type + '/' + collection.id + suffix, name: sectionName(collection, type, status), status
     }))));
   const expected = new Map(expectedSections.map((section) => [section.key, section]));
-  assert.deepEqual(manifest.catalogs.map(({ type, id }) => type + '/' + id).sort(), [...expected.keys()].sort());
+  const keys = manifest.catalogs.map(({ type, id }) => type + '/' + id);
+  assert.ok(keys.length > 0 && new Set(keys).size === keys.length, 'Manifesto sem catálogos ou com seções duplicadas');
   const statusById = new Map();
 
   await Promise.all(manifest.catalogs.map(async ({ type, id, name, extra }) => {
     assert.ok(manifest.types.includes(type));
     assert.deepEqual(extra, [{ name: 'skip', isRequired: false }]);
     const section = expected.get(type + '/' + id);
+    assert.ok(section, 'Catálogo desconhecido: ' + type + '/' + id);
     assert.equal(name, section.name);
     const path = 'catalog/' + type + '/' + id;
     let page = await json(path + '.json');
     const first = page;
+    assert.ok(Array.isArray(first.metas) && first.metas.length > 0, 'Catálogo vazio no manifesto: ' + path);
     const ids = new Set();
     let offset = 0;
     while (page.metas.length) {
@@ -60,7 +63,7 @@ export async function smoke(base, { allFiles = false } = {}) {
   const page = await fetch(base, { signal: AbortSignal.timeout(20_000) });
   assert.equal(page.status, 200);
   const html = await page.text();
-  for (const element of ['Queer After Dark', 'Instalar no Stremio', 'Copiar URL do Manifesto', 'Documentários e especiais', 'Aprovados', 'Em revisão']) {
+  for (const element of ['Queer After Dark', 'Instalar no Stremio', 'Copiar URL do Manifesto', 'Aprovados', 'Em revisão']) {
     assert.ok(html.includes(element), element);
   }
   assert.doesNotMatch(html, /@@[A-Z_]+@@/u);
