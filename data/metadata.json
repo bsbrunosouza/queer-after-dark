@@ -1780,6 +1780,587 @@
       "background": "https://live.metahub.space/background/medium/tt23745668/img",
       "tmdb": 1286491,
       "descriptionPtBr": "Hannah leva o filho adolescente para visitar o avô gay em Amsterdã, onde os adultos da família reabrem antigas conversas."
+    },
+    "tt14960854": {
+      "originalTitle": "Swallowed",
+      "descriptionPtBr": "Dois amigos aceitam transportar uma encomenda na fronteira antes de se despedir e acabam presos a um acordo cada vez mais perigoso.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt14960854/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt14960854.json"
+        }
+      ],
+      "titleEn": "Swallowed",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt14960854/img",
+      "background": "https://live.metahub.space/background/medium/tt14960854/img",
+      "tmdb": 851972
+    },
+    "tt0116587": {
+      "originalTitle": "Hustler White",
+      "descriptionPtBr": "Um pesquisador chega a Los Angeles e se envolve com um acompanhante enquanto conhece a vida noturna do bulevar Santa Monica.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0116587/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt0116587.json"
+        }
+      ],
+      "titleEn": "Hustler White",
+      "genres": [
+        "Romance",
+        "Comédia"
+      ],
+      "countries": [
+        "Germany",
+        "Canada"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt0116587/img",
+      "background": "https://live.metahub.space/background/medium/tt0116587/img",
+      "tmdb": 44497
+    },
+    "tt9664206": {
+      "originalTitle": "L'acrobate",
+      "descriptionPtBr": "Durante o inverno em Montreal, um homem que procura apartamento conhece um acrobata ferido e passa a encontrá-lo em um imóvel vazio.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt9664206/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt9664206.json"
+        }
+      ],
+      "titleEn": "The Acrobat",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt9664206/img",
+      "background": "https://live.metahub.space/background/medium/tt9664206/img",
+      "tmdb": 623305
+    },
+    "tt9773532": {
+      "originalTitle": "Siempre sí",
+      "descriptionPtBr": "Héctor viaja de Hermosillo à Cidade do México para posar para um coletivo fotográfico e explorar novas formas de viver seu desejo.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt9773532/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt9773532.json"
+        }
+      ],
+      "titleEn": "Always Say Yes",
+      "genres": [
+        "Romance"
+      ],
+      "countries": [
+        "Chile",
+        "Mexico"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt9773532/img",
+      "background": "https://live.metahub.space/background/medium/tt9773532/img",
+      "tmdb": 590215
+    },
+    "tt30414712": {
+      "originalTitle": "The Visitor",
+      "descriptionPtBr": "Um visitante chega à casa de uma família abastada e altera as relações de poder entre seus integrantes.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt30414712/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt30414712.json"
+        }
+      ],
+      "titleEn": "The Visitor",
+      "genres": [
+        "Comédia"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt30414712/img",
+      "background": "https://live.metahub.space/background/medium/tt30414712/img",
+      "tmdb": 1170283
+    },
+    "tt24176060": {
+      "originalTitle": "Queer",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt24176060/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt24176060.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/1059128"
+        },
+        {
+          "kind": "editorial",
+          "url": "https://a24films.com/films/queer"
+        }
+      ],
+      "titleEn": "Queer",
+      "description": "In 1950s Mexico City, an American immigrant in his late forties leads a solitary life amidst a small American community. However, the arrival of a young student stirs the man into finally establishing a meaningful connection with ...",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "Italy",
+        "United States"
+      ],
+      "tmdb": 1059128,
+      "poster": "https://media.themoviedb.org/t/p/w342/tqhNXXbYgOL8WwesUgvwWi6COtK.jpg",
+      "background": "https://media.themoviedb.org/t/p/w780/7bUYzlDz8eel1BVL1Y0YcF9NQmd.jpg",
+      "descriptionPtBr": "Na Cidade do México dos anos 1950, um expatriado norte-americano desenvolve uma relação instável com um jovem ex-militar.",
+      "certifications": [
+        {
+          "region": "BR",
+          "rating": "16",
+          "source": "https://www.themoviedb.org/movie/1059128"
+        }
+      ],
+      "distributor": "A24"
+    },
+    "tt0062979": {
+      "originalTitle": "Flesh",
+      "descriptionPtBr": "Um trabalhador sexual percorre Nova York em busca de dinheiro e encontra clientes, amigos e pessoas próximas ao longo de um dia.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0062979/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt0062979.json"
+        }
+      ],
+      "titleEn": "Flesh",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt0062979/img",
+      "background": "https://live.metahub.space/background/medium/tt0062979/img",
+      "tmdb": 4578
+    },
+    "tt7618604": {
+      "originalTitle": "De Patrick",
+      "descriptionPtBr": "Num camping naturista belga, a morte do pai e o desaparecimento de um martelo tiram Patrick da rotina e expõem tensões entre os moradores.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt7618604/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt7618604.json"
+        }
+      ],
+      "titleEn": "Patrick",
+      "genres": [
+        "Drama",
+        "Comédia"
+      ],
+      "countries": [
+        "Belgium",
+        "Netherlands"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt7618604/img",
+      "background": "https://live.metahub.space/background/medium/tt7618604/img",
+      "tmdb": 553585
+    },
+    "tt1430070": {
+      "originalTitle": "Act Naturally",
+      "descriptionPtBr": "Duas irmãs herdam um resort naturista e precisam decidir o que fazer com o lugar e com os vínculos deixados pelo pai.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt1430070/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt1430070.json"
+        }
+      ],
+      "titleEn": "Act Naturally",
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt1430070/img",
+      "background": "https://live.metahub.space/background/medium/tt1430070/img",
+      "tmdb": 192690
+    },
+    "tt1861388": {
+      "originalTitle": "Naked in America",
+      "descriptionPtBr": "Quatro casais passam uma semana em um resort na Califórnia e conversam sobre privacidade, imagem corporal e nudez social.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt1861388/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt1861388.json"
+        }
+      ],
+      "titleEn": "Naked in America",
+      "genres": [
+        "Documentário"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt1861388/img",
+      "background": "https://live.metahub.space/background/medium/tt1861388/img",
+      "tmdb": 784437
+    },
+    "tt7768720": {
+      "originalTitle": "Saint-Narcisse",
+      "descriptionPtBr": "Dominic descobre que tem um irmão gêmeo e segue seu rastro até um mosteiro, onde encontra uma história familiar que desconhecia.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt7768720/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt7768720.json"
+        }
+      ],
+      "titleEn": "Saint-Narcisse",
+      "genres": [
+        "Comédia",
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt7768720/img",
+      "background": "https://live.metahub.space/background/medium/tt7768720/img",
+      "tmdb": 608499
+    },
+    "tt0390418": {
+      "originalTitle": "The Raspberry Reich",
+      "descriptionPtBr": "Uma militante de Berlim impõe suas ideias sobre revolução e sexualidade aos seguidores de um pequeno grupo radical.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0390418/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt0390418.json"
+        }
+      ],
+      "titleEn": "The Raspberry Reich",
+      "genres": [
+        "Drama",
+        "Ação",
+        "Comédia",
+        "Suspense"
+      ],
+      "countries": [
+        "Germany",
+        "Canada"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt0390418/img",
+      "background": "https://live.metahub.space/background/medium/tt0390418/img",
+      "tmdb": 27069
+    },
+    "tt0069236": {
+      "originalTitle": "Score",
+      "descriptionPtBr": "Dois casais passam uma noite juntos e começam a questionar as regras dos próprios relacionamentos.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0069236/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt0069236.json"
+        }
+      ],
+      "titleEn": "Score",
+      "genres": [
+        "Comédia"
+      ],
+      "countries": [
+        "United States",
+        "Yugoslavia"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt0069236/img",
+      "background": "https://live.metahub.space/background/medium/tt0069236/img",
+      "tmdb": 53897
+    },
+    "tt0118421": {
+      "originalTitle": "Oz",
+      "descriptionPtBr": "Um presídio de segurança máxima testa um novo modelo de convivência, mas disputas de poder e vínculos entre detentos desafiam o projeto.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0118421/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/series/tt0118421.json"
+        }
+      ],
+      "titleEn": "Oz",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt0118421/img",
+      "background": "https://live.metahub.space/background/medium/tt0118421/img",
+      "tmdb": 3322
+    },
+    "tt7671070": {
+      "originalTitle": "Industry",
+      "descriptionPtBr": "Recém-formados disputam vagas em um banco de investimentos londrino, onde trabalho e relações pessoais se confundem.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt7671070/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/series/tt7671070.json"
+        }
+      ],
+      "titleEn": "Industry",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "United Kingdom",
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt7671070/img",
+      "background": "https://live.metahub.space/background/medium/tt7671070/img",
+      "tmdb": 90812
+    },
+    "tt9048884": {
+      "originalTitle": "Naked Attraction – Dating hautnah",
+      "descriptionPtBr": "Adultos solteiros escolhem uma pessoa para um encontro depois de ver cada candidato ser revelado em etapas.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt9048884/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/series/tt9048884.json"
+        }
+      ],
+      "titleEn": "Naked Attraction – Dating hautnah",
+      "genres": [
+        "Reality Show",
+        "Talk"
+      ],
+      "countries": [
+        "Germany"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt9048884/img",
+      "background": "https://live.metahub.space/background/medium/tt9048884/img",
+      "tmdb": 152252
+    },
+    "tt3801878": {
+      "originalTitle": "Peter de Rome: Grandfather of Gay Porn",
+      "descriptionPtBr": "O documentário acompanha a trajetória de Peter de Rome, cineasta cuja produção circulou pelo cinema queer independente britânico e norte-americano.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt3801878/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt3801878.json"
+        }
+      ],
+      "titleEn": "Peter de Rome: Grandfather of Gay Porn",
+      "genres": [
+        "Documentário"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt3801878/img",
+      "background": "https://live.metahub.space/background/medium/tt3801878/img",
+      "tmdb": 321140
+    },
+    "tt0455953": {
+      "originalTitle": "Gay Sex in the 70s",
+      "descriptionPtBr": "Depoimentos e arquivos revisitam a vida gay de Nova York entre Stonewall e o início da epidemia de AIDS.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0455953/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt0455953.json"
+        }
+      ],
+      "titleEn": "Gay Sex in the 70s",
+      "genres": [
+        "Documentário"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt0455953/img",
+      "background": "https://live.metahub.space/background/medium/tt0455953/img",
+      "tmdb": 54299
+    },
+    "tt2375692": {
+      "originalTitle": "Black Sails",
+      "descriptionPtBr": "O capitão Flint luta pelo controle de Nova Providência, enquanto o passado de sua tripulação ajuda a explicar suas alianças e ambições.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt2375692/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/series/tt2375692.json"
+        }
+      ],
+      "titleEn": "Black Sails",
+      "genres": [
+        "Drama",
+        "Action & Adventure"
+      ],
+      "countries": [
+        "South Africa",
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt2375692/img",
+      "background": "https://live.metahub.space/background/medium/tt2375692/img",
+      "tmdb": 47665
+    },
+    "tt32085997": {
+      "originalTitle": "Miséricorde",
+      "descriptionPtBr": "Jérémie volta à aldeia onde cresceu para um funeral. A visita se prolonga quando diferentes moradores passam a desconfiar de suas intenções.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt32085997/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt32085997.json"
+        }
+      ],
+      "titleEn": "Misericordia",
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Comédia"
+      ],
+      "countries": [
+        "France",
+        "Spain",
+        "Portugal"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt32085997/img",
+      "background": "https://live.metahub.space/background/medium/tt32085997/img",
+      "tmdb": 1063574
+    },
+    "tt16409868": {
+      "originalTitle": "High Tide",
+      "descriptionPtBr": "Um imigrante brasileiro fica à deriva em Provincetown até conhecer um homem que o ajuda a imaginar outros caminhos.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt16409868/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt16409868.json"
+        }
+      ],
+      "titleEn": "High Tide",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt16409868/img",
+      "background": "https://live.metahub.space/background/medium/tt16409868/img",
+      "tmdb": 1036641
+    },
+    "tt6236504": {
+      "originalTitle": "O Porteiro do Dia",
+      "titlePtBr": "O Porteiro do Dia",
+      "descriptionPtBr": "Um porteiro e um morador de um prédio no Recife se aproximam em meio às diferenças de classe e às rotinas do trabalho.",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt6236504/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt6236504.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/430412"
+        },
+        {
+          "kind": "editorial",
+          "url": "https://tvbrasil.ebc.com.br/curta-em-cena/2018/05/carne-e-fraca"
+        }
+      ],
+      "titleEn": "The Daytime Doorman",
+      "genres": [
+        "Romance",
+        "Comédia"
+      ],
+      "countries": [
+        "Brazil"
+      ],
+      "poster": "https://live.metahub.space/poster/small/tt6236504/img",
+      "background": "https://live.metahub.space/background/medium/tt6236504/img",
+      "tmdb": 430412
     }
   }
 }

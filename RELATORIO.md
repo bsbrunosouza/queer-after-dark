@@ -1,5 +1,29 @@
 # Relatório de validação
 
+## Ampliação por listas e registros de cenas · versão 1.4.0
+
+Em 4 de dezembro de 2026, a expansão acrescentou 22 obras. O catálogo passou a reunir **79 títulos únicos**, com **65 aprovados e 14 em revisão**. As 24 seções publicadas têm títulos.
+
+| Coleção | Aprovados | Em revisão |
+| --- | ---: | ---: |
+| Filmes | 45 | 9 |
+| Séries | 7 | 3 |
+| Reality Shows | 4 | — |
+| Documentários e especiais | 9 | 2 |
+| Cinema independente | 52 | 11 |
+| Suspense adulto | 6 | 3 |
+| Naturismo e liberdade corporal | 29 | — |
+| OUTtv Originals | 1 | 1 |
+| Here TV Originals | 1 | 1 |
+| Brasil | 5 | 4 |
+| Lançamentos recentes | 8 | 5 |
+
+As indicações do Reddit, do MovieChat, do Letterboxd e da Queer Film Reviews orientaram a descoberta. O CSV do TidyTuesday ajudou a cruzar títulos originais e IDs TMDB com os registros do Cinemeta, incluindo *L’acrobate*, *Siempre sí*, *Score* e *Gay Sex in the 70s*. As decisões por obra registram as descrições das cenas, as fontes de classificação e a edição de referência quando identificada. [Lista de Justin LaLiberty](https://letterboxd.com/jlalibs/list/male-frontal-nudity-in-cinema/) · [Discussão no Reddit](https://www.reddit.com/r/MenLovingMenMedia/comments/1byfxnh/) · [Discussão no MovieChat](https://moviechat.org/tt1186370/Spread/58c7971c93cef4080d90184a/Kutcher-and-directors-missed-a-prime-opportunity-for-male-nudity) · [Seleção da Queer Film Reviews](https://queerfilmreviews.com/5-queer-sexual-films/) · [Base LGBTQ+ do TidyTuesday](https://github.com/rfordatascience/tidytuesday/blob/main/data/2024/2024-06-25/readme.md)
+
+- *Hustler White* entrou com a evidência da edição classificada em Alberta, e *Score* com a referência da versão integral. Em *Industry*, a justificativa documenta diferenças de exibição na BBC. [Alberta](https://www.alberta.ca/search-movie-ratings.aspx?fid=27855) · [Film at Lincoln Center](https://www.filmlinc.org/daily/erotica-filmmaker-radley-metzger-talks-censorship-following-score-screening/) · [Industry e o corte da BBC](https://www.nme.com/news/tv/marisa-abela-criticises-bbc-decision-to-remove-erect-penis-from-industry-broadcast-its-part-of-the-show-3800665)
+- *Peter de Rome: Grandfather of Gay Porn* entrou pelo material de arquivo exibido. *Naked in America* documenta a nudez social do grupo adulto e *De Patrick* traz nudez genital frequente no camping naturista em que se passa a ficção. [Peter de Rome no BFI](https://player.bfi.org.uk/rentals/film/watch-peter-de-rome-grandfather-of-gay-porn-2014-online) · [Naked in America](https://watch.plex.tv/en-GB/movie/naked-in-america) · [Classificação de De Patrick](https://www.bbfc.co.uk/release/patrick-q29sbgvjdglvbjpwwc01mdk4nza)
+- *O Porteiro do Dia*, *Black Sails*, *High Tide*, *Miséricorde* e *Gay Sex in the 70s* entraram em revisão. Em *Bugis Street Redux*, a separação entre o contexto adulto do frontal e o arco da protagonista adolescente ainda precisa de verificação. [Decisões e fontes por obra](data/curation.json) · [Bugis Street Redux na Berlinale](https://www.berlinale.de/en/2012/programme/20126787.html)
+
 ## Pesquisa por cenas e seções preenchidas · versão 1.3.0
 
 Em 4 de dezembro de 2026, a nova pesquisa elevou o catálogo de 27 para **57 títulos únicos**, com **48 aprovados e 9 em revisão**. Houve 30 inclusões, entre elas 9 obras recuperadas da versão 1.1.0. *Sauvage / Wild* passou de **Em revisão** para **Aprovados** depois da identificação de quatro trechos distintos. [Ficha de Sauvage / Wild no AZMen](https://www.azmen.com/view/movie/s/sauvagewild.html) · [Classificação britânica](https://www.bbfc.co.uk/release/sauvage-q29sbgvjdglvbjpwwc00mdi2mju)
