@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-10",
   "titles": {
     "tt2852458": {
       "originalTitle": "L'Inconnu du lac",
@@ -2580,6 +2580,1654 @@
       "poster": "https://live.metahub.space/poster/small/tt6236504/img",
       "background": "https://live.metahub.space/background/medium/tt6236504/img",
       "tmdb": 430412
+    },
+    "tt3774694": {
+      "originalTitle": "Love",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt3774694/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt3774694.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/292431"
+        }
+      ],
+      "titleEn": "Love",
+      "description": "Murphy is an American living in Paris who enters a highly sexually and emotionally charged relationship with Electra. Unaware of the effect it will have on their relationship, they invite their pretty neighbor into their bed.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "France",
+        "Belgium",
+        "Brazil"
+      ],
+      "tmdb": 292431,
+      "poster": "https://images.metahub.space/poster/small/tt3774694/img",
+      "background": "https://images.metahub.space/background/medium/tt3774694/img",
+      "titlePtBr": "Love",
+      "descriptionPtBr": "Um casal em Paris vive um relacionamento intenso e sexualmente explícito, filmado sem simulação."
+    },
+    "tt0411705": {
+      "originalTitle": "9 Songs",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0411705/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0411705.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/27"
+        }
+      ],
+      "titleEn": "9 Songs",
+      "description": "In London, intense sexual encounters take place between an American college student, named Lisa, and an English scientist, named Matt, between attending rock concerts.",
+      "genres": [
+        "Drama",
+        "Música",
+        "Romance"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "tmdb": 27,
+      "poster": "https://images.metahub.space/poster/small/tt0411705/img",
+      "background": "https://images.metahub.space/background/medium/tt0411705/img",
+      "titlePtBr": "9 Songs",
+      "descriptionPtBr": "Um casal vive um romance intenso em Londres, entre shows de rock e encontros sexuais reais."
+    },
+    "tt1937390": {
+      "originalTitle": "Nymphomaniac",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt1937390/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt1937390.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/258216"
+        }
+      ],
+      "titleEn": "Nymphomaniac: Vol. I",
+      "description": "A self-diagnosed nymphomaniac recounts her erotic experiences to the man who saved her after a beating.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Denmark",
+        "Germany",
+        "Belgium",
+        "United Kingdom",
+        "France",
+        "Sweden",
+        "United States"
+      ],
+      "tmdb": 258216,
+      "poster": "https://images.metahub.space/poster/small/tt1937390/img",
+      "background": "https://images.metahub.space/background/medium/tt1937390/img",
+      "titlePtBr": "Ninfomaníaca: Vol. I",
+      "descriptionPtBr": "Joe conta sua vida sexual a um estranho que a resgatou na rua, em capítulos que vão da infância à vida adulta."
+    },
+    "tt0074102": {
+      "originalTitle": "Ai no korîda",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0074102/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0074102.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/5879"
+        }
+      ],
+      "titleEn": "In the Realm of the Senses",
+      "description": "A fictionalized retelling of the story of Sada Abe, whose affair with her master quickly turned obsessive and sadomasochistic.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "Japan",
+        "France"
+      ],
+      "tmdb": 5879,
+      "poster": "https://images.metahub.space/poster/small/tt0074102/img",
+      "background": "https://images.metahub.space/background/medium/tt0074102/img",
+      "titlePtBr": "O Império dos Sentidos",
+      "descriptionPtBr": "Em Tóquio nos anos 1930, uma ex-prostituta e seu patrão vivem uma paixão obsessiva e sexualmente extrema."
+    },
+    "tt0080491": {
+      "originalTitle": "Caligola",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0080491/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0080491.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/9453"
+        }
+      ],
+      "titleEn": "Caligula",
+      "description": "A dramatization of the ascent to Caesar and subsequent reign of Caligula, one of the most notorious leaders of ancient Rome.",
+      "genres": [
+        "Drama",
+        "História"
+      ],
+      "countries": [
+        "Italy"
+      ],
+      "tmdb": 9453,
+      "poster": "https://images.metahub.space/poster/small/tt0080491/img",
+      "background": "https://images.metahub.space/background/medium/tt0080491/img",
+      "titlePtBr": "Calígula",
+      "descriptionPtBr": "A ascensão e a queda do imperador romano Calígula, entre poder, violência e excessos sexuais."
+    },
+    "tt0073650": {
+      "originalTitle": "Salò o le 120 giornate di Sodoma",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0073650/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0073650.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/5336"
+        }
+      ],
+      "titleEn": "Salò, or the 120 Days of Sodom",
+      "description": "In World War II Italy, four fascist libertines round up nine adolescent boys and girls and subject them to 120 days of torture.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Italy",
+        "France"
+      ],
+      "tmdb": 5336,
+      "poster": "https://images.metahub.space/poster/small/tt0073650/img",
+      "background": "https://images.metahub.space/background/medium/tt0073650/img",
+      "titlePtBr": "Salò, ou os 120 Dias de Sodoma",
+      "descriptionPtBr": "Na república fascista de Salò, quatro autoridades aprisionam jovens e os submetem a humilhações e torturas."
+    },
+    "tt0154421": {
+      "originalTitle": "Idioterne",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0154421/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0154421.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/452"
+        }
+      ],
+      "titleEn": "The Idiots",
+      "description": "A group of people gather at a house in a Copenhagen suburb to break all limitations and to bring out the \"inner idiot\" in themselves.",
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "countries": [
+        "Denmark",
+        "France",
+        "Netherlands",
+        "Germany",
+        "Sweden",
+        "Italy"
+      ],
+      "tmdb": 452,
+      "poster": "https://images.metahub.space/poster/small/tt0154421/img",
+      "background": "https://images.metahub.space/background/medium/tt0154421/img",
+      "titlePtBr": "Os Idiotas",
+      "descriptionPtBr": "Um grupo de amigos finge ter deficiência intelectual em público para provocar a sociedade, até as tensões explodirem."
+    },
+    "tt0249380": {
+      "originalTitle": "Baise-moi",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0249380/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0249380.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/3134"
+        }
+      ],
+      "titleEn": "Fuck Me",
+      "description": "Two young women, marginalized by society, go on a destructive tour of sex and violence.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Suspense"
+      ],
+      "countries": [
+        "France"
+      ],
+      "tmdb": 3134,
+      "poster": "https://images.metahub.space/poster/small/tt0249380/img",
+      "background": "https://images.metahub.space/background/medium/tt0249380/img",
+      "titlePtBr": "Baise-moi",
+      "descriptionPtBr": "Duas mulheres se encontram após episódios de violência e partem numa fuga de sexo, vingança e crime pela França."
+    },
+    "tt0194314": {
+      "originalTitle": "Romance",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0194314/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0194314.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/26338"
+        }
+      ],
+      "titleEn": "Romance",
+      "description": "Frustrated by the lack of intimacy in her relationship, a young schoolteacher goes through a series of intimidating and often violent sexual partners.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "France"
+      ],
+      "tmdb": 26338,
+      "poster": "https://images.metahub.space/poster/small/tt0194314/img",
+      "background": "https://images.metahub.space/background/medium/tt0194314/img",
+      "titlePtBr": "Romance",
+      "descriptionPtBr": "Marie, insatisfeita com a vida sexual com o namorado, busca prazer em outros encontros pela cidade."
+    },
+    "tt0348529": {
+      "originalTitle": "Anatomie de l'enfer",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0348529/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0348529.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/2003"
+        }
+      ],
+      "titleEn": "Anatomy of Hell",
+      "description": "A woman employs a gay man to spend four nights at her house to watch her when she's \"unwatchable\".",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "France",
+        "Portugal"
+      ],
+      "tmdb": 2003,
+      "poster": "https://images.metahub.space/poster/small/tt0348529/img",
+      "background": "https://images.metahub.space/background/medium/tt0348529/img",
+      "titlePtBr": "Anatomia do Inferno",
+      "descriptionPtBr": "Uma mulher paga um homem gay para observá-la e tocá-la durante quatro noites, num estudo cru sobre desejo e corpo."
+    },
+    "tt0349080": {
+      "originalTitle": "All About Anna",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0349080/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://cinemeta-live.strem.io/meta/movie/tt0349080.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/16048"
+        }
+      ],
+      "titleEn": "All About Anna",
+      "description": "An intimate portrait of Irish actress Anna Manahan.",
+      "countries": [
+        "Ireland"
+      ],
+      "titlePtBr": "All About Anna",
+      "descriptionPtBr": "Anna, uma figurinista em busca de um grande amor, vive vários relacionamentos e encontros sexuais em Copenhague.",
+      "poster": "https://live.metahub.space/poster/small/tt0349080/img",
+      "tmdb": 16048
+    },
+    "tt1191111": {
+      "originalTitle": "Enter the Void",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt1191111/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt1191111.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/34647"
+        }
+      ],
+      "titleEn": "Enter the Void",
+      "description": "An American drug dealer living in Tokyo is betrayed by his best friend and killed in a drug deal. His soul, observing the repercussions of his death, seeks resurrection.",
+      "genres": [
+        "Drama",
+        "Fantasia"
+      ],
+      "countries": [
+        "France",
+        "Germany",
+        "Italy",
+        "Canada",
+        "Japan"
+      ],
+      "tmdb": 34647,
+      "poster": "https://images.metahub.space/poster/small/tt1191111/img",
+      "background": "https://images.metahub.space/background/medium/tt1191111/img",
+      "titlePtBr": "Enter the Void",
+      "descriptionPtBr": "Em Tóquio, o espírito de um traficante morto flutua pela cidade revendo sua vida, sua irmã e seus desejos."
+    },
+    "tt0256103": {
+      "originalTitle": "Intimacy",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0256103/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0256103.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/11845"
+        }
+      ],
+      "titleEn": "Intimacy",
+      "description": "A failed London musician meets once a week with a woman for a series of intense sexual encounters to get away from the realities of life. But when he begins inquiring about her, it puts their relationship at risk.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "France",
+        "United Kingdom",
+        "Germany"
+      ],
+      "tmdb": 11845,
+      "poster": "https://images.metahub.space/poster/small/tt0256103/img",
+      "background": "https://images.metahub.space/background/medium/tt0256103/img",
+      "titlePtBr": "Intimidade",
+      "descriptionPtBr": "Um homem e uma mulher se encontram toda semana para sexo anônimo, sem nomes nem conversa — até ele querer saber quem ela é."
+    },
+    "tt0209077": {
+      "originalTitle": "Ken Park",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0209077/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0209077.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/7090"
+        }
+      ],
+      "titleEn": "Ken Park",
+      "description": "Ken Park is about several Californian skateboarders' lives and relationships with and without their parents.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "United States",
+        "Netherlands",
+        "France"
+      ],
+      "tmdb": 7090,
+      "poster": "https://images.metahub.space/poster/small/tt0209077/img",
+      "background": "https://images.metahub.space/background/medium/tt0209077/img",
+      "titlePtBr": "Ken Park",
+      "descriptionPtBr": "Adolescentes da Califórnia vivem sexo, violência e tédio entre a casa, a escola e a pista de skate."
+    },
+    "tt0071690": {
+      "originalTitle": "Je, tu, il, elle",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0071690/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0071690.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/93934"
+        }
+      ],
+      "titleEn": "I, You, He, She",
+      "description": "'Je' is a girl voluntarily lock up in a room. 'Tu' is the script. 'Il' is a lorry driver. 'Elle' is the girlfriend.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Belgium",
+        "France"
+      ],
+      "tmdb": 93934,
+      "poster": "https://images.metahub.space/poster/small/tt0071690/img",
+      "background": "https://images.metahub.space/background/medium/tt0071690/img",
+      "titlePtBr": "Eu, Tu, Ele, Ela",
+      "descriptionPtBr": "Julie, uma jovem em Bruxelas, vive dias de solidão e desejo até encontrar um caminhoneiro na estrada."
+    },
+    "tt16252698": {
+      "originalTitle": "Passages",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt16252698/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt16252698.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/898673"
+        }
+      ],
+      "titleEn": "Passages",
+      "description": "A gay couple's marriage is thrown into crisis when one of them impulsively begins a passionate affair with a young woman.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "France",
+        "Germany"
+      ],
+      "tmdb": 898673,
+      "poster": "https://images.metahub.space/poster/small/tt16252698/img",
+      "background": "https://images.metahub.space/background/medium/tt16252698/img",
+      "titlePtBr": "Passagens",
+      "descriptionPtBr": "Em Paris, um cineasta se apaixona por uma professora enquanto mantém o casamento com um homem, e os três se envolvem."
+    },
+    "tt28608358": {
+      "originalTitle": "Motel Destino",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt28608358/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt28608358.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/1161879"
+        }
+      ],
+      "titleEn": "Motel Destino",
+      "description": "Under the burning sky on a roadside on the coast of Ceará, Motel Destino is the scene of dangerous games of desire, power and violence. One night, the arrival of young Heraldo definitively transforms the daily life of the place.",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "countries": [
+        "Brazil",
+        "France",
+        "Germany",
+        "United Kingdom"
+      ],
+      "tmdb": 1161879,
+      "poster": "https://images.metahub.space/poster/small/tt28608358/img",
+      "background": "https://images.metahub.space/background/medium/tt28608358/img",
+      "titlePtBr": "Motel Destino",
+      "descriptionPtBr": "Um jovem foragido se esconde num motel de beira de estrada no Ceará e se envolve com a dona do lugar."
+    },
+    "tt14775784": {
+      "originalTitle": "Große Freiheit",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt14775784/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt14775784.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/835975"
+        }
+      ],
+      "titleEn": "Great Freedom",
+      "description": "In post-war Germany, liberation by the Allies does not mean freedom for everyone. Hans is repeatedly imprisoned under Paragraph 175, which criminalizes homosexuality. Over the decades, he develops an unlikely bond with his cellmat...",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Austria",
+        "Germany"
+      ],
+      "tmdb": 835975,
+      "poster": "https://images.metahub.space/poster/small/tt14775784/img",
+      "background": "https://images.metahub.space/background/medium/tt14775784/img",
+      "titlePtBr": "Grande Liberdade",
+      "descriptionPtBr": "Hans é preso repetidas vezes na Alemanha do pós-guerra por ser gay, e constrói uma relação improvável com o colega de cela Viktor."
+    },
+    "tt1723811": {
+      "originalTitle": "Shame",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt1723811/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt1723811.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/76025"
+        }
+      ],
+      "titleEn": "Shame",
+      "description": "A nymphomaniac's carefully cultivated private life falls apart after his sister arrives for an indefinite stay.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "United Kingdom",
+        "Canada",
+        "United States"
+      ],
+      "tmdb": 76025,
+      "poster": "https://images.metahub.space/poster/small/tt1723811/img",
+      "background": "https://images.metahub.space/background/medium/tt1723811/img",
+      "titlePtBr": "Shame – Vergonha",
+      "descriptionPtBr": "Brandon, executivo de Nova York, vive uma rotina compulsiva de sexo casual e pornografia até a irmã se mudar para seu apartamento."
+    },
+    "tt0309987": {
+      "originalTitle": "The Dreamers",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0309987/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0309987.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/1278"
+        }
+      ],
+      "titleEn": "The Dreamers",
+      "description": "In 1968 Paris, film-loving twins Theo and Isabelle befriend American student Matthew during student protests. While their parents travel, they pull him into a month of sensual exploration, until reality intrudes.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "United Kingdom",
+        "France",
+        "Italy",
+        "United States"
+      ],
+      "tmdb": 1278,
+      "poster": "https://images.metahub.space/poster/small/tt0309987/img",
+      "background": "https://images.metahub.space/background/medium/tt0309987/img",
+      "titlePtBr": "Os Sonhadores",
+      "descriptionPtBr": "Em Paris, em 1968, um estudante americano se envolve com dois irmãos cinéfilos e os três se isolam num apartamento."
+    },
+    "tt0114134": {
+      "originalTitle": "The Pillow Book",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0114134/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0114134.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/26422"
+        }
+      ],
+      "titleEn": "The Pillow Book",
+      "description": "A woman with a body-writing fetish seeks to find a combined lover and calligrapher.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Netherlands",
+        "United Kingdom",
+        "France",
+        "Luxembourg"
+      ],
+      "tmdb": 26422,
+      "poster": "https://images.metahub.space/poster/small/tt0114134/img",
+      "background": "https://images.metahub.space/background/medium/tt0114134/img",
+      "titlePtBr": "O Livro de Travesseiro",
+      "descriptionPtBr": "Nagiko, obcecada por caligrafia no corpo, busca amantes que escrevam em sua pele e vira escritora erótica."
+    },
+    "tt0120879": {
+      "originalTitle": "Velvet Goldmine",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0120879/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0120879.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/1808"
+        }
+      ],
+      "titleEn": "Velvet Goldmine",
+      "description": "In 1984, British journalist Arthur Stuart investigates the career of 1970s glam superstar Brian Slade, who was heavily influenced in his early years by hard-living and rebellious American singer Curt Wild.",
+      "genres": [
+        "Drama",
+        "Música"
+      ],
+      "countries": [
+        "United Kingdom",
+        "United States"
+      ],
+      "tmdb": 1808,
+      "poster": "https://images.metahub.space/poster/small/tt0120879/img",
+      "background": "https://images.metahub.space/background/medium/tt0120879/img",
+      "titlePtBr": "Velvet Goldmine",
+      "descriptionPtBr": "Um jornalista investiga o sumiço de um astro do glam rock dos anos 70 e revisita sexo, drogas e música da época."
+    },
+    "tt0289635": {
+      "originalTitle": "Young Adam",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0289635/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0289635.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/237"
+        }
+      ],
+      "titleEn": "Young Adam",
+      "description": "A young drifter working on a river barge disrupts his employers' lives while hiding the fact that he knows more about a dead woman found in the river than he admits.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "countries": [
+        "United Kingdom",
+        "France"
+      ],
+      "tmdb": 237,
+      "poster": "https://images.metahub.space/poster/small/tt0289635/img",
+      "background": "https://images.metahub.space/background/medium/tt0289635/img",
+      "titlePtBr": "Young Adam",
+      "descriptionPtBr": "Joe, um vagabundo, trabalha numa barcaça na Escócia e se envolve com a mulher do patrão enquanto um corpo aparece no rio."
+    },
+    "tt0409459": {
+      "originalTitle": "Watchmen",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0409459/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0409459.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/13183"
+        }
+      ],
+      "titleEn": "Watchmen",
+      "description": "In a version of 1985 where superheroes exist, the murder of a colleague sends active vigilante Rorschach on the trail of a conspiracy that will change the course of history.",
+      "genres": [
+        "Ação",
+        "Drama",
+        "Mistério"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "tmdb": 13183,
+      "poster": "https://images.metahub.space/poster/small/tt0409459/img",
+      "background": "https://images.metahub.space/background/medium/tt0409459/img",
+      "titlePtBr": "Watchmen",
+      "descriptionPtBr": "Em 1985, heróis aposentados investigam o assassinato de um deles, enquanto o Dr. Manhattan se afasta da humanidade."
+    },
+    "tt21060166": {
+      "originalTitle": "On the Go",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt21060166/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt21060166.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/1128916"
+        }
+      ],
+      "titleEn": "On the Go",
+      "description": "Milagros stretches a carefree youth in her last years of fertility while Jonathan seeks solace in Grindr to overcome abandonment issues. A delirious road movie, full of music, where a mysterious mermaid will set the course of the journey....",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "tmdb": 1128916,
+      "poster": "https://live.metahub.space/poster/small/tt21060166/img",
+      "background": "https://live.metahub.space/background/medium/tt21060166/img",
+      "titlePtBr": "On the Go",
+      "descriptionPtBr": "Jonathan, um professor gay, vive encontros casuais pelo Grindr enquanto decide se muda para o exterior."
+    },
+    "tt5932894": {
+      "originalTitle": "Jesús",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt5932894/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt5932894.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/410974"
+        }
+      ],
+      "titleEn": "Jesus",
+      "description": "When the flesh of your flesh is rotten, will you go to any extent to protect your own? Or will you cut them loose? Jesus is a story of the ultimate betrayal.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Chile",
+        "France",
+        "Germany",
+        "Greece",
+        "Colombia"
+      ],
+      "tmdb": 410974,
+      "poster": "https://images.metahub.space/poster/small/tt5932894/img",
+      "background": "https://images.metahub.space/background/medium/tt5932894/img",
+      "titlePtBr": "Jesús",
+      "descriptionPtBr": "Jesús, um jovem bissexual de Santiago, vive entre amigos, dança e encontros até um episódio de violência mudar tudo."
+    },
+    "tt3607322": {
+      "originalTitle": "El tercero",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt3607322/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt3607322.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/261776"
+        }
+      ],
+      "titleEn": "The Third One",
+      "description": "After meeting in a chat room, Fede (22) arrives at a downtown building to have an intimate encounter with a gay couple older than him. As the night unfolds, Fede has an intense and telling experience. The next morning finds him di...",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "Argentina"
+      ],
+      "tmdb": 261776,
+      "poster": "https://images.metahub.space/poster/small/tt3607322/img",
+      "background": "https://images.metahub.space/background/medium/tt3607322/img",
+      "titlePtBr": "O Terceiro",
+      "descriptionPtBr": "Um jovem de 22 anos aceita passar a noite com um casal gay mais velho e vive uma experiência sexual transformadora."
+    },
+    "tt0245574": {
+      "originalTitle": "Y tu mamá también",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0245574/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0245574.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/1391"
+        }
+      ],
+      "titleEn": "Y tu mamá también",
+      "description": "In Mexico, two teenage boys and an older woman embark on a road trip and learn a thing or two about life and each other.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Mexico"
+      ],
+      "tmdb": 1391,
+      "poster": "https://images.metahub.space/poster/small/tt0245574/img",
+      "background": "https://images.metahub.space/background/medium/tt0245574/img",
+      "titlePtBr": "E Sua Mãe Também",
+      "descriptionPtBr": "Dois adolescentes mexicanos viajam com uma mulher mais velha até uma praia paradisíaca e descobrem sexo e amizade."
+    },
+    "tt4929038": {
+      "originalTitle": "O Ornitólogo",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt4929038/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt4929038.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/377274"
+        }
+      ],
+      "titleEn": "The Ornithologist",
+      "description": "Fernando, a solitary ornithologist, is looking for black storks when he is swept away by the rapids. Rescued by a couple of Chinese pilgrims, he plunges into an eerie and dark forest, trying to get back on his track.",
+      "genres": [
+        "Aventura",
+        "Drama",
+        "Mistério"
+      ],
+      "countries": [
+        "Portugal",
+        "France",
+        "Brazil"
+      ],
+      "tmdb": 377274,
+      "poster": "https://images.metahub.space/poster/small/tt4929038/img",
+      "background": "https://images.metahub.space/background/medium/tt4929038/img",
+      "titlePtBr": "O Ornitólogo",
+      "descriptionPtBr": "Um ornitólogo se perde numa floresta em Portugal e vive encontros estranhos, eróticos e místicos com outros homens."
+    },
+    "tt6303866": {
+      "originalTitle": "Beach Rats",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt6303866/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt6303866.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/426238"
+        }
+      ],
+      "titleEn": "Beach Rats",
+      "description": "A Brooklyn teenager spends his days experimenting with drugs and looking online for older men to meet.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "tmdb": 426238,
+      "poster": "https://images.metahub.space/poster/small/tt6303866/img",
+      "background": "https://images.metahub.space/background/medium/tt6303866/img",
+      "titlePtBr": "Beach Rats",
+      "descriptionPtBr": "Frankie, um jovem do Brooklyn, vive entre os amigos, uma namorada e encontros com homens mais velhos na praia."
+    },
+    "tt0103759": {
+      "originalTitle": "Bad Lieutenant",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0103759/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0103759.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/12143"
+        }
+      ],
+      "titleEn": "Bad Lieutenant",
+      "description": "A corrupt, drug-addicted New York City cop confronts his own sins while investigating the brutal rape of a young nun.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Suspense"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "tmdb": 12143,
+      "poster": "https://images.metahub.space/poster/small/tt0103759/img",
+      "background": "https://images.metahub.space/background/medium/tt0103759/img",
+      "titlePtBr": "Vício Frenético",
+      "descriptionPtBr": "Um policial corrupto e viciado de Nova York investiga o estupro de uma freira enquanto sua vida desmorona."
+    },
+    "tt0084565": {
+      "originalTitle": "Querelle",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0084565/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0084565.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/42135"
+        }
+      ],
+      "titleEn": "Querelle",
+      "description": "A handsome sailor is drawn into a vortex of sibling rivalry, murder, and explosive sexuality.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "West Germany",
+        "France"
+      ],
+      "tmdb": 42135,
+      "poster": "https://images.metahub.space/poster/small/tt0084565/img",
+      "background": "https://images.metahub.space/background/medium/tt0084565/img",
+      "titlePtBr": "Querelle",
+      "descriptionPtBr": "Um marinheiro bonito chega a Brest, se envolve com o dono de um bordel e desperta desejo e violência no porto."
+    },
+    "tt0080569": {
+      "originalTitle": "Cruising",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0080569/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0080569.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/27958"
+        }
+      ],
+      "titleEn": "Cruising",
+      "description": "A police officer goes undercover in the underground S&amp;M gay subculture of New York City to catch a serial killer who is preying on gay men.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mistério"
+      ],
+      "countries": [
+        "West Germany",
+        "United States"
+      ],
+      "tmdb": 27958,
+      "poster": "https://images.metahub.space/poster/small/tt0080569/img",
+      "background": "https://images.metahub.space/background/medium/tt0080569/img",
+      "titlePtBr": "Parceiros da Noite",
+      "descriptionPtBr": "Um policial se infiltra no submundo leather gay de Nova York para caçar um assassino em série."
+    },
+    "tt2746176": {
+      "originalTitle": "Tatuagem",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt2746176/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt2746176.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/227493"
+        }
+      ],
+      "titleEn": "Tattoo",
+      "description": "The romance between a 18-year-old soldier and the cultural ringleader of an anarchist cabaret.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Brazil"
+      ],
+      "tmdb": 227493,
+      "poster": "https://images.metahub.space/poster/small/tt2746176/img",
+      "background": "https://images.metahub.space/background/medium/tt2746176/img",
+      "titlePtBr": "Tatuagem",
+      "descriptionPtBr": "No Recife dos anos 70, um soldado se apaixona pelo líder de uma trupe de cabaré anarquista sob a ditadura."
+    },
+    "tt4899406": {
+      "originalTitle": "Boi Neon",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt4899406/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt4899406.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/314029"
+        }
+      ],
+      "titleEn": "Neon Bull",
+      "description": "Iremar works at the rodeo in North East of Brazil. From his home, the truck used to transport the animals, he dreams of a future in the region's booming clothing industry.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Brazil",
+        "Uruguay",
+        "Netherlands"
+      ],
+      "tmdb": 314029,
+      "poster": "https://images.metahub.space/poster/small/tt4899406/img",
+      "background": "https://images.metahub.space/background/medium/tt4899406/img",
+      "titlePtBr": "Boi Neon",
+      "descriptionPtBr": "Iremar trabalha com vaquejada no sertão e sonha ser estilista, entre bois, shows eróticos e desejos."
+    },
+    "tt0118749": {
+      "originalTitle": "Boogie Nights",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0118749/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0118749.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/4995"
+        }
+      ],
+      "titleEn": "Boogie Nights",
+      "description": "An idealistic porn producer aspires to elevate his craft to an art when he discovers a hot young talent.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "tmdb": 4995,
+      "poster": "https://images.metahub.space/poster/small/tt0118749/img",
+      "background": "https://images.metahub.space/background/medium/tt0118749/img",
+      "titlePtBr": "Boogie Nights",
+      "descriptionPtBr": "Eddie Adams vira Dirk Diggler, estrela do pornô dos anos 70, e vive fama, drogas e queda."
+    },
+    "tt0080365": {
+      "originalTitle": "American Gigolo",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0080365/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0080365.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/2768"
+        }
+      ],
+      "titleEn": "American Gigolo",
+      "description": "Los Angeles escort Julian Kay is accused of a murder which he did not commit.",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mistério"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "tmdb": 2768,
+      "poster": "https://images.metahub.space/poster/small/tt0080365/img",
+      "background": "https://images.metahub.space/background/medium/tt0080365/img",
+      "titlePtBr": "Gigolô Americano",
+      "descriptionPtBr": "Julian, um acompanhante de luxo em Los Angeles, é acusado de assassinato e precisa provar sua inocência."
+    },
+    "tt0107822": {
+      "originalTitle": "The Piano",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0107822/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0107822.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/movie/713"
+        }
+      ],
+      "titleEn": "The Piano",
+      "description": "In the mid-19th century a mute woman is sent to New Zealand along with her young daughter and prized piano for an arranged marriage to a farmer, but is soon lusted after by a farm worker.",
+      "genres": [
+        "Drama",
+        "Música",
+        "Romance"
+      ],
+      "countries": [
+        "New Zealand",
+        "Australia",
+        "France"
+      ],
+      "tmdb": 713,
+      "poster": "https://images.metahub.space/poster/small/tt0107822/img",
+      "background": "https://images.metahub.space/background/medium/tt0107822/img",
+      "titlePtBr": "O Piano",
+      "descriptionPtBr": "Ada, uma pianista muda, vai para a Nova Zelândia casar com um colono e se envolve com um vizinho que compra seu piano."
+    },
+    "tt33029688": {
+      "originalTitle": "Olympo",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt33029688/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/series/tt33029688.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/tv/259669"
+        }
+      ],
+      "titleEn": "Olympo",
+      "description": "When a swimmer collapses at a high-performance sports center, Amaia investigates the extreme risks her fellow athletes are taking to feed their ambition.",
+      "genres": [
+        "Drama",
+        "Mistério",
+        "Esporte"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "tmdb": 259669,
+      "poster": "https://images.metahub.space/poster/small/tt33029688/img",
+      "background": "https://images.metahub.space/background/medium/tt33029688/img",
+      "titlePtBr": "Olympo",
+      "descriptionPtBr": "Atletas de elite treinam num centro de alto rendimento na Espanha, entre patrocínios, doping e romances."
+    },
+    "tt8772296": {
+      "originalTitle": "Euphoria",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt8772296/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/series/tt8772296.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/tv/85552"
+        }
+      ],
+      "titleEn": "Euphoria",
+      "description": "A dark coming-of-age drama exploring love, addiction, friendship and identity in a world full of temptation and uncertainty.",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "United States",
+        "Israel"
+      ],
+      "tmdb": 85552,
+      "poster": "https://images.metahub.space/poster/small/tt8772296/img",
+      "background": "https://images.metahub.space/background/medium/tt8772296/img",
+      "titlePtBr": "Euphoria",
+      "descriptionPtBr": "Rue, uma adolescente viciada, volta da reabilitação e se envolve com Jules e um grupo de jovens em crise."
+    },
+    "tt15384586": {
+      "originalTitle": "Fellow Travelers",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt15384586/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/series/tt15384586.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/tv/216089"
+        }
+      ],
+      "titleEn": "Fellow Travelers",
+      "description": "Decades-long chronicle of the risky, volatile and steamy relationship between the charismatic and ambitious Hawk and the pious and idealistic Tim, two political staffers who fall in love at the height of the 1950s Lavender Scare.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "tmdb": 216089,
+      "poster": "https://images.metahub.space/poster/small/tt15384586/img",
+      "background": "https://images.metahub.space/background/medium/tt15384586/img",
+      "titlePtBr": "Companheiros de Viagem",
+      "descriptionPtBr": "Hawk e Tim, dois homens gays, vivem um romance secreto por décadas, do macarthismo aos anos 80."
+    },
+    "tt18831118": {
+      "originalTitle": "Obsession",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt18831118/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/series/tt18831118.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/tv/223313"
+        }
+      ],
+      "titleEn": "Obsession",
+      "description": "William falls in love with his soon-to-be daughter in law, Anna who's trying to keep both relationships but the truth always comes to light and someone is going to be hurt.",
+      "genres": [
+        "Drama",
+        "Mistério",
+        "Romance"
+      ],
+      "countries": [
+        "United Kingdom",
+        "France"
+      ],
+      "tmdb": 223313,
+      "poster": "https://images.metahub.space/poster/small/tt18831118/img",
+      "background": "https://images.metahub.space/background/medium/tt18831118/img",
+      "titlePtBr": "Obsessão",
+      "descriptionPtBr": "Um cirurgião respeitado se apaixona pela noiva do filho e os dois vivem um caso obsessivo e destrutivo."
+    },
+    "tt1586680": {
+      "originalTitle": "Shameless",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt1586680/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/series/tt1586680.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/tv/34307"
+        }
+      ],
+      "titleEn": "Shameless",
+      "description": "A scrappy, feisty, fiercely loyal Chicago family makes no apologies.",
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "tmdb": 34307,
+      "poster": "https://images.metahub.space/poster/small/tt1586680/img",
+      "background": "https://images.metahub.space/background/medium/tt1586680/img",
+      "titlePtBr": "Shameless",
+      "descriptionPtBr": "A família Gallagher sobrevive no sul de Chicago entre golpes, sexo, drogas e afetos, com Frank no comando do caos."
+    },
+    "tt10839422": {
+      "originalTitle": "Sex/Life",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt10839422/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/series/tt10839422.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/tv/126280"
+        }
+      ],
+      "titleEn": "Sex/Life",
+      "description": "A suburban mother of two takes a fantasy-charged trip down memory lane that sets her very married present on a collision course with her wild child past.",
+      "genres": [
+        "Comédia",
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "tmdb": 126280,
+      "poster": "https://images.metahub.space/poster/small/tt10839422/img",
+      "background": "https://images.metahub.space/background/medium/tt10839422/img",
+      "titlePtBr": "Sex/Life",
+      "descriptionPtBr": "Billie, uma dona de casa entediada, fantasia com o ex-namorado bad boy enquanto tenta salvar o casamento."
+    },
+    "tt7134908": {
+      "originalTitle": "Élite",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt7134908/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/series/tt7134908.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/tv/76669"
+        }
+      ],
+      "titleEn": "Elite",
+      "description": "When three low-income students are offered scholarships to attend an exclusive school, their affluent classmates react with distrust and hostility. The friction that ensues results in a murder, which irrevocably alters all of thei...",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Suspense"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "tmdb": 76669,
+      "poster": "https://images.metahub.space/poster/small/tt7134908/img",
+      "background": "https://images.metahub.space/background/medium/tt7134908/img",
+      "titlePtBr": "Elite",
+      "descriptionPtBr": "Três bolsistas chegam a uma escola de elite na Espanha e um assassinato expõe sexo, segredos e rivalidades."
+    },
+    "tt1898575": {
+      "originalTitle": "Gigolos",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt1898575/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/series/tt1898575.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/tv/38953"
+        }
+      ],
+      "titleEn": "Gigolos",
+      "description": "Reality television series that shows an uncensored look at the life of Las Vegas gigolos.",
+      "genres": [
+        "Reality Show"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "tmdb": 38953,
+      "poster": "https://images.metahub.space/poster/small/tt1898575/img",
+      "background": "https://images.metahub.space/background/medium/tt1898575/img",
+      "titlePtBr": "Gigolos",
+      "descriptionPtBr": "Acompanhantes masculinos de Las Vegas atendem clientes, saem em encontros e vivem de sexo e performance."
+    },
+    "tt7156778": {
+      "originalTitle": "Adam zkt. Eva",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt7156778/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/series/tt7156778.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/tv/61591"
+        }
+      ],
+      "titleEn": "Adam Zkt. Eva",
+      "description": "Singles try to find love, naked on an uninhabited island.",
+      "genres": [
+        "Drama",
+        "Reality Show",
+        "Romance"
+      ],
+      "countries": [
+        "Netherlands"
+      ],
+      "tmdb": 61591,
+      "poster": "https://images.metahub.space/poster/small/tt7156778/img",
+      "background": "https://images.metahub.space/background/medium/tt7156778/img",
+      "titlePtBr": "Adam Zkt. Eva",
+      "descriptionPtBr": "Solteiros se conhecem nus numa ilha tropical e precisam formar casais sem roupa do começo ao fim."
+    },
+    "tt21360366": {
+      "originalTitle": "Naked Attraction Italia",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt21360366/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/series/tt21360366.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/tv/118421"
+        }
+      ],
+      "titleEn": "Naked Attraction Italy",
+      "description": "Discovery + presents Naked Attraction Italia, the dating show, hosted by Nina Palmieri. The program deals with love and its variations in an innovative way, allowing singles to meet starting from physical attraction.",
+      "genres": [
+        "Reality Show"
+      ],
+      "countries": [
+        "Italy"
+      ],
+      "tmdb": 118421,
+      "poster": "https://live.metahub.space/poster/small/tt21360366/img",
+      "background": "https://live.metahub.space/background/medium/tt21360366/img",
+      "titlePtBr": "Naked Attraction: Itália",
+      "descriptionPtBr": "Uma pessoa solteira avalia seis pretendentes nus, revelados aos poucos, e escolhe um para um encontro."
+    },
+    "tt21289540": {
+      "originalTitle": "Naked Attraction Sverige",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt21289540/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/series/tt21289540.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/tv/194675"
+        }
+      ],
+      "titleEn": "Naked Attraction Sweden",
+      "description": "Naked Attraction is the show where planning a perfect first date outfit does not matter. Instead, it is the naked body that's in focus. We are far from the polished digital persona, which is presented in social media on, for example, Tinder or in the Instagram world. Here, instead, all appearances are rewarded and nudity is de-dramatized.",
+      "genres": [
+        "Reality Show"
+      ],
+      "countries": [
+        "Sweden"
+      ],
+      "tmdb": 194675,
+      "poster": "https://live.metahub.space/poster/small/tt21289540/img",
+      "background": "https://live.metahub.space/background/medium/tt21289540/img",
+      "titlePtBr": "Naked Attraction: Suécia",
+      "descriptionPtBr": "Uma pessoa solteira avalia seis pretendentes nus, revelados aos poucos, e escolhe um para um encontro."
+    },
+    "tt14507242": {
+      "originalTitle": "Naked Attraction Norge",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt14507242/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/series/tt14507242.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/tv/123234"
+        }
+      ],
+      "titleEn": "Naked Attraction Norge",
+      "description": "Discovery+ presents Naked Attraction Norway. The program deals with love and its variations in an innovative way, while allowing singles to meet starting from physical attraction.",
+      "genres": [
+        "Reality Show"
+      ],
+      "countries": [
+        "Norway"
+      ],
+      "tmdb": 123234,
+      "poster": "https://live.metahub.space/poster/small/tt14507242/img",
+      "background": "https://live.metahub.space/background/medium/tt14507242/img",
+      "titlePtBr": "Naked Attraction: Noruega",
+      "descriptionPtBr": "Uma pessoa solteira avalia seis pretendentes nus, revelados aos poucos, e escolhe um para um encontro."
+    },
+    "tt13711670": {
+      "originalTitle": "Naked Attraction Suomi",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt13711670/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/series/tt13711670.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/tv/210406"
+        }
+      ],
+      "titleEn": "Naked Attraction Finland",
+      "description": "Imagine you're going on a date - but start by seeing the date naked. That's how it works in this different dating program. Because the outside counts - until we get to know the inside.",
+      "countries": [
+        "Finland"
+      ],
+      "tmdb": 210406,
+      "poster": "https://live.metahub.space/poster/small/tt13711670/img",
+      "background": "https://live.metahub.space/background/medium/tt13711670/img",
+      "titlePtBr": "Naked Attraction: Finlândia",
+      "descriptionPtBr": "Uma pessoa solteira avalia seis pretendentes nus, revelados aos poucos, e escolhe um para um encontro."
+    },
+    "tt0421356": {
+      "originalTitle": "Real Sex",
+      "sources": [
+        {
+          "kind": "imdb",
+          "url": "https://www.imdb.com/title/tt0421356/"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/series/tt0421356.json"
+        },
+        {
+          "kind": "tmdb",
+          "url": "https://www.themoviedb.org/tv/11639"
+        }
+      ],
+      "titleEn": "Real Sex",
+      "description": "Documentary series that explores sex in the '90s. Each episode has several segments about current trends in sexuality as well as street interviews with common people.",
+      "genres": [
+        "Documentário"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "tmdb": 11639,
+      "poster": "https://images.metahub.space/poster/small/tt0421356/img",
+      "background": "https://images.metahub.space/background/medium/tt0421356/img",
+      "titlePtBr": "Real Sex",
+      "descriptionPtBr": "Série documental da HBO sobre a vida sexual real de pessoas comuns, casais, profissionais do sexo e fetiches."
     }
   }
 }

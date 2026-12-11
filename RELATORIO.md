@@ -1,5 +1,13 @@
 # Relatório de validação
 
+## Inclusões solicitadas pelo mantenedor · versão 1.5.0
+
+Em 10 de dezembro de 2026, a lista enviada acrescentou **52 títulos aos Aprovados**. São 38 filmes, sete séries, seis reality shows e a série documental *Real Sex*. O catálogo passou a ter **131 títulos únicos**, com **117 aprovados e 14 em revisão**, distribuídos em 25 seções preenchidas.
+
+As categorias temáticas seguem as etiquetas de cada título. *Motel Destino*, *Tatuagem* e *Boi Neon* também aparecem em Brasil. *Motel Destino* e *Olympo* também entram em Lançamentos recentes.
+
+Os 17 títulos marcados para revisão nos arquivos recebidos entraram em Aprovados a pedido do mantenedor. As fichas registram a verificação pendente de frequência, corte ou episódio. *All About Anna* usa o identificador IMDb da edição de 2005, confirmado no Cinemeta. [Curadoria e fontes por título](data/curation.json) · [Ficha de All About Anna no IMDb](https://www.imdb.com/title/tt0349080/)
+
 ## Ampliação por listas e registros de cenas · versão 1.4.0
 
 Em 4 de dezembro de 2026, a expansão acrescentou 22 obras. O catálogo passou a reunir **79 títulos únicos**, com **65 aprovados e 14 em revisão**. As 24 seções publicadas têm títulos.
