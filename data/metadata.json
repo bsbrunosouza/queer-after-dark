@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-15",
   "titles": {
     "tt2852458": {
       "originalTitle": "L'Inconnu du lac",
@@ -2920,6 +2920,10 @@
         {
           "kind": "tmdb",
           "url": "https://www.themoviedb.org/movie/16048"
+        },
+        {
+          "kind": "cinemeta",
+          "url": "https://v3-cinemeta.strem.io/meta/movie/tt0349080.json"
         }
       ],
       "titleEn": "All About Anna",
@@ -2930,7 +2934,13 @@
       "titlePtBr": "All About Anna",
       "descriptionPtBr": "Anna, uma figurinista em busca de um grande amor, vive vários relacionamentos e encontros sexuais em Copenhague.",
       "poster": "https://live.metahub.space/poster/small/tt0349080/img",
-      "tmdb": 16048
+      "tmdb": 16048,
+      "genres": [
+        "Comédia",
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://images.metahub.space/background/medium/tt0349080/img"
     },
     "tt1191111": {
       "originalTitle": "Enter the Void",
